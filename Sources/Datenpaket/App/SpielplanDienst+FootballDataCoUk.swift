@@ -82,7 +82,8 @@ extension SpielplanDienst {
         let format = DateFormatter()
         format.locale = Locale(identifier: "en_US_POSIX")
         format.timeZone = TimeZone(identifier: "Europe/London")
-        var ergebnis: [Spiel] = []
+        // Erst alle Zeilen lesen, dann alle Namen auf einmal zuordnen (Schutz vor Doppel-Zuordnungen)
+        var roh: [(anstoss: Date, heim: String, gast: String, toreHeim: Int?, toreGast: Int?)] = []
         for zeile in zeilen.dropFirst() {
             let f = zeile.components(separatedBy: ",")
             func wert(_ i: Int?) -> String? {
@@ -97,11 +98,24 @@ extension SpielplanDienst {
             format.dateFormat = datumText.count == 8 ? "dd/MM/yy HH:mm" : "dd/MM/yyyy HH:mm"
             guard let anstoss = format.date(from: datumText + " " + zeit) else { continue }
             let toreHeim = wert(iTH).flatMap { Int($0) }, toreGast = wert(iTG).flatMap { Int($0) }
-            let heim = name(heimRoh, kandidaten), gast = name(gastRoh, kandidaten)
-            ergebnis.append(Spiel(id: "fdc-\(ligaID)-\(heim)-\(gast)", ligaID: ligaID, ligaName: ligaName, anstoss: anstoss,
-                                  heim: heim, gast: gast, toreHeim: toreHeim, toreGast: toreGast,
-                                  beendet: toreHeim != nil && toreGast != nil, spieltag: nil))
+            roh.append((anstoss, coUkKuerzel[heimRoh] ?? heimRoh, coUkKuerzel[gastRoh] ?? gastRoh, toreHeim, toreGast))
         }
-        return ergebnis
+        let namen = namenZuordnen(Set(roh.flatMap { [$0.heim, $0.gast] }), kandidaten)
+        return roh.map { r in
+            let heim = namen[r.heim] ?? r.heim, gast = namen[r.gast] ?? r.gast
+            return Spiel(id: "fdc-\(ligaID)-\(heim)-\(gast)", ligaID: ligaID, ligaName: ligaName, anstoss: r.anstoss,
+                         heim: heim, gast: gast, toreHeim: r.toreHeim, toreGast: r.toreGast,
+                         beendet: r.toreHeim != nil && r.toreGast != nil, spieltag: nil)
+        }
     }
+
+    /// Kürzel von football-data.co.uk, die sich nicht von selbst eindeutig zuordnen lassen
+    nonisolated static let coUkKuerzel: [String: String] = [
+        "Ath Madrid": "Atlético Madrid", "Ath Bilbao": "Athletic Bilbao", "Espanol": "Espanyol", "Paris SG": "Paris Saint-Germain",
+        "Sp Lisbon": "Sporting CP", "Sp Braga": "SC Braga", "QPR": "Queens Park Rangers", "Peterboro": "Peterborough United",
+        "Charleroi": "Sporting Charleroi", "Goteborg": "IFK Göteborg", "Buyuksehyr": "İstanbul Başakşehir",
+        "Din. Bucuresti": "Dinamo Bukarest", "Dinamo Bucuresti": "Dinamo Bukarest", "M'gladbach": "Borussia Mönchengladbach", "Ein Frankfurt": "Eintracht Frankfurt",
+        "Nott'm Forest": "Nottingham Forest", "Sheffield Weds": "Sheffield Wednesday", "Man United": "Manchester United",
+        "Man City": "Manchester City"
+    ]
 }

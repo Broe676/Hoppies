@@ -34,6 +34,12 @@ extension SpielplanDienst {
         // Pokale: Passt das erwartete Kürzel der Saison nicht mehr (OpenLigaDB benennt um), ein passendes suchen
         for pokal in Pokal.alle {
             guard let erwartet = pokal.aktuellesKuerzel?.lowercased() else { continue }
+            // Gibt es das erwartete Kürzel in dieser Saison, bleibt es – egal wie OpenLigaDB die Liga nennt
+            // (sonst wurde aus „ffb1“ = 1. Frauen-Bundesliga die 2. Frauen-Bundesliga „ffb2“)
+            if kandidaten.contains(where: { $0.leagueShortcut.lowercased() == erwartet }) {
+                neu[pokal.id] = nil
+                continue
+            }
             let buchstaben = String(erwartet.prefix { $0.isLetter })
             let passend = kandidaten.filter {
                 $0.leagueShortcut.lowercased().hasPrefix(buchstaben) && Self.namensAehnlichkeit($0.leagueName, pokal.name) >= 0.3

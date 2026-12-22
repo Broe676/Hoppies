@@ -73,4 +73,32 @@ nonisolated enum NamensAbgleich {
         if let beinameTreffer { return beinameTreffer }
         return besterWert >= 0.5 ? bester : nil
     }
+
+    /// Verein über markante Wörter (ab 5 Buchstaben). Seltene Wörter zählen mehr als häufige:
+    /// „Concordia“ passt nur zu einem Verein, „Hamburg“ zu vielen – also gewinnt der Concordia-Verein.
+    /// Nur ein eindeutig bester Treffer zählt.
+    /// Zweite Mannschaften („B“, „II“, „U23“) passen nur zu zweiten Mannschaften – und umgekehrt.
+    static func markantesWort(_ apiName: String, aus vereine: [Verein]) -> Verein? {
+        let markant = woerter(apiName).filter { $0.count >= 5 && $0 != "sportfreunde" }
+        guard !markant.isEmpty else { return nil }
+        let liste = vereine.filter { mannschaftsZusatz($0.name) == mannschaftsZusatz(apiName) }
+        let woerterJeVerein = liste.map { verein in ([verein.name] + (verein.aliase ?? [])).flatMap(woerter) }
+        func passt(_ m: String, _ woerter: [String]) -> Bool {
+            woerter.contains { $0.hasPrefix(m) || m.hasPrefix($0) && $0.count >= 5 }
+        }
+        // Wie viele Vereine enthalten das Wort?
+        let haeufigkeit = Dictionary(uniqueKeysWithValues: markant.map { m in (m, woerterJeVerein.filter { passt(m, $0) }.count) })
+        let werte = woerterJeVerein.map { woerter in
+            markant.filter { passt($0, woerter) }.reduce(0.0) { $0 + 1.0 / Double(max(haeufigkeit[$1] ?? 1, 1)) }
+        }
+        guard let bester = werte.max(), bester > 0, werte.filter({ $0 == bester }).count == 1,
+              let index = werte.firstIndex(of: bester) else { return nil }
+        return liste[index]
+    }
+
+    /// Zusatz einer weiteren Mannschaft am Namensende („II“, „B“, „U23“) – nil bei der ersten Mannschaft
+    static func mannschaftsZusatz(_ name: String) -> String? {
+        guard let bereich = name.range(of: #"\s(II|III|B|C|U ?\d{2})$"#, options: .regularExpression) else { return nil }
+        return name[bereich].replacingOccurrences(of: " ", with: "").uppercased()
+    }
 }

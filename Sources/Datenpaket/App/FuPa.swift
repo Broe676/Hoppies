@@ -233,16 +233,18 @@ enum FuPa {
         }
     }
 
-    /// Name wie in der App – zuerst über den Namensabgleich, sonst über ein markantes Wort,
-    /// das genau ein Verein der Liga enthält (z. B. „Eisbachtal“ in „Eisbachtaler Sportfreunde“)
-    nonisolated private static func vereinsname(_ fupaName: String, kandidaten: [Verein]) -> String {
-        if let verein = NamensAbgleich.verein(fuer: fupaName, aus: kandidaten) { return verein.name }
-        let markant = NamensAbgleich.woerter(fupaName).filter { $0.count >= 5 && $0 != "sportfreunde" }
-        let passende = kandidaten.filter { verein in
-            let woerter = ([verein.name] + (verein.aliase ?? [])).flatMap(NamensAbgleich.woerter)
-            return markant.contains { m in woerter.contains { $0.hasPrefix(m) || m.hasPrefix($0) && $0.count >= 5 } }
+    /// Name wie in der App – zuerst über den Namensabgleich, sonst über markante Wörter
+    /// (z. B. „Eisbachtal“ in „Eisbachtaler Sportfreunde“, „Stadtallendorf“ in „Eintr. Stadtallendorf“).
+    /// Zuerst unter den Vereinen der eigenen Liga suchen (vorne in `kandidaten`), erst danach im ganzen Land.
+    /// Sonst landet z. B. „Polizei SV Union Neumünster“ über den Beinamen „Union“ bei Union Berlin,
+    /// „Concordia Hamburg“ beim Hamburger SV oder „F.C. Hansa Rostock II“ bei der ersten Mannschaft.
+    nonisolated static func vereinsname(_ fupaName: String, kandidaten: [Verein]) -> String {
+        let liga = Array(kandidaten.prefix { $0.liga == kandidaten.first?.liga })
+        for liste in [liga, kandidaten] where !liste.isEmpty {
+            if let verein = NamensAbgleich.verein(fuer: fupaName, aus: liste) { return verein.name }
+            if let verein = NamensAbgleich.markantesWort(fupaName, aus: liste) { return verein.name }
         }
-        return passende.count == 1 ? passende[0].name : fupaName
+        return fupaName
     }
 
     /// `kandidaten`: Vereine der Liga, danach alle deutschen Vereine.

@@ -55,11 +55,13 @@ extension SpielplanDienst {
               (antwort as? HTTPURLResponse)?.statusCode == 200 else { return [] }
         return await Hintergrund.ausfuehren {
             guard let liste = try? JSONDecoder().decode(FDOAntwort.self, from: daten) else { return [] }
+            // Alle Namen auf einmal zuordnen (Schutz vor Doppel-Zuordnungen)
+            let namen = namenZuordnen(Set(liste.matches.flatMap { [$0.homeTeam.name, $0.awayTeam.name].compactMap { $0 } }), kandidaten)
             return liste.matches.compactMap { m -> Spiel? in
                 // Abgesagte Spiele und Platzhalter ohne Teams weglassen
                 guard !["CANCELLED", "AWARDED"].contains(m.status), let datum = datumAusISO(m.utcDate),
                       let heimRoh = m.homeTeam.name, let gastRoh = m.awayTeam.name else { return nil }
-                let heim = name(heimRoh, kandidaten), gast = name(gastRoh, kandidaten)
+                let heim = namen[heimRoh] ?? heimRoh, gast = namen[gastRoh] ?? gastRoh
                 let fertig = m.status == "FINISHED"
                 return Spiel(id: "fdo-\(ligaID)-\(heim)-\(gast)", ligaID: ligaID, ligaName: ligaName, anstoss: datum,
                              heim: heim, gast: gast,

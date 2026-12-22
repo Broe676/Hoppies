@@ -554,13 +554,44 @@ final class SpielplanDienst {
         return inLiga + Vereinsverzeichnis.alle.filter { $0.land == teile.first && $0.liga != teile.last }
     }
 
+    /// Ordnet alle Mannschaftsnamen einer Quelle auf einmal zu. Landen zwei verschiedene Namen beim selben Verein
+    /// (z. B. „Paris SG“ und „Paris FC“), ist eine Zuordnung falsch: Dann behält nur der Name den Verein, der genau
+    /// zu ihm passt – die übrigen bleiben, wie die Quelle sie schreibt. So landet kein Ergebnis beim falschen Spiel.
+    nonisolated static func namenZuordnen(_ namen: Set<String>, _ kandidaten: [Verein]) -> [String: String] {
+        var zuordnung = Dictionary(uniqueKeysWithValues: namen.map { ($0, name($0, kandidaten)) })
+        let vereinsnamen = Set(kandidaten.map(\.name))
+        let nachVerein = Dictionary(grouping: zuordnung.filter { vereinsnamen.contains($0.value) }, by: \.value)
+        for (verein, paare) in nachVerein where paare.count > 1 {
+            let eintrag = kandidaten.first { $0.name == verein }
+            let genau = paare.filter { paar in
+                let w = NamensAbgleich.woerter(paar.key)
+                return ([verein] + (eintrag?.aliase ?? [])).contains { NamensAbgleich.woerter($0) == w }
+            }
+            for paar in paare where !(genau.count == 1 && genau[0].key == paar.key) {
+                zuordnung[paar.key] = paar.key
+            }
+        }
+        return zuordnung
+    }
+
     /// Name aus dem Verzeichnis, falls der Verein zugeordnet werden kann
     nonisolated static func name(_ apiName: String, _ kandidaten: [Verein], pokal: Bool = false) -> String {
         // Pokale: Vereine aller Spielklassen treffen aufeinander – direkt unter allen suchen (ein exakter Name gewinnt)
         if pokal { return NamensAbgleich.verein(fuer: apiName, aus: kandidaten)?.name ?? apiName }
+        // Europapokale (Vereine aller Länder): direkt unter allen suchen – sonst gewinnt die zufällig erste Liga
+        // (z. B. „Union Saint-Gilloise“ → Union Berlin über den Beinamen „Union“)
+        guard kandidaten.first?.land == kandidaten.last?.land else {
+            return NamensAbgleich.verein(fuer: apiName, aus: kandidaten)?.name ?? apiName
+        }
         // Ligen: erst nur in der eigenen Liga suchen (vorne in der Liste), dann im ganzen Land
         let ligaKandidaten = Array(kandidaten.prefix { $0.liga == kandidaten.first?.liga })
-        return (NamensAbgleich.verein(fuer: apiName, aus: ligaKandidaten) ?? NamensAbgleich.verein(fuer: apiName, aus: kandidaten))?.name ?? apiName
+        if let verein = NamensAbgleich.verein(fuer: apiName, aus: ligaKandidaten) { return verein.name }
+        // Abkürzungen der Dienste („Sp Gijon“, „Raith Rvs“, „A. Lustenau“, „Halmstad“): markantes Wort innerhalb der Liga –
+        // nur bei Ligen eines Landes (bei Europapokalen stehen Vereine aller Länder in der Liste)
+        if let verein = NamensAbgleich.markantesWort(apiName, aus: ligaKandidaten) {
+            return verein.name
+        }
+        return NamensAbgleich.verein(fuer: apiName, aus: kandidaten)?.name ?? apiName
     }
 
     nonisolated static func datumAusISO(_ text: String) -> Date? {

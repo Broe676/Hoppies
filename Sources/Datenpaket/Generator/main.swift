@@ -54,6 +54,10 @@ spielplan.gespeicherteLaden()
 // 2. Ligen und neue OpenLigaDB-Ligen
 await LigenAktualisierung.shared.automatischPruefen()
 melden("Ligen geprüft")
+// Stadien ohne Position (Wikidata, Wikipedia, OpenStreetMap) – auf GitHub mehr je Lauf als in der App;
+// jeder Verein wird pro Saison nur einmal versucht (gemerkt im Zustand zwischen den Läufen)
+await StadionErgaenzung.fehlendeErgaenzen(hoechstens: 200)
+melden("Stadien ergänzt")
 await spielplan.openLigaDBEntdecken()
 melden("Ligen und Vereinsverzeichnis geprüft")
 
