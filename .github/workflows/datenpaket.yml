@@ -1,6 +1,6 @@
 # GroundHoppies-Datenpaket – zweimal täglich neu
 #
-# Ein kostenloser Mac von GitHub holt alle Spielpläne, Tabellen und Fakten aus den freien Quellen,
+# Ein kostenloser Mac von GitHub (Apple Silicon, bei Engpass ersatzweise Intel) holt alle Spielpläne, Tabellen und Fakten aus den freien Quellen,
 # wählt je Liga die aktuellste Quelle (Frischeprüfung), packt alles in eine ZIP und veröffentlicht sie mit
 # Prüfbericht auf GitHub Pages:
 #   https://<BENUTZERNAME>.github.io/<REPOSITORY>/daten/datenpaket.zip
@@ -33,69 +33,33 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 1. Versuch: Apple-Silicon-Mac (schnell, aber bei GitHub manchmal ausgebucht)
   erzeugen:
     runs-on: macos-latest
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
-
-      - name: Neuestes Xcode wählen
-        run: |
-          XCODE=$(ls -d /Applications/Xcode*.app | sort -V | tail -1)
-          sudo xcode-select -s "$XCODE"
-          swift --version
-
-      - name: Zwischenspeicher für das gebaute Programm
-        uses: actions/cache@v4
+      - uses: ./.github/actions/erzeugen
         with:
-          path: .build
-          key: build-${{ runner.os }}-${{ hashFiles('Package.swift', 'Sources/**/*.swift') }}
-          restore-keys: build-${{ runner.os }}-
+          football-data-org-key: ${{ secrets.FOOTBALL_DATA_ORG_KEY }}
+          kontakt: ${{ secrets.DATENPAKET_KONTAKT }}
 
-      # Zustand des Programms vom letzten Lauf (Ligen-Prüfung, Stadionsuche, gemerkte Fehlschläge)
-      - name: Zustand vom letzten Lauf
-        uses: actions/cache@v4
+  # 2. Versuch: Intel-Mac – nur wenn der erste Versuch keinen Rechner bekommen hat oder fehlgeschlagen ist
+  erzeugen-intel:
+    needs: erzeugen
+    if: ${{ !cancelled() && needs.erzeugen.result != 'success' }}
+    runs-on: macos-15-intel
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/erzeugen
         with:
-          path: zustand
-          key: zustand-${{ github.run_id }}
-          restore-keys: zustand-
-
-      - name: Datenpaket erzeugen
-        env:
-          # Optional: kostenloser Schlüssel von football-data.org (Settings → Secrets and variables → Actions)
-          FOOTBALL_DATA_ORG_KEY: ${{ secrets.FOOTBALL_DATA_ORG_KEY }}
-          # Kontakt-Adresse für Wikipedia & Co. (verlangen sie bei automatischen Abrufen) – bleibt geheim
-          DATENPAKET_KONTAKT: ${{ secrets.DATENPAKET_KONTAKT }}
-        run: |
-          SEITE="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
-          ./erzeugen.sh ausgabe "$SEITE/daten/datenpaket.zip"
-
-      - name: Webseite zusammenstellen
-        run: |
-          mkdir -p site/daten
-          [ -d webseite ] && cp -R webseite/. site/
-          cp seite/bericht.html site/
-          cp ausgabe/datenpaket.zip ausgabe/info.json ausgabe/bericht.json site/daten/
-          ls -la site site/daten
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
-      # GitHub schaltet Zeitpläne in öffentlichen Repositories nach 60 Tagen ohne Änderung ab.
-      # Darum landet der Prüfbericht nach jedem Lauf auch im Repository – nebenbei eine Chronik.
-      - name: Prüfbericht im Repository ablegen
-        run: |
-          mkdir -p berichte
-          cp ausgabe/bericht.json berichte/letzter-bericht.json
-          git config user.name "datenpaket-bot"
-          git config user.email "datenpaket-bot@users.noreply.github.com"
-          git add berichte/letzter-bericht.json
-          git commit -m "Prüfbericht $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Keine Änderung"
-          git push || echo "Push nicht möglich"
+          football-data-org-key: ${{ secrets.FOOTBALL_DATA_ORG_KEY }}
+          kontakt: ${{ secrets.DATENPAKET_KONTAKT }}
 
   veroeffentlichen:
-    needs: erzeugen
+    needs: [erzeugen, erzeugen-intel]
+    if: ${{ !cancelled() && (needs.erzeugen.result == 'success' || needs.erzeugen-intel.result == 'success') }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
