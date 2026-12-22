@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Beobachtet, ob jede Datenquelle noch Daten liefert.
 /// Eine einzelne leere Liga ist normal (Sommerpause, neue Saison noch nicht angelegt) –

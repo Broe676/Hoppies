@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 import Observation
 
 /// Hält das Vereinsverzeichnis im Speicher.
@@ -189,7 +192,7 @@ final class VereinsDaten {
     }
 
     private static func ladeMitgelieferte() -> [Verein] {
-        guard let url = Bundle.main.url(forResource: "Vereinsverzeichnis", withExtension: "json"),
+        guard let url = Bundle.module.url(forResource: "Vereinsverzeichnis", withExtension: "json"),
               let daten = try? Data(contentsOf: url),
               let vereine = try? JSONDecoder().decode([Verein].self, from: daten) else { return [] }
         return vereine

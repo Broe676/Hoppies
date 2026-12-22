@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Ordnet Mannschaftsnamen aus Spielplan-Diensten (z. B. "DSC Arminia Bielefeld", "FC Internazionale Milano")
 /// den Vereinen im Verzeichnis zu ("Arminia Bielefeld", "Inter Mailand").

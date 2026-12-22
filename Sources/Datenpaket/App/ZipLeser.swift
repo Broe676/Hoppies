@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Liest die Dateien aus einer ZIP-Datei (ohne Zusatz-Bibliotheken).
 /// Unterstützt unkomprimierte und normal komprimierte ("Deflate") Einträge – das, was der Mac beim

@@ -1,4 +1,4 @@
-#!/bin/zsh
+#!/bin/bash
 # Erzeugt das Datenpaket: baut das Programm, startet den kompletten Abgleich und packt die ZIP.
 #
 #   ./erzeugen.sh <Ausgabeordner> [Adresse des bisherigen Pakets]
@@ -15,8 +15,7 @@ AUSGABE="$(mkdir -p "$AUSGABE" && cd "$AUSGABE" && pwd)"
 
 swift build -c release
 BIN="$(swift build -c release --show-bin-path)"
-# Eingebaute Dateien der App (Vereinsverzeichnis, CSV-Spielpläne) neben das Programm legen
-cp Ressourcen/* "$BIN/" 2>/dev/null || true
+# Eingebaute Dateien (Vereinsverzeichnis, CSV-Spielpläne) liegen im Ressourcen-Bündel neben dem Programm
 
 # Eigenes Benutzerverzeichnis „zustand/“: Einstellungen und Zwischenspeicher des Programms landen nicht in den
 # echten Ordnern dieses Rechners. GitHub bewahrt den Ordner zwischen den Läufen auf – so werden einmalige Arbeiten
@@ -25,7 +24,8 @@ ZUSTAND="$(pwd)/zustand"
 mkdir -p "$ZUSTAND"
 ARBEIT="$(mktemp -d)"
 INHALT="$ARBEIT/paket"
-CFFIXED_USER_HOME="$ZUSTAND" "$BIN/Datenpaket" "$INHALT" $VORHER
+# Mac: CFFIXED_USER_HOME, Linux: HOME (dort liegen Einstellungen unter ~/.config, Zwischenspeicher unter ~/.cache)
+CFFIXED_USER_HOME="$ZUSTAND" HOME="$ZUSTAND" "$BIN/Datenpaket" "$INHALT" $VORHER
 
 rm -f "$AUSGABE/datenpaket.zip"
 (cd "$INHALT" && zip -r -9 -q "$AUSGABE/datenpaket.zip" .)

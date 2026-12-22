@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// football-data.co.uk: frei nutzbare CSV-Dateien mit allen Ergebnissen der laufenden Saison (rund 37 Ligen),
 /// meist am Tag nach dem Spiel aktualisiert. Kommende Spiele stehen dort nur für die nächsten Tage –

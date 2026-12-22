@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Wie sich die App bei Webseiten vorstellt (Kopfzeile „User-Agent“).
 /// Wikimedia verlangt darin eine Kontaktmöglichkeit, sonst werden Abrufe gedrosselt.

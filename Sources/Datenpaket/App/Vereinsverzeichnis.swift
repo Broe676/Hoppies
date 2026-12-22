@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Bequemer Zugriff auf das Vereinsverzeichnis.
 /// Die Daten selbst liegen in `VereinsDaten` und werden regelmäßig aktualisiert.

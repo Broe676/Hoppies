@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// fixturedownload.com: JSON-Feeds für einige Ligen ohne andere freie Quelle
 /// (nur private, nicht-kommerzielle Nutzung – vor einer Store-Veröffentlichung Erlaubnis einholen)

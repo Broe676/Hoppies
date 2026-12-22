@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Prüfbericht des GitHub-Datenpakets: Für jede Liga und jeden Pokal steht dort, woher die Spiele kommen,
 /// wie aktuell sie sind und ob etwas auffällt. Liegt als „bericht.json“ in der ZIP und daneben auf der GitHub-Seite.

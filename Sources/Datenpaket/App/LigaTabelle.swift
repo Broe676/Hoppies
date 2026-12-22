@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 import Observation
 
 /// Eine Zeile der Tabelle, z. B. "1. Borussia Dortmund 10 7 3 0 17:7 24"

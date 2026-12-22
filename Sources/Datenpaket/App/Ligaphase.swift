@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Europapokale (Champions League, Europa League, Conference League):
 /// Tabelle der Ligaphase und Paarungen der K.-o.-Phase – berechnet aus den Ergebnissen im Spielplan.

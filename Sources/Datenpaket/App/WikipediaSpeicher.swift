@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Gemeinsamer Zwischenspeicher für Wikipedia-Seiten. Tabelle, Fakten, Ligen-Aktualisierung und Stadionsuche
 /// brauchen oft dieselbe Saisonseite – sie wird so nur einmal geladen (auch wenn mehrere gleichzeitig fragen).

@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// OpenLigaDB: Spielpläne der deutschen Profiligen, einiger Amateurligen und Pokale –
 /// dazu die wöchentliche Suche nach neuen passenden Ligen.

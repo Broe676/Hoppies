@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// football-data.org: kostenloser Zugang (mit Schlüssel) für 12 große Wettbewerbe – komplette Spielpläne
 /// mit dem Hinweis, ob die Anstoßzeit schon festgelegt ist.

@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// openfootball (GitHub): freie Spielpläne der 1./2. Ligen vieler Länder
 extension SpielplanDienst {

@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 import Observation
 
 /// Hinweise der App an dich, z. B. wenn ein Spielplan bei FuPa nicht gefunden wurde.

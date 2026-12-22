@@ -1,5 +1,10 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
+#if canImport(CoreLocation)
 import CoreLocation
+#endif
 
 /// Ein Verein aus dem mitgelieferten Vereinsverzeichnis
 /// (Deutschland bis zur Oberliga, alle übrigen Länder mit zuverlässigen Daten jeweils die obersten 1–2 Ligen).

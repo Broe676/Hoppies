@@ -21,6 +21,7 @@ Ergebnisse, Tabellen und Fakten aus freien Quellen, zusammengefasst in einer ZIP
 | football-data.org | Optional mit kostenlosem Schlüssel: 9 große Ligen mit festgelegten Anstoßzeiten |
 | openfootball | Ersatz (wird kaum noch gepflegt) |
 | Wikipedia / Wikidata | Tabellen, Kreuztabellen, Pokale, Vereine, Stadien |
+| OpenStreetMap (Nominatim) | Position fehlender Stadien und Spielorte (unter Linux statt Apple Karten) |
 
 Für jede Liga gewinnt die Quelle mit dem **neuesten Ergebnis** (Frischeprüfung); die anderen ergänzen fehlende
 Ergebnisse und Spiele. Liefert eine Quelle einmal nichts, bleibt der letzte Stand erhalten.
@@ -44,7 +45,8 @@ Ergebnisse und Spiele. Liefert eine Quelle einmal nichts, bleibt der letzte Stan
    eine Kontaktmöglichkeit; als Secret steht sie nicht öffentlich im Code.
 6. *(Optional)* **football-data.org:** kostenlos registrieren auf football-data.org, den Schlüssel aus der E-Mail unter
    *Settings* → *Secrets and variables* → *Actions* → *New repository secret* als `FOOTBALL_DATA_ORG_KEY` eintragen.
-7. **Erster Lauf:** Reiter *Actions* → „Datenpaket“ → *Run workflow*. Dauert beim ersten Mal etwa 20–30 Minuten, danach etwa 10.
+7. **Erster Lauf:** Reiter *Actions* → „Datenpaket“ → *Run workflow*. Läuft auf einem kostenlosen Ubuntu-Rechner;
+   beim ersten Mal etwa 20–30 Minuten, danach etwa 10. Schlägt ein Lauf fehl, steht der Grund oben im Lauf als Hinweis.
 8. Danach ist das Paket unter `https://BENUTZERNAME.github.io/Hoppies/daten/datenpaket.zip` erreichbar.
 
 ## Aktualisieren nach Änderungen an der App
@@ -61,3 +63,13 @@ git add . && git commit -m "Leser aktualisiert" && git push
 ```sh
 ./erzeugen.sh ausgabe
 ```
+
+Prüfen, ob der Generator auch unter Linux baut (mit der Swift-Toolchain von swift.org und dem „Static Linux SDK“):
+
+```sh
+~/Library/Developer/Toolchains/swift-6.4.4-RELEASE.xctoolchain/usr/bin/swift build --scratch-path .build-linux \
+  --swift-sdk swift-6.4.4-RELEASE_static-linux-0.1.0 --triple x86_64-swift-linux-musl
+```
+
+Linux-Besonderheiten stehen in `Sources/Datenpaket/Linux/` (Ersatz für Apple Karten und das Entpacken);
+das Kopierskript passt die App-Dateien beim Kopieren an (Internet-Modul, Ressourcen).

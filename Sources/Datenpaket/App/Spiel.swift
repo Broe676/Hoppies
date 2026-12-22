@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Ein Spiel aus dem Spielplan (vergangen oder zukünftig)
 struct Spiel: Codable, Identifiable, Hashable {

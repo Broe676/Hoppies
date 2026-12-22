@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Ein Pokalwettbewerb (DFB-Pokal, Champions League …).
 /// Die Kennung ist wie bei Ligen aufgebaut („DE|DFB-Pokal“, „EU|Champions League“), damit Spielplan,

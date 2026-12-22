@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Nationale Pokale aus der englischen Wikipedia (Phase 3): Saisonseiten wie „2026–27 FA Cup“.
 /// Fast alle nutzen die Vorlage {{Football box collapsible}} mit Datum, Uhrzeit, Teams, Ergebnis und Stadion;

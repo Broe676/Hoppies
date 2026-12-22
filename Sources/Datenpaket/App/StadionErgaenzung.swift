@@ -1,5 +1,10 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
+#if canImport(MapKit)
 import MapKit
+#endif
 
 /// Sucht das Heimstadion eines Vereins, wenn es im Verzeichnis fehlt (z. B. bei Aufsteigern nach der Ligen-Aktualisierung).
 /// Reihenfolge:

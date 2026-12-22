@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Eine Saison, z. B. 2026/27. Ab Juli beginnt die neue Saison.
 nonisolated struct Saison: Equatable {

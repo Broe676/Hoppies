@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Nationalmannschaften: Wikipedia schreibt sie als FIFA-Kürzel ({{fb|GER}}, {{fb-rt|NED}}).
 /// Hier wird daraus der Ländername in der Sprache der App („Deutschland“ bzw. „Germany“).

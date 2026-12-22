@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Eine Begegnung aus der Kreuztabelle: wer gegen wen – mit Ergebnis, falls schon gespielt (aber ohne Datum)
 nonisolated struct Paarung: Codable, Hashable, Identifiable {

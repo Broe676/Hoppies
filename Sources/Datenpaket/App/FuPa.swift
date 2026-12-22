@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Termine und Ergebnisse von FuPa.net für deutsche Ligen ab der 3. Liga (Regional- und Oberligen).
 ///

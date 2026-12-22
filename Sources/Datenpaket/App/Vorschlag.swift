@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Ein Eintrag in einer Vorschlagsliste, z. B. ein Verein mit Land.
 struct Vorschlag: Identifiable, Hashable {
@@ -125,7 +128,7 @@ enum Vorschlaege {
 
     /// Liest eine JSON-Datei aus der App
     private static func ladeJSON<T: Decodable>(_ name: String) -> T? {
-        guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
+        guard let url = Bundle.module.url(forResource: name, withExtension: "json"),
               let daten = try? Data(contentsOf: url) else { return nil }
         return try? JSONDecoder().decode(T.self, from: daten)
     }

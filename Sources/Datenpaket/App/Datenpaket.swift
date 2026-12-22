@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 import Observation
 
 /// GitHub-Import: Alle Daten (Spielpläne, Tabellen, Fakten, Vereinsverzeichnis, Spielorte) kommen als EINE ZIP-Datei
@@ -14,7 +17,7 @@ final class Datenpaket {
     static let shared = Datenpaket()
 
     /// Eingebaute GitHub-Adresse – einmal eintragen, dann gilt sie für alle, die die App installieren.
-    /// Beispiel: "https://BENUTZERNAME.github.io/groundhoppies-daten"
+    /// Beispiel: "https://BENUTZERNAME.github.io/Hoppies"
     nonisolated static let standardAdresse = "https://broe676.github.io/Hoppies"
 
     /// Pfade innerhalb der GitHub-Seite

@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Spielpläne selbst pflegen: eine CSV-Datei pro Liga.
 /// Spalten: Spieltag; Datum; Uhrzeit; Heim; Gast; Ergebnis
@@ -227,7 +230,7 @@ enum SpielplanCSV {
     /// Übernimmt die mitgelieferten CSV-Spielpläne (Ordner „Spielplaene“) – jede Datei nur einmal
     /// und nur für Ligen, für die noch kein eigener Spielplan importiert wurde.
     static func mitgelieferteUebernehmen() {
-        let dateien = Bundle.main.urls(forResourcesWithExtension: "csv", subdirectory: nil) ?? []
+        let dateien = GeneratorRessourcen.urls(endung: "csv") ?? []
         var erledigt = Set(UserDefaults.standard.stringArray(forKey: "mitgelieferteSpielplaene") ?? [])
         for url in dateien where !erledigt.contains(url.lastPathComponent) {
             guard let liga = liga(fuerName: url.lastPathComponent) else { continue }

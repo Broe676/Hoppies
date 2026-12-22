@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// WM und EM. Gezeigt wird immer die kommende Ausgabe, sobald es dazu Spiele gibt (auch nur die Qualifikation) –
 /// sonst die letzte. Neue Daten haben also automatisch Vorrang, ein App-Update ist dafür nicht nötig.

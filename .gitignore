@@ -4,3 +4,5 @@ ausgabe/
 zustand/
 *.xcodeproj
 .DS_Store
+.build-linux/
+protokoll.txt

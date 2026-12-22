@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Schreibt eine einfache ZIP-Datei (ohne Komprimierung – Fotos sind als JPEG ohnehin schon klein).
 /// Das Gegenstück zum `ZipLeser`.

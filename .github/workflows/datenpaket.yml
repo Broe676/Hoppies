@@ -1,6 +1,6 @@
 # GroundHoppies-Datenpaket – zweimal täglich neu
 #
-# Ein kostenloser Mac von GitHub (Apple Silicon, bei Engpass ersatzweise Intel) holt alle Spielpläne, Tabellen und Fakten aus den freien Quellen,
+# Ein kostenloser Linux-Rechner von GitHub (Ubuntu mit Swift) holt alle Spielpläne, Tabellen und Fakten aus den freien Quellen,
 # wählt je Liga die aktuellste Quelle (Frischeprüfung), packt alles in eine ZIP und veröffentlicht sie mit
 # Prüfbericht auf GitHub Pages:
 #   https://<BENUTZERNAME>.github.io/<REPOSITORY>/daten/datenpaket.zip
@@ -33,33 +33,84 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # 1. Versuch: Apple-Silicon-Mac (schnell, aber bei GitHub manchmal ausgebucht)
   erzeugen:
-    runs-on: macos-latest
-    timeout-minutes: 150
+    runs-on: ubuntu-latest
+    # Offizielles Swift-Abbild (enthält Swift, git, zip und zlib)
+    container: swift:6.4.4-noble
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-      - uses: ./.github/actions/erzeugen
-        with:
-          football-data-org-key: ${{ secrets.FOOTBALL_DATA_ORG_KEY }}
-          kontakt: ${{ secrets.DATENPAKET_KONTAKT }}
 
-  # 2. Versuch: Intel-Mac – nur wenn der erste Versuch keinen Rechner bekommen hat oder fehlgeschlagen ist
-  erzeugen-intel:
-    needs: erzeugen
-    if: ${{ !cancelled() && needs.erzeugen.result != 'success' }}
-    runs-on: macos-15-intel
-    timeout-minutes: 180
-    steps:
-      - uses: actions/checkout@v4
-      - uses: ./.github/actions/erzeugen
+      - name: Werkzeuge prüfen
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          swift --version
+          which zip || (apt-get update -qq && apt-get install -y -qq zip)
+
+      - name: Zwischenspeicher für das gebaute Programm
+        uses: actions/cache@v4
         with:
-          football-data-org-key: ${{ secrets.FOOTBALL_DATA_ORG_KEY }}
-          kontakt: ${{ secrets.DATENPAKET_KONTAKT }}
+          path: .build
+          key: build-linux-${{ hashFiles('Package.swift', 'Sources/**') }}
+          restore-keys: build-linux-
+
+      # Zustand des Programms vom letzten Lauf (Ligen-Prüfung, Stadionsuche, gemerkte Fehlschläge)
+      - name: Zustand vom letzten Lauf
+        uses: actions/cache@v4
+        with:
+          path: zustand
+          key: zustand-linux-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: zustand-linux-
+
+      - name: Datenpaket erzeugen
+        env:
+          # Optional: kostenloser Schlüssel von football-data.org (Settings → Secrets and variables → Actions)
+          FOOTBALL_DATA_ORG_KEY: ${{ secrets.FOOTBALL_DATA_ORG_KEY }}
+          # Kontakt-Adresse für Wikipedia & Co. (verlangen sie bei automatischen Abrufen) – bleibt geheim
+          DATENPAKET_KONTAKT: ${{ secrets.DATENPAKET_KONTAKT }}
+        shell: bash
+        run: |
+          set -o pipefail
+          SEITE="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+          ./erzeugen.sh ausgabe "$SEITE/daten/datenpaket.zip" 2>&1 | tee protokoll.txt
+
+      # Bei einem Fehler die letzten Zeilen als Hinweis am Lauf anzeigen (auch ohne Anmeldung lesbar)
+      - name: Fehler anzeigen
+        if: failure()
+        shell: bash
+        run: |
+          TEXT=$(grep -E "error:|Fehler|FEHLER|fatal" protokoll.txt 2>/dev/null | tail -15; echo "-----"; tail -25 protokoll.txt 2>/dev/null)
+          TEXT="${TEXT//'%'/'%25'}"; TEXT="${TEXT//$'\n'/'%0A'}"; TEXT="${TEXT//$'\r'/}"
+          echo "::error title=Datenpaket::${TEXT}"
+
+      - name: Webseite zusammenstellen
+        shell: bash
+        run: |
+          mkdir -p site/daten
+          [ -d webseite ] && cp -R webseite/. site/
+          cp seite/bericht.html site/
+          cp ausgabe/datenpaket.zip ausgabe/info.json ausgabe/bericht.json site/daten/
+          ls -la site site/daten
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      # GitHub schaltet Zeitpläne in öffentlichen Repositories nach 60 Tagen ohne Änderung ab.
+      # Darum landet der Prüfbericht nach jedem Lauf auch im Repository – nebenbei eine Chronik.
+      - name: Prüfbericht im Repository ablegen
+        run: |
+          mkdir -p berichte
+          cp ausgabe/bericht.json berichte/letzter-bericht.json
+          git config user.name "datenpaket-bot"
+          git config user.email "datenpaket-bot@users.noreply.github.com"
+          git add berichte/letzter-bericht.json
+          git commit -m "Prüfbericht $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Keine Änderung"
+          git pull --rebase || true
+          git push || echo "Push nicht möglich"
 
   veroeffentlichen:
-    needs: [erzeugen, erzeugen-intel]
-    if: ${{ !cancelled() && (needs.erzeugen.result == 'success' || needs.erzeugen-intel.result == 'success') }}
+    needs: erzeugen
     runs-on: ubuntu-latest
     environment:
       name: github-pages

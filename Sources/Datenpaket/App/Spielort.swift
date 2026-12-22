@@ -1,5 +1,10 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
+#if canImport(MapKit)
 import MapKit
+#endif
 
 /// Wo findet ein Spiel statt? Zuerst das Stadion des Heimvereins aus dem Verzeichnis,
 /// sonst der Spielort laut Quelle (FuPa/Wikipedia), dessen Position einmalig über Apple Karten gesucht und gemerkt wird.

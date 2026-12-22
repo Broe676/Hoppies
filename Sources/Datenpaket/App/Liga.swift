@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Eine Liga mit ihren Vereinen, z. B. "Regionalliga West"
 struct Liga: Identifiable, Hashable {

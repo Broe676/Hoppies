@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Europapokale: Die Ergebnisse der Ligaphase bei OpenLigaDB werden von der Community gepflegt und sind
 /// manchmal falsch. Die englische Wikipedia führt alle Ergebnisse in ihrer Tabellen-Vorlage

@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Frischeprüfung: Für eine Liga liegen Spielpläne aus mehreren Quellen vor – welche ist die aktuellste?
 ///

@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 import Observation
 
 /// Aktualisiert die Ligazugehörigkeit aller Vereine aus den Saisonseiten der Wikipedia.
