@@ -219,7 +219,6 @@ final class TabellenDienst {
         defer { laedt.remove(id) }
 
         let saison = Saison.aktuell
-        guard Fernsteuerung.aktiv("wikipedia") else { return }
         guard var text = await LigenAktualisierung.ladeSeite(wiki: quelle.wiki, titel: quelle.titel(fuer: saison)) else {
             // Fehlt die Seite bei Wikipedia (statt eines Verbindungsproblems)? Dann ist es kein Ausfall der Quelle
             if await LigenAktualisierung.seiteVorhanden(wiki: quelle.wiki, titel: quelle.titel(fuer: saison)) == false {

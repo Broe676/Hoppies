@@ -21,7 +21,7 @@ on:
   workflow_dispatch:           # Knopf „Run workflow“ unter „Actions“ – zum Testen oder für einen Lauf außer der Reihe
   push:
     branches: [main]
-    paths: ["webseite/**", "seite/**"]   # Webseite oder Steuerdatei geändert → neu veröffentlichen
+    paths: ["webseite/**", "seite/**"]   # Webseite oder Prüfbericht-Seite geändert → neu veröffentlichen
 
 permissions:
   contents: write              # Prüfbericht ins Repository schreiben (hält den Zeitplan aktiv, siehe unten)

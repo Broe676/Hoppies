@@ -58,9 +58,9 @@ final class Systemmeldungen {
         speichern()
     }
 
-    /// Diese Hinweise erscheinen auch beim GitHub-Import: Probleme mit dem Paket und Mitteilungen der Steuerdatei
+    /// Diese Hinweise erscheinen auch beim GitHub-Import: Probleme mit dem Paket und Hinweise aus dem Prüfbericht
     private static func beiPaketErlaubt(_ id: String) -> Bool {
-        id.hasPrefix("datenpaket") || id == "steuerdatei|hinweis"
+        id.hasPrefix("datenpaket")
     }
 
     /// Hinweise der einzelnen Quellen entfernen (nach einem erfolgreichen Import des GitHub-Datenpakets)

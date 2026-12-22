@@ -40,7 +40,7 @@ extension SpielplanDienst {
     @MainActor private static var fdoLetzterAbruf: Date?
 
     static func ladeFootballDataOrg(_ ligaID: String, ligaName: String, kandidaten: [Verein]) async -> [Spiel] {
-        guard Fernsteuerung.aktiv("footballDataOrg"), let schluessel = footballDataOrgSchluessel,
+        guard let schluessel = footballDataOrgSchluessel,
               let kuerzel = footballDataOrgLigen[ligaID],
               let url = URL(string: "https://api.football-data.org/v4/competitions/\(kuerzel)/matches?season=\(Saison.aktuell.startJahr)")
         else { return [] }

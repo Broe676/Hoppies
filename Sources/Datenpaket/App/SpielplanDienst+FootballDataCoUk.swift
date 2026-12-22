@@ -23,7 +23,7 @@ extension SpielplanDienst {
 
     /// Ergebnisse (und Spiele der nächsten Tage) von football-data.co.uk
     static func ladeFootballDataCoUk(_ ligaID: String, ligaName: String, kandidaten: [Verein]) async -> [Spiel] {
-        guard Fernsteuerung.aktiv("footballDataCoUk"), let kuerzel = footballDataCoUkLigen[ligaID] else { return [] }
+        guard let kuerzel = footballDataCoUkLigen[ligaID] else { return [] }
         let saison = Saison.aktuell
         let neu = kuerzel.hasPrefix("neu:")
         let pfad = neu

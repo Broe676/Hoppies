@@ -5,11 +5,10 @@ import FoundationNetworking
 import Observation
 
 /// GitHub-Import: Alle Daten (Spielpläne, Tabellen, Fakten, Vereinsverzeichnis, Spielorte) kommen als EINE ZIP-Datei
-/// von der eigenen GitHub-Seite. Ist der Import an, fragt die App keine andere Quelle mehr ab.
+/// von der GitHub-Seite. Die App fragt keine andere Quelle mehr ab.
 ///
-/// Das Paket erzeugt die App selbst: Auf GitHub läuft jede Nacht der komplette Datenabgleich der App
-/// (Test „Datenpaket erzeugen“ im Ziel GroundHoppiesTests) und legt die gespeicherten Dateien in die ZIP.
-/// Ändert eine Quelle ihr Format, genügt es, den Code auf GitHub zu reparieren – die Apps müssen nicht aktualisiert werden.
+/// Das Paket erzeugt das Repository github.com/Broe676/Hoppies zweimal täglich mit den Datenlesern der App.
+/// Ändert eine Quelle ihr Format, genügt es, den Generator auf GitHub zu reparieren – die Apps müssen nicht aktualisiert werden.
 ///
 /// Sicherheitsnetz: Ist das Paket länger als 3 Tage nicht zu bekommen, holt die App die Daten wieder direkt von den Quellen.
 @Observable
@@ -22,7 +21,6 @@ final class Datenpaket {
 
     /// Pfade innerhalb der GitHub-Seite
     nonisolated static let paketPfad = "/daten/datenpaket.zip"
-    nonisolated static let steuerdateiPfad = "/daten/steuerdatei.json"
     nonisolated static let infoPfad = "/daten/info.json"
     nonisolated static let berichtPfad = "/daten/bericht.json"
 
@@ -43,23 +41,13 @@ final class Datenpaket {
 
     // MARK: - Einstellungen
 
-    /// Adresse der GitHub-Seite (ohne „/“ am Ende)
+    /// Adresse der GitHub-Seite (ohne „/“ am Ende) – fest eingebaut
     nonisolated static var adresse: String {
-        let eigene = UserDefaults.standard.string(forKey: "paket.adresse") ?? standardAdresse
-        return eigene.trimmingCharacters(in: CharacterSet(charactersIn: "/ \n"))
+        standardAdresse.trimmingCharacters(in: CharacterSet(charactersIn: "/ \n"))
     }
 
-    nonisolated static func adresseSetzen(_ wert: String) {
-        let bereinigt = wert.trimmingCharacters(in: CharacterSet(charactersIn: "/ \n"))
-        UserDefaults.standard.set(bereinigt == standardAdresse ? nil : bereinigt, forKey: "paket.adresse")
-    }
-
-    /// Schalter „GitHub-Import“ – standardmäßig AN, sobald eine eingebaute Adresse eingetragen ist.
-    /// Dann kommen alle Spielpläne aus dem Paket, das GitHub zweimal täglich erzeugt.
-    nonisolated static var eingeschaltet: Bool {
-        get { UserDefaults.standard.object(forKey: "paket.an") as? Bool ?? !standardAdresse.isEmpty }
-        set { UserDefaults.standard.set(newValue, forKey: "paket.an") }
-    }
+    /// GitHub-Import ist immer an, sobald eine Adresse eingebaut ist
+    nonisolated static var eingeschaltet: Bool { !standardAdresse.isEmpty }
 
     /// GitHub erzeugt das Paket zweimal täglich – nach so vielen Stunden lohnt ein Blick auf ein neueres
     nonisolated static let stundenBisNeuePruefung: Double = 4
@@ -89,8 +77,9 @@ final class Datenpaket {
     // MARK: - Laden
 
     /// Lädt und übernimmt das Paket. Gibt `true` zurück, wenn es geklappt hat.
+    /// `erzwingen`: auch laden, wenn das Paket auf GitHub nicht neuer ist (Knopf „Datenpaket jetzt laden“)
     @discardableResult
-    func laden() async -> Bool {
+    func laden(erzwingen: Bool = false) async -> Bool {
         let basis = Self.adresse
         guard !Self.erzeugerModus, Self.eingeschaltet, !basis.isEmpty, !laedt,
               let url = URL(string: basis + Self.paketPfad), url.scheme == "https" else { return false }
@@ -98,7 +87,7 @@ final class Datenpaket {
         defer { laedt = false }
         do {
             // Zuerst die winzige info.json: Gibt es überhaupt ein neueres Paket? Sonst bleibt alles, wie es ist.
-            if let erstellt = await Self.erstelltAufGitHub(basis), let bekannt = paketErstellt, erstellt <= bekannt {
+            if !erzwingen, let erstellt = await Self.erstelltAufGitHub(basis), let bekannt = paketErstellt, erstellt <= bekannt {
                 UserDefaults.standard.set(Date.now, forKey: "paket.geprueft")
                 UserDefaults.standard.removeObject(forKey: "paket.fehlerSeit")
                 Systemmeldungen.shared.erledigt("datenpaket")

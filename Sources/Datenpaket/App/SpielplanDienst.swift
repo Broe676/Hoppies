@@ -95,26 +95,22 @@ final class SpielplanDienst {
 
     /// Über welchen Dienst kommt diese Liga gerade?
     /// Ein Dienst (API) hat Vorrang – die eigene CSV-Datei springt nur ein, wenn es keinen gibt (oder er nichts liefert)
-    /// Abgeschaltete Quellen (Steuerdatei oder Einstellungen) werden übersprungen – dann greift die nächste.
     func quelle(fuer ligaID: String) -> Quelle? {
         if Turnier.fuer(ligaID) != nil { return .turnier }
-        let openLigaDB = Fernsteuerung.aktiv("openLigaDB")
-        // Kürzel aus der Steuerdatei hat Vorrang (z. B. neues Europa-League-Kürzel zur neuen Saison)
-        if openLigaDB, let kuerzel = Fernsteuerung.openLigaDBKuerzel(ligaID) { return .openLigaDB(kuerzel) }
-        if openLigaDB, let dienst = Self.quellen[ligaID] { return dienst }
+        if let dienst = Self.quellen[ligaID] { return dienst }
         if let pokal = Pokal.mitID(ligaID) {
-            if openLigaDB, let kuerzel = entdeckt[ligaID] ?? pokal.aktuellesKuerzel { return .openLigaDB(kuerzel) }
-            if Fernsteuerung.aktiv("wikipedia"), let muster = Fernsteuerung.wikipediaTitel(ligaID) ?? pokal.wikiMuster {
+            if let kuerzel = entdeckt[ligaID] ?? pokal.aktuellesKuerzel { return .openLigaDB(kuerzel) }
+            if let muster = pokal.wikiMuster {
                 return .wikipediaPokal(muster)
             }
         }
-        if openLigaDB, let kuerzel = entdeckt[ligaID] { return .openLigaDB(kuerzel) }
+        if let kuerzel = entdeckt[ligaID] { return .openLigaDB(kuerzel) }
         // fixturedownload vor openfootball: openfootball wird seit Herbst 2026 kaum noch gepflegt
         if let kennung = fixtureDownloadKennung(ligaID) { return .fixtureDownload(kennung) }
-        if Fernsteuerung.aktiv("openfootball"), let pfad = openfootballVerfuegbar(ligaID) { return .openfootball(pfad) }
+        if let pfad = openfootballVerfuegbar(ligaID) { return .openfootball(pfad) }
         // Nur Ergebnisse (und die nächsten Tage) von football-data.co.uk – besser als gar kein Spielplan
-        if Fernsteuerung.aktiv("footballDataCoUk"), Self.footballDataCoUkLigen[ligaID] != nil { return .footballDataCoUk }
-        if Fernsteuerung.aktiv("fupa"), FuPa.unterstuetzt(ligaID), !fupaZuletztFehlgeschlagen(ligaID) {
+        if Self.footballDataCoUkLigen[ligaID] != nil { return .footballDataCoUk }
+        if FuPa.unterstuetzt(ligaID), !fupaZuletztFehlgeschlagen(ligaID) {
             return .fupa(FuPa.kennung(fuer: ligaID))
         }
         return eigene[ligaID] != nil ? .eigeneDatei : nil
@@ -125,16 +121,7 @@ final class SpielplanDienst {
     /// Ligen, die bei FuPa zuletzt nicht geklappt haben – nach einem Tag wird es erneut versucht
     @ObservationIgnored private var fupaFehlt: [String: Date] = (UserDefaults.standard.dictionary(forKey: "fupaFehlt") as? [String: Date]) ?? [:]
 
-    /// Nach dem Ändern einer FuPa-Adresse: Sperre aufheben und die Liga sofort neu laden
-    func fupaNeuLaden(_ ligaID: String) async {
-        fupaFehlt[ligaID] = nil
-        UserDefaults.standard.set(fupaFehlt, forKey: "fupaFehlt")
-        await laden(ligaID, erzwingen: true)
-    }
-
-    /// Hat FuPa für diese Liga zuletzt nicht geklappt?
-    func fupaFehler(_ ligaID: String) -> Bool { fupaFehlt[ligaID] != nil }
-
+    /// Hat FuPa für diese Liga zuletzt nicht geklappt? (dann einen Tag lang nicht erneut versuchen)
     private func fupaZuletztFehlgeschlagen(_ ligaID: String) -> Bool {
         guard let datum = fupaFehlt[ligaID] else { return false }
         return Date.now.timeIntervalSince(datum) < 24 * 60 * 60
@@ -334,7 +321,7 @@ final class SpielplanDienst {
             }
         }
         // OpenLigaDB-Community-Ligen (z. B. Premier League, Eredivisie)
-        if Fernsteuerung.aktiv("openLigaDB"), let kuerzel = Self.openLigaDBZweitquellen[ligaID] {
+        if let kuerzel = Self.openLigaDBZweitquellen[ligaID] {
             if case .openLigaDB = hauptquelle {} else {
                 let spiele = (try? await Self.ladeOpenLigaDB(kuerzel, ligaID: ligaID, ligaName: ligaName, kandidaten: kandidaten)) ?? []
                 listen.append(.init(quelle: "openLigaDBCommunity", spiele: spiele))
@@ -376,9 +363,7 @@ final class SpielplanDienst {
 
     /// Kennung bei fixturedownload (mit Saisonjahr), falls die Liga dort steht
     func fixtureDownloadKennung(_ ligaID: String) -> String? {
-        guard Fernsteuerung.aktiv("fixtureDownload"),
-              let kennung = Fernsteuerung.fixtureDownloadKennung(ligaID) ?? Self.fixtureDownloadLigen[ligaID] ?? Self.fixtureDownloadErsatz[ligaID]
-        else { return nil }
+        guard let kennung = Self.fixtureDownloadLigen[ligaID] ?? Self.fixtureDownloadErsatz[ligaID] else { return nil }
         // Saisonjahr: Beginn der Saison bzw. das Kalenderjahr (MLS)
         let kalenderjahr = Ligenverzeichnis.laender.flatMap(\.ligen).first { $0.id == ligaID }
             .flatMap { TabellenDienst.quelle(fuer: $0)?.0.kalenderjahr } ?? false
@@ -398,7 +383,7 @@ final class SpielplanDienst {
         // Ligen mit freier Quelle: openfootball, fixturedownload oder football-data.co.uk
         let offen = Ligenverzeichnis.laender.flatMap(\.ligen).map(\.id).filter {
             openfootballVerfuegbar($0) != nil || fixtureDownloadKennung($0) != nil
-                || (Fernsteuerung.aktiv("footballDataCoUk") && Self.footballDataCoUkLigen[$0] != nil)
+                || Self.footballDataCoUkLigen[$0] != nil
         }
         let mitTermin = eigeneTermine.keys.compactMap { $0.components(separatedBy: "#").first }
         let fupa = Ligenverzeichnis.laender.flatMap(\.ligen).map(\.id).filter { FuPa.unterstuetzt($0) }

@@ -51,9 +51,7 @@ melden("Vereinsverzeichnis gelesen: \(Vereinsverzeichnis.alle.count) Vereine")
 let spielplan = SpielplanDienst.shared
 spielplan.gespeicherteLaden()
 
-// 2. Steuerdatei, Ligen und neue OpenLigaDB-Ligen
-await Fernsteuerung.shared.laden()
-melden("Steuerdatei geladen")
+// 2. Ligen und neue OpenLigaDB-Ligen
 await LigenAktualisierung.shared.automatischPruefen()
 melden("Ligen geprüft")
 await spielplan.openLigaDBEntdecken()

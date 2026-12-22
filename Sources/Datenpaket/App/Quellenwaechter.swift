@@ -6,7 +6,7 @@ import FoundationNetworking
 /// Beobachtet, ob jede Datenquelle noch Daten liefert.
 /// Eine einzelne leere Liga ist normal (Sommerpause, neue Saison noch nicht angelegt) –
 /// liefert eine Quelle aber mehrere Tage lang bei KEINER Liga etwas, hat sich vermutlich ihr Format oder ihre Adresse geändert.
-/// Dann erscheint ein Hinweis unter Benachrichtigungen, mit dem Weg zur Lösung (Steuerdatei bzw. Einstellungen).
+/// Dann erscheint ein Hinweis unter Benachrichtigungen.
 enum Quellenwaechter {
     /// Ab so vielen Tagen ohne einen einzigen Erfolg wird gemeldet
     static let tageBisHinweis: Double = 3
@@ -54,7 +54,7 @@ enum Quellenwaechter {
                 let tage = Int(Date.now.timeIntervalSince(seit) / (24 * 3600))
                 Systemmeldungen.shared.melden(
                     "quelle|" + quelle, bereich: name,
-                    text: String(localized: "\(name) liefert seit \(tage) Tagen keine Daten mehr. Vermutlich hat sich die Adresse oder das Format geändert. Lösung: Adresse in der Steuerdatei bzw. unter Einstellungen → Datenquellen anpassen oder die Quelle dort ausschalten. Bis dahin zeigt die App die zuletzt geladenen Daten."))
+                    text: String(localized: "\(name) liefert seit \(tage) Tagen keine Daten mehr. Vermutlich hat sich die Adresse oder das Format geändert. Bis dahin zeigt die App die zuletzt geladenen Daten."))
             }
         }
         alle[quelle] = stand

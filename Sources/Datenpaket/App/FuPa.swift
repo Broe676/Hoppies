@@ -31,53 +31,17 @@ enum FuPa {
         return teile.joined(separator: "-")
     }
 
-    // MARK: - Anpassbare Adressen (Einstellungen → FuPa), falls FuPa etwas umstellt
+    // MARK: - Adressen
 
-    /// Vorlage der Ligaseite mit den Mannschaften; „{liga}“ wird durch die Kennung der Liga ersetzt.
-    /// Kommt aus der Fernsteuerung (Einstellungen → Datenquellen bzw. Steuerdatei)
+    /// Vorlage der Ligaseite mit den Mannschaften; „{liga}“ wird durch die Kennung der Liga ersetzt
     static var ligaseiteVorlage: String { Fernsteuerung.adresse(.fupaLigaseite) }
 
     /// Vorlage des Kalenders einer Mannschaft; „{team}“ wird durch die Kennung der Mannschaft ersetzt
     static var kalenderVorlage: String { Fernsteuerung.adresse(.fupaKalender) }
 
-    /// Selbst eingetragene Kennungen je Liga (Liga-ID → Kennung)
-    private static var eigeneKennungen: [String: String] {
-        get { UserDefaults.standard.dictionary(forKey: "fupaEigeneKennung") as? [String: String] ?? [:] }
-        set { UserDefaults.standard.set(newValue, forKey: "fupaEigeneKennung") }
-    }
-
-    /// Kennung, die für eine Liga verwendet wird – selbst eingetragen oder aus dem Namen gebildet
+    /// Kennung, die für eine Liga verwendet wird – aus dem Liganamen gebildet
     static func kennung(fuer ligaID: String) -> String {
-        eigeneKennungen[ligaID] ?? ligaKennung(ligaID.components(separatedBy: "|").last ?? "")
-    }
-
-    static func hatEigeneKennung(_ ligaID: String) -> Bool { eigeneKennungen[ligaID] != nil }
-
-    /// Kennung selbst festlegen – auch ein ganzer Link wie „https://www.fupa.net/league/oberliga-hamburg“ geht.
-    /// `nil` oder leer: wieder aus dem Liganamen bilden
-    static func kennungSetzen(_ eingabe: String?, fuer ligaID: String) {
-        var text = (eingabe ?? "").trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
-        if let bereich = text.range(of: "/league/") {
-            text = String(text[bereich.upperBound...]).components(separatedBy: CharacterSet(charactersIn: "/?#")).first ?? ""
-        }
-        var alle = eigeneKennungen
-        alle[ligaID] = text.isEmpty || text == ligaKennung(ligaID.components(separatedBy: "|").last ?? "") ? nil : text
-        eigeneKennungen = alle
-    }
-
-    /// Adresse der Ligaseite – zum Ansehen in Safari
-    static func ligaAdresse(_ ligaID: String) -> URL? {
-        URL(string: ligaseiteVorlage.replacingOccurrences(of: "{liga}", with: kennung(fuer: ligaID)))
-    }
-
-    /// Prüft eine Kennung: Wie viele Mannschaften stehen auf der Ligaseite? (für „Prüfen“ in den Einstellungen)
-    static func pruefen(_ ligaID: String) async -> Result<Int, Error> {
-        do {
-            let teams = try await mannschaften(kennung(fuer: ligaID), ligaID: ligaID, frisch: true)
-            return .success(teams.count)
-        } catch {
-            return .failure(error)
-        }
+        ligaKennung(ligaID.components(separatedBy: "|").last ?? "")
     }
 
     enum Fehler: LocalizedError {
@@ -166,7 +130,6 @@ enum FuPa {
         // Im GitHub-Generator gibt es keine Wappen – Logos lädt jede App selbst
         return
         #else
-        guard Fernsteuerung.aktiv("fupa") else { return }
         var geladen: [(name: String, daten: Data)] = []
         var gesehen = Set<String>()
         for logo in logos where gesehen.insert(logo.name).inserted {

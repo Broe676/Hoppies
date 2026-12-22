@@ -52,21 +52,11 @@ struct LigaQuelle {
 
     func titel(fuer saison: Saison) -> String {
         let text = kalenderjahr ? String(Saison.aktuellesKalenderjahr) : (wiki == "en" ? saison.englisch : saison.deutsch)
-        // Seitentitel aus der Steuerdatei hat Vorrang (z. B. nach einer Umbenennung der Liga)
-        let muster = Fernsteuerung.wikipediaTitel(land + "|" + liga) ?? titelMuster
-        return muster.replacingOccurrences(of: "{saison}", with: text)
+        return titelMuster.replacingOccurrences(of: "{saison}", with: text)
     }
 
-    /// Alle Ligen, die die App kennt – eingebaute plus zusätzliche aus der Steuerdatei
-    static var alle: [LigaQuelle] {
-        let zusatz = Fernsteuerung.zusatzLigenCache.map {
-            LigaQuelle(land: $0.land, stufe: $0.stufe, liga: $0.liga, wiki: $0.wiki, titelMuster: $0.titelMuster,
-                       abschnitt: $0.abschnitt, kalenderjahr: $0.kalenderjahr ?? false)
-        }
-        return zusatz.isEmpty ? eingebaut : eingebaut + zusatz.filter { z in !eingebaut.contains { $0.land == z.land && $0.liga == z.liga } }
-    }
-
-    private static let eingebaut: [LigaQuelle] = deutschland + europa + weitereUEFA + welt
+    /// Alle Ligen, die die App kennt
+    static let alle: [LigaQuelle] = deutschland + europa + weitereUEFA + welt
 
     private static let deutschland: [LigaQuelle] = [
         LigaQuelle(land: "DE", stufe: 1, liga: "Bundesliga", wiki: "de", titelMuster: "Fußball-Bundesliga {saison}"),

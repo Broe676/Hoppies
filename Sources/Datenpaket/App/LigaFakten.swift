@@ -70,7 +70,7 @@ final class FaktenDienst {
             let unvollstaendig = vorhanden.torschuetzen.isEmpty && (liga.landCode == "DE" || vorhanden.istLeer)
             if frisch || (nurOhneDaten && !unvollstaendig) { return }
         }
-        guard Fernsteuerung.aktiv("wikipedia"), !laedt.contains(liga.id), let (quelle, staffel) = TabellenDienst.quelle(fuer: liga) else { return }
+        guard !laedt.contains(liga.id), let (quelle, staffel) = TabellenDienst.quelle(fuer: liga) else { return }
         laedt.insert(liga.id)
         defer { laedt.remove(liga.id) }
 
@@ -106,7 +106,7 @@ final class FaktenDienst {
         if !ergebnis.torschuetzen.isEmpty { ergebnis.scorerQuelle = "Wikipedia" }
         // Deutsche Ligen: Torjäger und Vorlagen von FuPa – aktueller und vollständiger als Wikipedia
         Quellenwaechter.ergebnis("wikipediaFakten", erfolg: !ergebnis.istLeer)
-        if liga.landCode == "DE", Fernsteuerung.aktiv("fupa") {
+        if liga.landCode == "DE" {
             let liste = await FuPa.torjaeger(ligaID: liga.id, kandidaten: liga.vereine) ?? []
             Quellenwaechter.ergebnis("fupaTorjaeger", erfolg: !liste.isEmpty)
             guard !liste.isEmpty else { return speichern(ergebnis, id: liga.id) }
