@@ -1,0 +1,2980 @@
+{
+  "eintraege" : [
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AD|Primera Divisió",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AD|Segona Divisió",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AE|UAE Pro League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AL|Kategoria Superiore",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AL|Kategoria e Parë",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AM|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 63,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AR|Copa Argentina",
+      "letztesErgebnis" : "2026-12-01T23:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 63,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 509,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AR|Liga Profesional",
+      "letztesErgebnis" : "2026-12-12T22:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 509,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AR|Primera Nacional",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AT|2. Liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 96,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AT|Bundesliga",
+      "letztesErgebnis" : "2026-12-13T16:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 96,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 56,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AT|ÖFB-Cup",
+      "letztesErgebnis" : "2026-10-29T17:00:00Z",
+      "naechstesSpiel" : "2027-02-09T19:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 60,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 46,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AU|A-League Men",
+      "letztesErgebnis" : "2026-12-21T08:00:00Z",
+      "naechstesSpiel" : "2026-12-26T08:40:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 156,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 31,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AU|Australia Cup",
+      "letztesErgebnis" : "2026-10-10T08:50:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 31,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AZ|Birinci Divizion",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "AZ|Premyer Liqa",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BA|Premijer liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BA|Prva liga FBiH",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BD|Football League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 40,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BE|Belgischer Pokal",
+      "letztesErgebnis" : "2026-12-06T17:30:00Z",
+      "naechstesSpiel" : "2027-02-02T20:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 44,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BE|Challenger Pro League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 135,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BE|Jupiler Pro League",
+      "letztesErgebnis" : "2026-12-20T18:15:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 135,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 42,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BG|Bulgarischer Pokal",
+      "letztesErgebnis" : "2026-12-15T16:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 42,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BG|Parva Liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BG|Vtora Liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BO|División Profesional",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 154,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BR|Copa do Brasil",
+      "letztesErgebnis" : "2026-12-05T19:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 155,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 380,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BR|Série A",
+      "letztesErgebnis" : "2026-12-03T00:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataOrg",
+      "spiele" : 380,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BR|Série B",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BY|Perschaja Liha",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "BY|Wyschejschaja Liha",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CA|Canadian Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CH|Challenge League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 56,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CH|Schweizer Cup",
+      "letztesErgebnis" : "2026-12-03T19:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 56,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 107,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CH|Super League",
+      "letztesErgebnis" : "2026-12-20T15:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 107,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 29,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CL|Copa Chile",
+      "letztesErgebnis" : "2026-12-13T21:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 29,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CL|Liga de Ascenso",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CL|Liga de Primera",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CN|League One",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 240,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CN|Super League",
+      "letztesErgebnis" : "2026-11-08T07:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 240,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CO|Liga BetPlay",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CO|Torneo BetPlay",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CY|First Division",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CY|Second Division",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CZ|Chance Liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "CZ|Národní liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 144,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|2. Bundesliga",
+      "letztesErgebnis" : "2026-12-20T12:30:00Z",
+      "naechstesSpiel" : "2027-01-15T17:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "openLigaDB",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 180,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|3. Liga",
+      "letztesErgebnis" : "2026-12-20T18:30:00Z",
+      "naechstesSpiel" : "2027-01-15T18:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "openLigaDB",
+      "spiele" : 380,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 178,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Bayernliga Nord",
+      "letztesErgebnis" : "2026-12-05T13:00:00Z",
+      "naechstesSpiel" : "2027-02-27T13:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 179,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Bayernliga Süd",
+      "letztesErgebnis" : "2026-11-28T13:00:00Z",
+      "naechstesSpiel" : "2027-02-27T13:00:00Z",
+      "ohneErgebnis" : 1,
+      "quelle" : "fupa",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 135,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Bremen-Liga",
+      "letztesErgebnis" : "2026-12-13T13:00:00Z",
+      "naechstesSpiel" : "2027-02-05T18:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 240,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 118,
+      "beendet" : 126,
+      "ergaenzt" : [
+
+      ],
+      "hinweis" : "Info: 118 kommende Termine weichen zwischen den Quellen ab (es gilt openLigaDB).",
+      "id" : "DE|Bundesliga",
+      "letztesErgebnis" : "2026-12-20T18:30:00Z",
+      "naechstesSpiel" : "2027-01-08T19:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "openLigaDB",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 56,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|DFB-Pokal",
+      "letztesErgebnis" : "2026-12-02T19:45:00Z",
+      "naechstesSpiel" : "2027-02-02T19:45:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "openLigaDB",
+      "spiele" : 60,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 180,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Hessenliga",
+      "letztesErgebnis" : "2026-12-05T14:00:00Z",
+      "naechstesSpiel" : "2027-02-14T13:00:00Z",
+      "ohneErgebnis" : 1,
+      "quelle" : "fupa",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 112,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Mittelrheinliga",
+      "letztesErgebnis" : "2026-12-13T14:45:00Z",
+      "naechstesSpiel" : "2027-02-14T14:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 240,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 120,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|NOFV-Oberliga Nord",
+      "letztesErgebnis" : "2026-12-20T13:00:00Z",
+      "naechstesSpiel" : "2027-02-14T12:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 240,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 109,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|NOFV-Oberliga Süd",
+      "letztesErgebnis" : "2026-12-19T12:00:00Z",
+      "naechstesSpiel" : "2027-02-14T12:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 240,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 170,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Oberliga Baden-Württemberg",
+      "letztesErgebnis" : "2026-12-06T13:00:00Z",
+      "naechstesSpiel" : "2027-02-14T14:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 165,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Oberliga Hamburg",
+      "letztesErgebnis" : "2026-12-13T13:30:00Z",
+      "naechstesSpiel" : "2027-01-22T18:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 150,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Oberliga Niederrhein",
+      "letztesErgebnis" : "2026-12-20T13:15:00Z",
+      "naechstesSpiel" : "2027-01-29T18:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 129,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Oberliga Niedersachsen",
+      "letztesErgebnis" : "2026-12-06T14:00:00Z",
+      "naechstesSpiel" : "2027-02-13T13:00:00Z",
+      "ohneErgebnis" : 2,
+      "quelle" : "fupa",
+      "spiele" : 240,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 175,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Oberliga Rheinland-Pfalz\/Saar",
+      "letztesErgebnis" : "2026-12-06T14:00:00Z",
+      "naechstesSpiel" : "2027-02-20T13:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 146,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Oberliga Schleswig-Holstein",
+      "letztesErgebnis" : "2026-12-06T13:00:00Z",
+      "naechstesSpiel" : "2027-02-21T12:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 240,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 144,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Oberliga Westfalen",
+      "letztesErgebnis" : "2026-12-13T14:30:00Z",
+      "naechstesSpiel" : "2027-02-06T13:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 185,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Regionalliga Bayern",
+      "letztesErgebnis" : "2026-12-05T13:00:00Z",
+      "naechstesSpiel" : "2027-02-13T13:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 342,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 73,
+      "beendet" : 175,
+      "ergaenzt" : [
+
+      ],
+      "hinweis" : "Info: 73 kommende Termine weichen zwischen den Quellen ab (es gilt fupa).",
+      "id" : "DE|Regionalliga Nord",
+      "letztesErgebnis" : "2026-12-11T18:30:00Z",
+      "naechstesSpiel" : "2027-02-05T18:00:00Z",
+      "ohneErgebnis" : 1,
+      "quelle" : "fupa",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 126,
+      "beendet" : 172,
+      "ergaenzt" : [
+        "fupa"
+      ],
+      "hinweis" : "Info: 126 kommende Termine weichen zwischen den Quellen ab (es gilt openLigaDB).",
+      "id" : "DE|Regionalliga Nordost",
+      "letztesErgebnis" : "2026-12-12T12:00:00Z",
+      "naechstesSpiel" : "2027-02-13T12:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "openLigaDB",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 166,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Regionalliga Südwest",
+      "letztesErgebnis" : "2026-12-06T13:00:00Z",
+      "naechstesSpiel" : "2027-02-20T13:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 169,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DE|Regionalliga West",
+      "letztesErgebnis" : "2026-12-13T13:00:00Z",
+      "naechstesSpiel" : "2027-02-05T18:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fupa",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DK|1. Division",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 102,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DK|Superliga",
+      "letztesErgebnis" : "2026-12-07T18:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 102,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DZ|Ligue 1",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "DZ|Ligue 2",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "EC|LigaPro Serie A",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "EE|Esiliiga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "EE|Meistriliiga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "EG|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 119,
+      "ergaenzt" : [
+
+      ],
+      "id" : "ES|Copa del Rey",
+      "letztesErgebnis" : "2026-12-17T20:00:00Z",
+      "naechstesSpiel" : "2027-01-05T20:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 128,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 1,
+      "beendet" : 172,
+      "ergaenzt" : [
+
+      ],
+      "id" : "ES|LaLiga",
+      "letztesErgebnis" : "2026-12-21T20:00:00Z",
+      "naechstesSpiel" : "2027-01-02T13:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 380,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 209,
+      "ergaenzt" : [
+
+      ],
+      "id" : "ES|LaLiga Hypermotion",
+      "letztesErgebnis" : "2026-12-21T19:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 209,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 108,
+      "ergaenzt" : [
+
+      ],
+      "id" : "EU|Champions League",
+      "letztesErgebnis" : "2026-12-09T20:00:00Z",
+      "naechstesSpiel" : "2027-01-19T17:45:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "openLigaDB",
+      "spiele" : 144,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 108,
+      "ergaenzt" : [
+
+      ],
+      "id" : "EU|Conference League",
+      "letztesErgebnis" : "2026-12-17T20:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "openLigaDB",
+      "spiele" : 108,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 108,
+      "ergaenzt" : [
+
+      ],
+      "id" : "EU|Europa League",
+      "letztesErgebnis" : "2026-12-10T20:00:00Z",
+      "naechstesSpiel" : "2027-01-21T17:45:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "openLigaDB",
+      "spiele" : 144,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 294,
+      "ergaenzt" : [
+
+      ],
+      "id" : "FI|Finnischer Pokal",
+      "letztesErgebnis" : "2026-09-05T15:10:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 294,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 179,
+      "ergaenzt" : [
+
+      ],
+      "id" : "FI|Veikkausliiga",
+      "letztesErgebnis" : "2026-11-08T13:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 179,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "FI|Ykkösliiga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "FJ|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "FO|1. deild",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "FO|Betri deildin",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 170,
+      "ergaenzt" : [
+
+      ],
+      "id" : "FR|Coupe de France",
+      "letztesErgebnis" : "2026-12-20T19:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 170,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 84,
+      "beendet" : 126,
+      "ergaenzt" : [
+
+      ],
+      "hinweis" : "Info: 84 kommende Termine weichen zwischen den Quellen ab (es gilt fixtureDownload).",
+      "id" : "FR|Ligue 1",
+      "letztesErgebnis" : "2026-12-13T19:45:00Z",
+      "naechstesSpiel" : "2027-01-02T16:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 135,
+      "ergaenzt" : [
+
+      ],
+      "id" : "FR|Ligue 2",
+      "letztesErgebnis" : "2026-12-14T19:45:00Z",
+      "naechstesSpiel" : "2027-01-02T18:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 264,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-ENG|Championship",
+      "letztesErgebnis" : "2026-12-19T15:00:00Z",
+      "naechstesSpiel" : "2026-12-26T12:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataOrg",
+      "spiele" : 552,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 60,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-ENG|FA Cup",
+      "letztesErgebnis" : "2026-12-07T19:30:00Z",
+      "naechstesSpiel" : "2027-01-08T19:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 92,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 231,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-ENG|League One",
+      "letztesErgebnis" : "2026-12-19T15:00:00Z",
+      "naechstesSpiel" : "2026-12-26T15:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 552,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 238,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-ENG|League Two",
+      "letztesErgebnis" : "2026-12-20T13:00:00Z",
+      "naechstesSpiel" : "2026-12-26T15:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 552,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 160,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-ENG|Premier League",
+      "letztesErgebnis" : "2026-12-21T20:00:00Z",
+      "naechstesSpiel" : "2026-12-26T12:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 380,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-NIR|Championship",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-NIR|Premiership",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 94,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-SCT|Championship",
+      "letztesErgebnis" : "2026-12-19T15:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 94,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 111,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-SCT|Premiership",
+      "letztesErgebnis" : "2026-12-20T14:30:00Z",
+      "naechstesSpiel" : "2026-12-26T15:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 198,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 105,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-SCT|Scottish Cup",
+      "letztesErgebnis" : "2026-11-28T15:00:00Z",
+      "naechstesSpiel" : "2027-01-15T19:45:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 121,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-WLS|Cymru North",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-WLS|Cymru Premier",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GB-WLS|Cymru South",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GE|Erovnuli Liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GE|Erovnuli Liga 2",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GH|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GI|Gibraltar Football League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 44,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GR|Griechischer Pokal",
+      "letztesErgebnis" : "2026-12-02T17:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 44,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 104,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GR|Super League",
+      "letztesErgebnis" : "2026-12-20T17:30:00Z",
+      "naechstesSpiel" : "2026-12-23T18:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 105,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "GR|Super League 2",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "HK|First Division",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "HK|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "HR|Prva NL",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "HR|SuperSport HNL",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 201,
+      "ergaenzt" : [
+
+      ],
+      "id" : "HU|Magyar Kupa",
+      "letztesErgebnis" : "2027-02-10T16:00:00Z",
+      "naechstesSpiel" : "2027-02-10T14:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 210,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "HU|NB I",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "HU|NB II",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "ID|Championship",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "ID|Super League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 40,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IE|FAI Cup",
+      "letztesErgebnis" : "2026-10-10T14:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 42,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IE|First Division",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 181,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IE|Premier Division",
+      "letztesErgebnis" : "2026-11-07T17:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 181,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IL|Liga Leumit",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IL|Ligat ha’Al",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "INT|EM",
+      "naechstesSpiel" : "2027-03-26T17:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 140,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 48,
+      "ergaenzt" : [
+
+      ],
+      "id" : "INT|Nations League A",
+      "letztesErgebnis" : "2026-11-17T19:45:00Z",
+      "naechstesSpiel" : "2027-03-25T19:45:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 64,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 48,
+      "ergaenzt" : [
+
+      ],
+      "id" : "INT|Nations League B",
+      "letztesErgebnis" : "2026-11-17T19:45:00Z",
+      "naechstesSpiel" : "2027-03-25T17:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 64,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 48,
+      "ergaenzt" : [
+
+      ],
+      "id" : "INT|Nations League C",
+      "letztesErgebnis" : "2026-11-16T17:00:00Z",
+      "naechstesSpiel" : "2027-03-25T17:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 56,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 12,
+      "ergaenzt" : [
+
+      ],
+      "id" : "INT|Nations League D",
+      "letztesErgebnis" : "2026-11-16T19:45:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 12,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 308,
+      "ergaenzt" : [
+
+      ],
+      "id" : "INT|WM",
+      "letztesErgebnis" : "2026-07-19T01:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 308,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IN|Indian Football League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IN|Indian Super League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IQ|Premier Division",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IQ|Stars League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IR|Azadegan League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IR|Persian Gulf Pro League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IS|Besta deild",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 30,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IT|Coppa Italia",
+      "letztesErgebnis" : "2026-12-16T20:00:00Z",
+      "naechstesSpiel" : "2027-01-12T20:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 36,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 160,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IT|Serie A",
+      "letztesErgebnis" : "2026-12-20T19:45:00Z",
+      "naechstesSpiel" : "2027-01-02T11:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 380,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 180,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IT|Serie B",
+      "letztesErgebnis" : "2026-12-20T16:15:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 180,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "JM|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "JO|First Division",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "JO|Pro League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 126,
+      "ergaenzt" : [
+
+      ],
+      "id" : "JP|Emperor's Cup",
+      "letztesErgebnis" : "2026-12-09T10:05:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 126,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 199,
+      "ergaenzt" : [
+
+      ],
+      "id" : "JP|J1 League",
+      "letztesErgebnis" : "2026-12-19T07:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 199,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "JP|J2 League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "KG|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "KH|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "KR|K League 1",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "KR|K League 2",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "KW|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "KZ|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "LB|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "LT|Toplyga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "LU|BGL Ligue",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "LU|Ehrenpromotion",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "LV|Virslīga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MA|Botola 2",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MA|Botola Pro",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MD|Liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MD|Liga 1",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "ME|Druga CFL",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "ME|Prva CFL",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MK|Prva Liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MK|Vtora Liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MT|Challenge League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MT|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MV|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 167,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MX|Liga MX",
+      "letztesErgebnis" : "2026-12-14T02:07:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 167,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MX|Liga de Expansión MX",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MY|A1 Semi-Pro League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "MY|Super League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "NG|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "NI|Liga Primera",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 202,
+      "beendet" : 151,
+      "ergaenzt" : [
+
+      ],
+      "hinweis" : "Info: 202 kommende Termine weichen zwischen den Quellen ab (es gilt openLigaDB).",
+      "id" : "NL|Eredivisie",
+      "letztesErgebnis" : "2026-12-20T19:00:00Z",
+      "naechstesSpiel" : "2027-01-08T19:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "openLigaDB",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 84,
+      "ergaenzt" : [
+
+      ],
+      "id" : "NL|KNVB-Beker",
+      "letztesErgebnis" : "2026-12-17T17:45:00Z",
+      "naechstesSpiel" : "2027-01-12T17:45:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 92,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "NL|Keuken Kampioen Divisie",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "NO|1. divisjon",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 240,
+      "ergaenzt" : [
+
+      ],
+      "id" : "NO|Eliteserien",
+      "letztesErgebnis" : "2026-12-13T16:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 240,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 79,
+      "ergaenzt" : [
+
+      ],
+      "id" : "NO|Norwegischer Pokal",
+      "letztesErgebnis" : "2026-04-22T18:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 79,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "NZ|National League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "PE|Liga 1",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "PE|Liga 2",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "PF|Ligue 1",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "PH|Football League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 162,
+      "ergaenzt" : [
+
+      ],
+      "id" : "PL|Ekstraklasa",
+      "letztesErgebnis" : "2026-12-17T19:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 162,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "PL|I liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 123,
+      "ergaenzt" : [
+
+      ],
+      "id" : "PL|Polnischer Pokal",
+      "letztesErgebnis" : "2026-12-09T14:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 123,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "PT|Liga Portugal 2",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 7,
+      "beendet" : 133,
+      "ergaenzt" : [
+        "footballDataOrg"
+      ],
+      "hinweis" : "Info: 7 kommende Termine weichen zwischen den Quellen ab (es gilt fixtureDownload).",
+      "id" : "PT|Primeira Liga",
+      "letztesErgebnis" : "2026-12-22T18:45:00Z",
+      "naechstesSpiel" : "2026-12-27T15:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "PY|Copa de Primera",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "PY|División Intermedia",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "QA|Stars League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 143,
+      "ergaenzt" : [
+
+      ],
+      "id" : "RO|Cupa României",
+      "letztesErgebnis" : "2026-12-03T18:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 144,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 159,
+      "ergaenzt" : [
+
+      ],
+      "id" : "RO|Liga I",
+      "letztesErgebnis" : "2026-12-21T18:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 159,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "RO|Liga II",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "RS|Prva liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "RS|Superliga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "RU|Perwaja Liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "RU|Premjer-Liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 127,
+      "ergaenzt" : [
+
+      ],
+      "id" : "RU|Russischer Pokal",
+      "letztesErgebnis" : "2026-11-26T16:30:00Z",
+      "naechstesSpiel" : "2027-06-06T12:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 128,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "SA|Saudi Pro League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 240,
+      "ergaenzt" : [
+
+      ],
+      "id" : "SE|Allsvenskan",
+      "letztesErgebnis" : "2026-11-29T14:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "footballDataCoUk",
+      "spiele" : 240,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "SE|Superettan",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "SG|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "SI|PrvaLiga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 92,
+      "ergaenzt" : [
+
+      ],
+      "id" : "SI|Slowenischer Pokal",
+      "letztesErgebnis" : "2026-09-16T17:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 92,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "SK|2. liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "SK|Niké liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "SM|Campionato Sammarinese",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "SV|Primera División",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "SY|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "TH|Thai League 1",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "TH|Thai League 2",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "TJ|Higher League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "TM|Ýokary Liga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "TN|Ligue 1",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "TN|Ligue 2",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "TR|1. Lig",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 144,
+      "ergaenzt" : [
+
+      ],
+      "id" : "TR|Süper Lig",
+      "letztesErgebnis" : "2026-12-21T17:00:00Z",
+      "naechstesSpiel" : "2027-01-15T17:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 306,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 118,
+      "ergaenzt" : [
+
+      ],
+      "id" : "TR|Türkischer Pokal",
+      "letztesErgebnis" : "2026-12-22T15:30:00Z",
+      "naechstesSpiel" : "2026-12-23T10:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 130,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "TW|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "UA|Perscha Liha",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "UA|Premjer-Liha",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 59,
+      "ergaenzt" : [
+
+      ],
+      "id" : "UA|Ukrainischer Pokal",
+      "letztesErgebnis" : "2026-10-29T16:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 59,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "UG|Premier League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 511,
+      "ergaenzt" : [
+        "footballDataCoUk"
+      ],
+      "id" : "US|Major League Soccer",
+      "letztesErgebnis" : "2026-12-19T02:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 511,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 78,
+      "ergaenzt" : [
+
+      ],
+      "id" : "US|U.S. Open Cup",
+      "letztesErgebnis" : "2026-09-16T13:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "wikipediaPokal",
+      "spiele" : 78,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "UY|Liga AUF Uruguaya",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "UY|Segunda División",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "UZ|Pro League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "UZ|Super League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "VE|Liga FUTVE",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "VN|V.League 1",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "VN|V.League 2",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "W|Frauen-Bundesliga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 54,
+      "ergaenzt" : [
+
+      ],
+      "id" : "W|Women's Champions League",
+      "letztesErgebnis" : "2026-12-16T20:00:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "openLigaDB",
+      "spiele" : 54,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 91,
+      "ergaenzt" : [
+
+      ],
+      "id" : "W|Women's Super League",
+      "letztesErgebnis" : "2026-12-20T14:30:00Z",
+      "naechstesSpiel" : "2027-01-10T12:30:00Z",
+      "ohneErgebnis" : 0,
+      "quelle" : "fixtureDownload",
+      "spiele" : 182,
+      "status" : "ok"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "XK|Superliga",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "ZA|Betway Premiership",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "ZA|Motsepe Foundation Championship",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "ZM|Super League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "ZW|Premier Soccer League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    }
+  ],
+  "erstellt" : "2026-12-22T21:10:13Z",
+  "quellen" : [
+    {
+      "erfolge" : 13,
+      "fehlschlaege" : 0,
+      "name" : "fixtureDownload"
+    },
+    {
+      "erfolge" : 19,
+      "fehlschlaege" : 0,
+      "name" : "footballDataCoUk"
+    },
+    {
+      "erfolge" : 3,
+      "fehlschlaege" : 0,
+      "name" : "footballDataOrg"
+    },
+    {
+      "erfolge" : 19,
+      "fehlschlaege" : 0,
+      "name" : "fupa"
+    },
+    {
+      "erfolge" : 10,
+      "fehlschlaege" : 0,
+      "name" : "openLigaDB"
+    },
+    {
+      "erfolge" : 33,
+      "fehlschlaege" : 0,
+      "name" : "wikipediaPokal"
+    }
+  ],
+  "version" : 1
+}
