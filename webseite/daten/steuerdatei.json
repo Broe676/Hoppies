@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "stand": "2026-12-04",
+  "hinweis": "",
+  "adressen": {
+    "openLigaDB": "https://api.openligadb.de",
+    "openfootball": "https://raw.githubusercontent.com/openfootball/football.json/master/{pfad}.json",
+    "fixtureDownload": "https://fixturedownload.com/feed/json/{kennung}",
+    "fupaLigaseite": "https://www.fupa.net/league/{liga}/standing",
+    "fupaKalender": "https://api.fupa.net/v1/teams/{team}/matches.ics",
+    "wikipedia": "https://{wiki}.wikipedia.org/w/index.php"
+  },
+  "quellenAus": [],
+  "openLigaDB": {},
+  "fixtureDownload": {},
+  "wikipediaTitel": {},
+  "zusatzLigen": []
+}

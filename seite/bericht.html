@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GroundHoppies – Prüfbericht der Spielpläne</title>
+<style>
+  body { font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0; padding: 24px; color: #1d1d1f; background: #f5f5f7; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  .stand { color: #6e6e73; margin-bottom: 16px; }
+  .kacheln { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+  .kachel { background: #fff; border-radius: 12px; padding: 12px 16px; min-width: 110px; }
+  .kachel b { display: block; font-size: 24px; }
+  input { padding: 8px 10px; border-radius: 8px; border: 1px solid #ccc; width: 260px; margin-bottom: 12px; }
+  table { border-collapse: collapse; width: 100%; background: #fff; border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eee; vertical-align: top; }
+  th { background: #fafafa; font-weight: 600; position: sticky; top: 0; }
+  .ampel { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+  .ok { background: #34c759; } .warnung { background: #ff9f0a; } .fehler { background: #ff3b30; } .ohneSpielplan { background: #c7c7cc; }
+  .hinweis { color: #6e6e73; font-size: 13px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #f5f5f7; } .kachel, table { background: #1c1c1e; } th { background: #2c2c2e; }
+    th, td { border-color: #333; } input { background: #1c1c1e; color: #f5f5f7; border-color: #444; }
+  }
+</style>
+</head>
+<body>
+<h1>Prüfbericht der Spielpläne</h1>
+<div class="stand" id="stand">Wird geladen …</div>
+<div class="kacheln" id="kacheln"></div>
+<input id="filter" placeholder="Liga oder Land filtern …">
+<table>
+  <thead><tr><th>Wettbewerb</th><th>Quelle</th><th>Spiele</th><th>Letztes Ergebnis</th><th>Nächstes Spiel</th><th>Hinweis</th></tr></thead>
+  <tbody id="zeilen"></tbody>
+</table>
+<script>
+const datum = d => d ? new Date(d).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" }) : "–";
+const reihenfolge = { fehler: 0, warnung: 1, ok: 2, ohneSpielplan: 3 };
+const namen = { ok: "In Ordnung", warnung: "Warnungen", fehler: "Fehler", ohneSpielplan: "Ohne Spielplan" };
+fetch("daten/bericht.json", { cache: "no-store" }).then(r => r.json()).then(b => {
+  document.getElementById("stand").textContent = "Stand: " + datum(b.erstellt);
+  const zahl = s => b.eintraege.filter(e => e.status === s).length;
+  document.getElementById("kacheln").innerHTML = Object.keys(namen).map(s =>
+    `<div class="kachel"><span class="ampel ${s}"></span>${namen[s]}<b>${zahl(s)}</b></div>`).join("");
+  const eintraege = b.eintraege.sort((a, c) => reihenfolge[a.status] - reihenfolge[c.status] || a.id.localeCompare(c.id));
+  const zeichnen = f => {
+    document.getElementById("zeilen").innerHTML = eintraege
+      .filter(e => !f || e.id.toLowerCase().includes(f.toLowerCase()))
+      .map(e => `<tr><td><span class="ampel ${e.status}"></span>${e.id.replace("|", " · ")}</td>
+        <td>${e.quelle ?? "–"}${e.ergaenzt.length ? `<div class="hinweis">+ ${e.ergaenzt.join(", ")}</div>` : ""}</td>
+        <td>${e.spiele}${e.beendet ? ` <span class="hinweis">(${e.beendet} gespielt)</span>` : ""}</td>
+        <td>${datum(e.letztesErgebnis)}</td><td>${datum(e.naechstesSpiel)}</td>
+        <td class="hinweis">${e.hinweis ?? ""}</td></tr>`).join("");
+  };
+  zeichnen("");
+  document.getElementById("filter").addEventListener("input", ev => zeichnen(ev.target.value));
+}).catch(() => { document.getElementById("stand").textContent = "Noch kein Prüfbericht vorhanden."; });
+</script>
+</body>
+</html>

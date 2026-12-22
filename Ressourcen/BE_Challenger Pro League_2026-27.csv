@@ -1,0 +1,211 @@
+Liga;Spieltag;Datum;Uhrzeit;Heim;Gast;Ergebnis;Hinweis
+BE|Challenger Pro League;1;14.08.2026;20:00;Sporting Hasselt;F.C.V. Dender E.H.;1:0;
+BE|Challenger Pro League;1;14.08.2026;20:00;RFC Seraing;KSC Lokeren-Tamise;0:2;
+BE|Challenger Pro League;1;15.08.2026;16:00;KAS Eupen;KRC Genk U23;4:1;
+BE|Challenger Pro League;1;15.08.2026;16:00;Patro Eisden Maasmechelen;RSC Anderlecht U23;2:1;
+BE|Challenger Pro League;1;15.08.2026;20:00;Royal Excelsior Virton;Lierse Kempenzonen;3:0;
+BE|Challenger Pro League;1;16.08.2026;16:00;K Beerschot VA;KAA Gent U23;4:0;
+BE|Challenger Pro League;1;17.08.2026;20:00;RFC Lüttich;Francs Borains;1:2;
+BE|Challenger Pro League;2;21.08.2026;20:00;KSC Lokeren-Tamise;KAS Eupen;2:1;
+BE|Challenger Pro League;2;21.08.2026;20:00;RSC Anderlecht U23;Royal Excelsior Virton;0:1;
+BE|Challenger Pro League;2;22.08.2026;16:00;Club NXT;RFC Seraing;3:2;
+BE|Challenger Pro League;2;22.08.2026;16:00;F.C.V. Dender E.H.;K Beerschot VA;2:0;
+BE|Challenger Pro League;2;22.08.2026;20:00;Lierse Kempenzonen;Patro Eisden Maasmechelen;2:1;
+BE|Challenger Pro League;2;23.08.2026;16:00;KRC Genk U23;RFC Lüttich;2:3;
+BE|Challenger Pro League;2;23.08.2026;19:15;Francs Borains;Sporting Hasselt;0:1;
+BE|Challenger Pro League;3;28.08.2026;20:00;Sporting Hasselt;KAA Gent U23;0:2;
+BE|Challenger Pro League;3;28.08.2026;20:00;KSC Lokeren-Tamise;KRC Genk U23;2:4;
+BE|Challenger Pro League;3;29.08.2026;16:00;RFC Lüttich;F.C.V. Dender E.H.;1:2;
+BE|Challenger Pro League;3;29.08.2026;16:00;RSC Anderlecht U23;K Beerschot VA;0:1;
+BE|Challenger Pro League;3;29.08.2026;20:00;Patro Eisden Maasmechelen;Club NXT;1:2;
+BE|Challenger Pro League;3;30.08.2026;16:00;Royal Excelsior Virton;Francs Borains;0:1;
+BE|Challenger Pro League;3;30.08.2026;19:15;RFC Seraing;Lierse Kempenzonen;1:1;
+BE|Challenger Pro League;4;04.09.2026;20:00;K Beerschot VA;Patro Eisden Maasmechelen;4:2;
+BE|Challenger Pro League;4;04.09.2026;20:00;F.C.V. Dender E.H.;RFC Seraing;2:0;
+BE|Challenger Pro League;4;05.09.2026;13:30;KAA Gent U23;RSC Anderlecht U23;2:2;
+BE|Challenger Pro League;4;05.09.2026;16:00;Club NXT;KAS Eupen;0:1;
+BE|Challenger Pro League;4;05.09.2026;20:00;KRC Genk U23;Sporting Hasselt;3:0;
+BE|Challenger Pro League;4;06.09.2026;16:00;Lierse Kempenzonen;RFC Lüttich;0:0;
+BE|Challenger Pro League;4;06.09.2026;19:15;Francs Borains;KSC Lokeren-Tamise;3:0;
+BE|Challenger Pro League;5;11.09.2026;20:00;K Beerschot VA;Lierse Kempenzonen;3:1;
+BE|Challenger Pro League;5;11.09.2026;20:00;KAA Gent U23;F.C.V. Dender E.H.;0:1;
+BE|Challenger Pro League;5;12.09.2026;16:00;RSC Anderlecht U23;KSC Lokeren-Tamise;2:6;
+BE|Challenger Pro League;5;12.09.2026;16:00;RFC Seraing;Sporting Hasselt;1:2;
+BE|Challenger Pro League;5;12.09.2026;20:00;Royal Excelsior Virton;KRC Genk U23;3:0;
+BE|Challenger Pro League;5;13.09.2026;16:00;RFC Lüttich;Club NXT;4:4;
+BE|Challenger Pro League;5;13.09.2026;19:15;Patro Eisden Maasmechelen;KAS Eupen;1:2;
+BE|Challenger Pro League;6;18.09.2026;20:00;Club NXT;KAA Gent U23;2:2;
+BE|Challenger Pro League;6;18.09.2026;20:00;Francs Borains;RSC Anderlecht U23;3:2;
+BE|Challenger Pro League;6;19.09.2026;16:00;KRC Genk U23;RFC Seraing;2:2;
+BE|Challenger Pro League;6;19.09.2026;16:00;Sporting Hasselt;K Beerschot VA;0:1;
+BE|Challenger Pro League;6;19.09.2026;20:00;KAS Eupen;RFC Lüttich;3:1;
+BE|Challenger Pro League;6;20.09.2026;16:00;KSC Lokeren-Tamise;Royal Excelsior Virton;1:1;
+BE|Challenger Pro League;6;20.09.2026;19:15;F.C.V. Dender E.H.;Patro Eisden Maasmechelen;1:0;
+BE|Challenger Pro League;7;09.10.2026;20:00;F.C.V. Dender E.H.;Club NXT;3:0;
+BE|Challenger Pro League;7;09.10.2026;20:00;RSC Anderlecht U23;KAS Eupen;0:2;
+BE|Challenger Pro League;7;10.10.2026;16:00;Lierse Kempenzonen;Francs Borains;3:0;
+BE|Challenger Pro League;7;10.10.2026;16:00;Royal Excelsior Virton;Sporting Hasselt;3:4;
+BE|Challenger Pro League;7;10.10.2026;20:00;K Beerschot VA;RFC Lüttich;5:1;
+BE|Challenger Pro League;7;11.10.2026;16:00;Patro Eisden Maasmechelen;KRC Genk U23;1:0;
+BE|Challenger Pro League;7;11.10.2026;19:15;KAA Gent U23;RFC Seraing;3:2;
+BE|Challenger Pro League;8;24.10.2026;16:00;KRC Genk U23;Club NXT;0:0;
+BE|Challenger Pro League;8;24.10.2026;16:00;RFC Seraing;Royal Excelsior Virton;3:1;
+BE|Challenger Pro League;8;24.10.2026;20:00;KSC Lokeren-Tamise;KAA Gent U23;2:0;
+BE|Challenger Pro League;8;25.10.2026;16:00;KAS Eupen;K Beerschot VA;1:2;
+BE|Challenger Pro League;8;25.10.2026;19:15;RFC Lüttich;Patro Eisden Maasmechelen;2:3;
+BE|Challenger Pro League;8;04.11.2026;20:00;Francs Borains;F.C.V. Dender E.H.;1:0;"verlegt – ursprünglich Spielwochenende des 8. Spieltags (23.–25.10.2026); Nachholspiel"
+BE|Challenger Pro League;8;04.11.2026;20:00;RSC Anderlecht U23;Lierse Kempenzonen;1:0;"verlegt – ursprünglich Spielwochenende des 8. Spieltags (23.–25.10.2026); Nachholspiel"
+BE|Challenger Pro League;9;30.10.2026;20:00;KAA Gent U23;Lierse Kempenzonen;2:0;
+BE|Challenger Pro League;9;30.10.2026;20:00;RFC Seraing;RFC Lüttich;1:0;
+BE|Challenger Pro League;9;31.10.2026;16:00;K Beerschot VA;Francs Borains;3:0;
+BE|Challenger Pro League;9;31.10.2026;16:00;Patro Eisden Maasmechelen;KSC Lokeren-Tamise;3:1;
+BE|Challenger Pro League;9;31.10.2026;20:00;Club NXT;Sporting Hasselt;3:4;
+BE|Challenger Pro League;9;01.11.2026;16:00;F.C.V. Dender E.H.;KRC Genk U23;1:1;
+BE|Challenger Pro League;9;01.11.2026;19:15;KAS Eupen;Royal Excelsior Virton;1:2;
+BE|Challenger Pro League;10;06.11.2026;20:00;KRC Genk U23;KAA Gent U23;1:1;
+BE|Challenger Pro League;10;06.11.2026;20:00;Sporting Hasselt;Patro Eisden Maasmechelen;1:2;
+BE|Challenger Pro League;10;07.11.2026;16:00;Francs Borains;RFC Seraing;1:0;
+BE|Challenger Pro League;10;07.11.2026;16:00;RSC Anderlecht U23;Club NXT;4:0;
+BE|Challenger Pro League;10;07.11.2026;20:00;Royal Excelsior Virton;K Beerschot VA;1:2;
+BE|Challenger Pro League;10;08.11.2026;16:00;Lierse Kempenzonen;KAS Eupen;2:3;
+BE|Challenger Pro League;10;08.11.2026;19:15;KSC Lokeren-Tamise;F.C.V. Dender E.H.;2:2;
+BE|Challenger Pro League;11;20.11.2026;20:00;Club NXT;Royal Excelsior Virton;2:2;
+BE|Challenger Pro League;11;20.11.2026;20:00;Lierse Kempenzonen;KSC Lokeren-Tamise;1:0;
+BE|Challenger Pro League;11;21.11.2026;16:00;KAS Eupen;Sporting Hasselt;1:1;
+BE|Challenger Pro League;11;21.11.2026;16:00;RFC Lüttich;RSC Anderlecht U23;2:0;
+BE|Challenger Pro League;11;21.11.2026;20:00;RFC Seraing;Patro Eisden Maasmechelen;1:1;
+BE|Challenger Pro League;11;22.11.2026;16:00;K Beerschot VA;KRC Genk U23;5:1;
+BE|Challenger Pro League;11;22.11.2026;19:15;KAA Gent U23;Francs Borains;2:0;
+BE|Challenger Pro League;12;27.11.2026;20:00;Francs Borains;KAS Eupen;2:2;
+BE|Challenger Pro League;12;27.11.2026;20:00;KRC Genk U23;RSC Anderlecht U23;0:5;
+BE|Challenger Pro League;12;28.11.2026;16:00;Club NXT;Lierse Kempenzonen;2:1;
+BE|Challenger Pro League;12;28.11.2026;16:00;Patro Eisden Maasmechelen;KAA Gent U23;7:0;
+BE|Challenger Pro League;12;28.11.2026;20:00;KSC Lokeren-Tamise;K Beerschot VA;2:4;
+BE|Challenger Pro League;12;29.11.2026;16:00;Royal Excelsior Virton;F.C.V. Dender E.H.;0:2;
+BE|Challenger Pro League;12;29.11.2026;19:15;Sporting Hasselt;RFC Lüttich;5:1;
+BE|Challenger Pro League;13;04.12.2026;20:00;KAA Gent U23;Royal Excelsior Virton;2:3;
+BE|Challenger Pro League;13;04.12.2026;20:00;RFC Lüttich;KSC Lokeren-Tamise;2:1;
+BE|Challenger Pro League;13;05.12.2026;16:00;KRC Genk U23;Francs Borains;2:2;
+BE|Challenger Pro League;13;05.12.2026;16:00;Lierse Kempenzonen;Sporting Hasselt;3:2;
+BE|Challenger Pro League;13;06.12.2026;16:00;KAS Eupen;RFC Seraing;3:2;
+BE|Challenger Pro League;13;06.12.2026;19:15;RSC Anderlecht U23;F.C.V. Dender E.H.;1:2;
+BE|Challenger Pro League;13;16.12.2026;20:00;K Beerschot VA;Club NXT;;"verlegt – ursprünglich 05.12.2026; Nachholspiel"
+BE|Challenger Pro League;14;11.12.2026;20:00;KAS Eupen;KAA Gent U23;;
+BE|Challenger Pro League;14;11.12.2026;20:00;Royal Excelsior Virton;RFC Lüttich;;
+BE|Challenger Pro League;14;12.12.2026;16:00;Sporting Hasselt;RSC Anderlecht U23;;
+BE|Challenger Pro League;14;12.12.2026;16:00;RFC Seraing;K Beerschot VA;;
+BE|Challenger Pro League;14;12.12.2026;20:00;Francs Borains;Patro Eisden Maasmechelen;;
+BE|Challenger Pro League;14;13.12.2026;16:00;F.C.V. Dender E.H.;Lierse Kempenzonen;;
+BE|Challenger Pro League;14;13.12.2026;19:15;KSC Lokeren-Tamise;Club NXT;;
+BE|Challenger Pro League;15;18.12.2026;20:00;Patro Eisden Maasmechelen;Royal Excelsior Virton;;
+BE|Challenger Pro League;15;18.12.2026;20:00;RSC Anderlecht U23;RFC Seraing;;
+BE|Challenger Pro League;15;19.12.2026;16:00;F.C.V. Dender E.H.;KAS Eupen;;
+BE|Challenger Pro League;15;19.12.2026;16:00;KAA Gent U23;RFC Lüttich;;
+BE|Challenger Pro League;15;19.12.2026;20:00;Club NXT;Francs Borains;;
+BE|Challenger Pro League;15;20.12.2026;16:00;Sporting Hasselt;KSC Lokeren-Tamise;;
+BE|Challenger Pro League;15;20.12.2026;19:15;Lierse Kempenzonen;KRC Genk U23;;
+BE|Challenger Pro League;16;15.01.2027;20:00;RFC Lüttich;K Beerschot VA;;
+BE|Challenger Pro League;16;15.01.2027;20:00;RFC Seraing;KAA Gent U23;;
+BE|Challenger Pro League;16;16.01.2027;16:00;KAS Eupen;Club NXT;;
+BE|Challenger Pro League;16;16.01.2027;16:00;KSC Lokeren-Tamise;Patro Eisden Maasmechelen;;
+BE|Challenger Pro League;16;16.01.2027;20:00;KRC Genk U23;F.C.V. Dender E.H.;;
+BE|Challenger Pro League;16;17.01.2027;16:00;Francs Borains;Lierse Kempenzonen;;
+BE|Challenger Pro League;16;17.01.2027;19:15;Royal Excelsior Virton;RSC Anderlecht U23;;
+BE|Challenger Pro League;17;23.01.2027;;K Beerschot VA;KAS Eupen;;"vorläufiger Termin (Samstag des Spielwochenendes 22.–24.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;17;23.01.2027;;F.C.V. Dender E.H.;KSC Lokeren-Tamise;;"vorläufiger Termin (Samstag des Spielwochenendes 22.–24.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;17;23.01.2027;;Sporting Hasselt;Francs Borains;;"vorläufiger Termin (Samstag des Spielwochenendes 22.–24.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;17;23.01.2027;;Lierse Kempenzonen;Royal Excelsior Virton;;"vorläufiger Termin (Samstag des Spielwochenendes 22.–24.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;17;23.01.2027;;Patro Eisden Maasmechelen;RFC Lüttich;;"vorläufiger Termin (Samstag des Spielwochenendes 22.–24.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;17;23.01.2027;;RSC Anderlecht U23;KAA Gent U23;;"vorläufiger Termin (Samstag des Spielwochenendes 22.–24.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;17;23.01.2027;;RFC Seraing;KRC Genk U23;;"vorläufiger Termin (Samstag des Spielwochenendes 22.–24.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;18;30.01.2027;;Club NXT;F.C.V. Dender E.H.;;"vorläufiger Termin (Samstag des Spielwochenendes 29.–31.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;18;30.01.2027;;KAS Eupen;Patro Eisden Maasmechelen;;"vorläufiger Termin (Samstag des Spielwochenendes 29.–31.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;18;30.01.2027;;Francs Borains;K Beerschot VA;;"vorläufiger Termin (Samstag des Spielwochenendes 29.–31.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;18;30.01.2027;;KRC Genk U23;Royal Excelsior Virton;;"vorläufiger Termin (Samstag des Spielwochenendes 29.–31.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;18;30.01.2027;;KAA Gent U23;Sporting Hasselt;;"vorläufiger Termin (Samstag des Spielwochenendes 29.–31.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;18;30.01.2027;;KSC Lokeren-Tamise;RSC Anderlecht U23;;"vorläufiger Termin (Samstag des Spielwochenendes 29.–31.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;18;30.01.2027;;RFC Lüttich;RFC Seraing;;"vorläufiger Termin (Samstag des Spielwochenendes 29.–31.01.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;19;06.02.2027;;K Beerschot VA;F.C.V. Dender E.H.;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;19;06.02.2027;;Lierse Kempenzonen;Club NXT;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;19;06.02.2027;;RFC Lüttich;KAS Eupen;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;19;06.02.2027;;Patro Eisden Maasmechelen;Sporting Hasselt;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;19;06.02.2027;;RSC Anderlecht U23;KRC Genk U23;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;19;06.02.2027;;RFC Seraing;Francs Borains;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;19;06.02.2027;;Royal Excelsior Virton;KSC Lokeren-Tamise;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;20;13.02.2027;;Club NXT;RSC Anderlecht U23;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;20;13.02.2027;;F.C.V. Dender E.H.;Royal Excelsior Virton;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;20;13.02.2027;;KAS Eupen;Lierse Kempenzonen;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;20;13.02.2027;;Francs Borains;RFC Lüttich;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;20;13.02.2027;;KRC Genk U23;K Beerschot VA;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;20;13.02.2027;;KAA Gent U23;Patro Eisden Maasmechelen;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;20;13.02.2027;;Sporting Hasselt;RFC Seraing;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;21;20.02.2027;;K Beerschot VA;KSC Lokeren-Tamise;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;21;20.02.2027;;Francs Borains;KAA Gent U23;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;21;20.02.2027;;KRC Genk U23;Patro Eisden Maasmechelen;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;21;20.02.2027;;Lierse Kempenzonen;F.C.V. Dender E.H.;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;21;20.02.2027;;RFC Lüttich;Sporting Hasselt;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;21;20.02.2027;;RFC Seraing;KAS Eupen;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;21;20.02.2027;;Royal Excelsior Virton;Club NXT;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;22;27.02.2027;;Club NXT;RFC Lüttich;;"vorläufiger Termin (Samstag des Spielwochenendes 26.–28.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;22;27.02.2027;;F.C.V. Dender E.H.;RSC Anderlecht U23;;"vorläufiger Termin (Samstag des Spielwochenendes 26.–28.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;22;27.02.2027;;KAA Gent U23;KAS Eupen;;"vorläufiger Termin (Samstag des Spielwochenendes 26.–28.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;22;27.02.2027;;Sporting Hasselt;KRC Genk U23;;"vorläufiger Termin (Samstag des Spielwochenendes 26.–28.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;22;27.02.2027;;KSC Lokeren-Tamise;Francs Borains;;"vorläufiger Termin (Samstag des Spielwochenendes 26.–28.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;22;27.02.2027;;Patro Eisden Maasmechelen;Lierse Kempenzonen;;"vorläufiger Termin (Samstag des Spielwochenendes 26.–28.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;22;27.02.2027;;Royal Excelsior Virton;RFC Seraing;;"vorläufiger Termin (Samstag des Spielwochenendes 26.–28.02.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;23;06.03.2027;;K Beerschot VA;Royal Excelsior Virton;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;23;06.03.2027;;KAS Eupen;KSC Lokeren-Tamise;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;23;06.03.2027;;Francs Borains;Club NXT;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;23;06.03.2027;;KRC Genk U23;Lierse Kempenzonen;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;23;06.03.2027;;RFC Lüttich;KAA Gent U23;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;23;06.03.2027;;RSC Anderlecht U23;Sporting Hasselt;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;23;06.03.2027;;RFC Seraing;F.C.V. Dender E.H.;;"vorläufiger Termin (Samstag des Spielwochenendes 05.–07.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;24;13.03.2027;;Club NXT;K Beerschot VA;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;24;13.03.2027;;F.C.V. Dender E.H.;Francs Borains;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;24;13.03.2027;;KAA Gent U23;KRC Genk U23;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;24;13.03.2027;;Sporting Hasselt;KAS Eupen;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;24;13.03.2027;;KSC Lokeren-Tamise;RFC Lüttich;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;24;13.03.2027;;Lierse Kempenzonen;RSC Anderlecht U23;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;24;13.03.2027;;Patro Eisden Maasmechelen;RFC Seraing;;"vorläufiger Termin (Samstag des Spielwochenendes 12.–14.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;25;20.03.2027;;K Beerschot VA;RSC Anderlecht U23;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;25;20.03.2027;;KAS Eupen;F.C.V. Dender E.H.;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;25;20.03.2027;;KAA Gent U23;KSC Lokeren-Tamise;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;25;20.03.2027;;Sporting Hasselt;Royal Excelsior Virton;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;25;20.03.2027;;RFC Lüttich;Lierse Kempenzonen;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;25;20.03.2027;;Patro Eisden Maasmechelen;Francs Borains;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;25;20.03.2027;;RFC Seraing;Club NXT;;"vorläufiger Termin (Samstag des Spielwochenendes 19.–21.03.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;26;03.04.2027;;Club NXT;Patro Eisden Maasmechelen;;"vorläufiger Termin (Samstag des Spielwochenendes 02.–04.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;26;03.04.2027;;F.C.V. Dender E.H.;Sporting Hasselt;;"vorläufiger Termin (Samstag des Spielwochenendes 02.–04.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;26;03.04.2027;;Francs Borains;KRC Genk U23;;"vorläufiger Termin (Samstag des Spielwochenendes 02.–04.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;26;03.04.2027;;KSC Lokeren-Tamise;RFC Seraing;;"vorläufiger Termin (Samstag des Spielwochenendes 02.–04.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;26;03.04.2027;;Lierse Kempenzonen;K Beerschot VA;;"vorläufiger Termin (Samstag des Spielwochenendes 02.–04.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;26;03.04.2027;;RSC Anderlecht U23;RFC Lüttich;;"vorläufiger Termin (Samstag des Spielwochenendes 02.–04.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;26;03.04.2027;;Royal Excelsior Virton;KAA Gent U23;;"vorläufiger Termin (Samstag des Spielwochenendes 02.–04.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;27;10.04.2027;;KAS Eupen;Francs Borains;;"vorläufiger Termin (Samstag des Spielwochenendes 09.–11.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;27;10.04.2027;;KRC Genk U23;KSC Lokeren-Tamise;;"vorläufiger Termin (Samstag des Spielwochenendes 09.–11.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;27;10.04.2027;;KAA Gent U23;Club NXT;;"vorläufiger Termin (Samstag des Spielwochenendes 09.–11.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;27;10.04.2027;;Sporting Hasselt;Lierse Kempenzonen;;"vorläufiger Termin (Samstag des Spielwochenendes 09.–11.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;27;10.04.2027;;RFC Lüttich;Royal Excelsior Virton;;"vorläufiger Termin (Samstag des Spielwochenendes 09.–11.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;27;10.04.2027;;Patro Eisden Maasmechelen;K Beerschot VA;;"vorläufiger Termin (Samstag des Spielwochenendes 09.–11.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;27;10.04.2027;;RFC Seraing;RSC Anderlecht U23;;"vorläufiger Termin (Samstag des Spielwochenendes 09.–11.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;28;17.04.2027;;K Beerschot VA;RFC Seraing;;"vorläufiger Termin (Samstag des Spielwochenendes 16.–18.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;28;17.04.2027;;Club NXT;KRC Genk U23;;"vorläufiger Termin (Samstag des Spielwochenendes 16.–18.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;28;17.04.2027;;F.C.V. Dender E.H.;RFC Lüttich;;"vorläufiger Termin (Samstag des Spielwochenendes 16.–18.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;28;17.04.2027;;KSC Lokeren-Tamise;Sporting Hasselt;;"vorläufiger Termin (Samstag des Spielwochenendes 16.–18.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;28;17.04.2027;;Lierse Kempenzonen;KAA Gent U23;;"vorläufiger Termin (Samstag des Spielwochenendes 16.–18.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;28;17.04.2027;;RSC Anderlecht U23;Patro Eisden Maasmechelen;;"vorläufiger Termin (Samstag des Spielwochenendes 16.–18.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;28;17.04.2027;;Royal Excelsior Virton;KAS Eupen;;"vorläufiger Termin (Samstag des Spielwochenendes 16.–18.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;29;24.04.2027;;KAS Eupen;RSC Anderlecht U23;;"vorläufiger Termin (Samstag des Spielwochenendes 23.–25.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;29;24.04.2027;;Francs Borains;Royal Excelsior Virton;;"vorläufiger Termin (Samstag des Spielwochenendes 23.–25.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;29;24.04.2027;;KAA Gent U23;K Beerschot VA;;"vorläufiger Termin (Samstag des Spielwochenendes 23.–25.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;29;24.04.2027;;Sporting Hasselt;Club NXT;;"vorläufiger Termin (Samstag des Spielwochenendes 23.–25.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;29;24.04.2027;;KSC Lokeren-Tamise;Lierse Kempenzonen;;"vorläufiger Termin (Samstag des Spielwochenendes 23.–25.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;29;24.04.2027;;RFC Lüttich;KRC Genk U23;;"vorläufiger Termin (Samstag des Spielwochenendes 23.–25.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;29;24.04.2027;;Patro Eisden Maasmechelen;F.C.V. Dender E.H.;;"vorläufiger Termin (Samstag des Spielwochenendes 23.–25.04.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;30;01.05.2027;;K Beerschot VA;Sporting Hasselt;;"vorläufiger Termin (Samstag des Spielwochenendes 30.04.–02.05.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;30;01.05.2027;;Club NXT;KSC Lokeren-Tamise;;"vorläufiger Termin (Samstag des Spielwochenendes 30.04.–02.05.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;30;01.05.2027;;F.C.V. Dender E.H.;KAA Gent U23;;"vorläufiger Termin (Samstag des Spielwochenendes 30.04.–02.05.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;30;01.05.2027;;KRC Genk U23;KAS Eupen;;"vorläufiger Termin (Samstag des Spielwochenendes 30.04.–02.05.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;30;01.05.2027;;Lierse Kempenzonen;RFC Seraing;;"vorläufiger Termin (Samstag des Spielwochenendes 30.04.–02.05.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;30;01.05.2027;;RSC Anderlecht U23;Francs Borains;;"vorläufiger Termin (Samstag des Spielwochenendes 30.04.–02.05.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
+BE|Challenger Pro League;30;01.05.2027;;Royal Excelsior Virton;Patro Eisden Maasmechelen;;"vorläufiger Termin (Samstag des Spielwochenendes 30.04.–02.05.2027); genauer Tag und Anstoßzeit werden noch festgelegt – andere Quellen nennen teils andere Tage desselben Wochenendes"
