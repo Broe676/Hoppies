@@ -1205,11 +1205,12 @@
       "status" : "ok"
     },
     {
-      "abweichendeTermine" : 0,
+      "abweichendeTermine" : 21,
       "beendet" : 160,
       "ergaenzt" : [
 
       ],
+      "hinweis" : "Info: 21 kommende Termine weichen zwischen den Quellen ab (es gilt fixtureDownload).",
       "id" : "GB-ENG|Premier League",
       "letztesErgebnis" : "2026-12-21T20:00:00Z",
       "naechstesSpiel" : "2026-12-26T12:30:00Z",
@@ -2318,13 +2319,13 @@
     },
     {
       "abweichendeTermine" : 7,
-      "beendet" : 133,
+      "beendet" : 134,
       "ergaenzt" : [
         "footballDataOrg"
       ],
       "hinweis" : "Info: 7 kommende Termine weichen zwischen den Quellen ab (es gilt fixtureDownload).",
       "id" : "PT|Primeira Liga",
-      "letztesErgebnis" : "2026-12-22T18:45:00Z",
+      "letztesErgebnis" : "2026-12-22T20:45:00Z",
       "naechstesSpiel" : "2026-12-27T15:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
@@ -2851,14 +2852,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 91,
       "ergaenzt" : [
 
       ],
       "id" : "W|Frauen-Bundesliga",
+      "letztesErgebnis" : "2026-12-21T17:00:00Z",
+      "naechstesSpiel" : "2027-01-15T17:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "openLigaDB",
+      "spiele" : 182,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2943,7 +2947,7 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2026-12-22T21:10:13Z",
+  "erstellt" : "2026-12-23T03:35:46Z",
   "quellen" : [
     {
       "erfolge" : 13,
@@ -2966,7 +2970,7 @@
       "name" : "fupa"
     },
     {
-      "erfolge" : 10,
+      "erfolge" : 11,
       "fehlschlaege" : 0,
       "name" : "openLigaDB"
     },
