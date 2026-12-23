@@ -75,10 +75,14 @@ nonisolated enum Nationalteams {
     /// Flagge als Emoji (Ersatz, wenn kein Verbandslogo importiert ist)
     static func flagge(_ name: String) -> String? {
         guard let code = kennung(name) else { return nil }
-        // Britische Verbände haben eigene Flaggen-Emojis (Wales, Schottland, England); Nordirland/Kosovo: neutral
+        // Britische Verbände haben eigene Flaggen-Emojis (Wales, Schottland, England).
+        // Für Nordirland gibt es keins – Kennung, die Text(flaggenText:) als Bild zeigt. Kosovo hat 🇽🇰 (Code XK).
         let britisch = ["ENG": "🏴\u{E0067}\u{E0062}\u{E0065}\u{E006E}\u{E0067}\u{E007F}",
                         "SCO": "🏴\u{E0067}\u{E0062}\u{E0073}\u{E0063}\u{E0074}\u{E007F}",
-                        "WAL": "🏴\u{E0067}\u{E0062}\u{E0077}\u{E006C}\u{E0073}\u{E007F}"]
+                        "WAL": "🏴\u{E0067}\u{E0062}\u{E0077}\u{E006C}\u{E0073}\u{E007F}",
+                        "NIR": Laendernamen.nordirlandFlagge,
+                        "KVX": "🇽🇰",
+                        "KOS": "🇽🇰"]
         if let emoji = britisch[code] { return emoji }
         guard code.count == 2 else { return nil }
         return String(String.UnicodeScalarView(code.unicodeScalars.compactMap { Unicode.Scalar(127_397 + $0.value) }))

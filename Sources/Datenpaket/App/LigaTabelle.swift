@@ -52,7 +52,7 @@ nonisolated struct TabellenZeile: Codable, Identifiable, Hashable {
 
 /// Zonen einer Tabelle – Farben und Bedeutung für die Legende
 nonisolated enum TabellenZone: String, Codable, CaseIterable {
-    case meister, aufstieg, aufstiegsrelegation, championsLeague, europaLeague, conferenceLeague, kontinental,
+    case meister, aufstieg, aufstiegsrelegation, championsLeague, europaLeague, conferenceLeague, kontinental, kontinentalZwei,
          meisterrunde, abstiegsrunde, abstiegsrelegation, abstieg
 
     var titel: String {
@@ -64,6 +64,7 @@ nonisolated enum TabellenZone: String, Codable, CaseIterable {
         case .europaLeague: String(localized: "Europa League")
         case .conferenceLeague: String(localized: "Conference League")
         case .kontinental: String(localized: "Internationaler Wettbewerb")
+        case .kontinentalZwei: String(localized: "Internationaler Wettbewerb (2. Stufe)")
         case .meisterrunde: String(localized: "Meisterrunde")
         case .abstiegsrunde: String(localized: "Abstiegsrunde")
         case .abstiegsrelegation: String(localized: "Abstiegsrelegation")
@@ -126,9 +127,13 @@ nonisolated enum TabellenZone: String, Codable, CaseIterable {
                              "play-out", "playout", "lower group", "lower half"]
         if meisterrunde.contains(where: t.contains) { return .meisterrunde }
         if abstiegsrunde.contains(where: t.contains) { return .abstiegsrunde }
-        // Wettbewerbe der anderen Kontinente zuerst – sonst würde „CONCACAF Champions Cup“ als Meister gelten
+        // Wettbewerbe der anderen Kontinente zuerst – sonst würde „CONCACAF Champions Cup“ als Meister gelten.
+        // Zuerst die zweite Stufe („AFC Champions League Two“ enthält auch „afc champions“)
+        let kontinentalZwei = ["champions league two", "afc cup", "afc challenge", "sudamericana", "caf confederation",
+                               "central american cup", "caribbean cup"]
+        if kontinentalZwei.contains(where: t.contains) { return .kontinentalZwei }
         let kontinental = ["concacaf", "libertadores", "sudamericana", "afc champions", "afc cup", "caf champions",
-                           "caf confederation", "ofc champions", "champions cup", "leagues cup", "afc challenge"]
+                           "ofc champions", "champions cup", "leagues cup"]
         if kontinental.contains(where: t.contains) { return .kontinental }
         if t.contains("champions league") { return .championsLeague }
         if t.contains("europa league") { return .europaLeague }
@@ -446,7 +451,7 @@ final class TabellenDienst {
                 rang: 0, name: (link.count > 1 && !link[1].isEmpty ? link[1] : link[0]).trimmingCharacters(in: .whitespaces),
                 artikel: link[0].trimmingCharacters(in: .whitespaces),
                 siege: wert("win", team), unentschieden: wert("draw", team), niederlagen: wert("loss", team),
-                tore: wert("gf", team), gegentore: wert("ga", team), abzug: -wert("adjust_points", team)
+                tore: wert("gf", team), gegentore: wert("ga", team), abzug: -(wert("adjust_points", team) + wert("startpoints", team))
             ))
         }
         let zeilen = mitKuerzel.map(\.1)

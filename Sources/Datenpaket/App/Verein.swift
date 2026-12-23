@@ -101,13 +101,16 @@ enum Laendernamen {
         }
     }
 
+    /// Nordirland hat kein Flaggen-Emoji: Unicode-Folge „gbnir“ als Kennung – in der App zeigt Text(flaggenText:) dafür ein Bild
+    static let nordirlandFlagge = "\u{1F3F4}\u{E0067}\u{E0062}\u{E006E}\u{E0069}\u{E0072}\u{E007F}"
+
     static func flagge(fuer code: String) -> String {
         switch code {
         case "GB-ENG": return "\u{1F3F4}\u{E0067}\u{E0062}\u{E0065}\u{E006E}\u{E0067}\u{E007F}"
         case "GB-SCT": return "\u{1F3F4}\u{E0067}\u{E0062}\u{E0073}\u{E0063}\u{E0074}\u{E007F}"
         case "GB-WLS": return "\u{1F3F4}\u{E0067}\u{E0062}\u{E0077}\u{E006C}\u{E0073}\u{E007F}"
-        // Für Nordirland gibt es kein eigenes Flaggen-Emoji
-        case "GB-NIR": return "🇬🇧"
+        // Für Nordirland gibt es kein Flaggen-Emoji – Kennung, die Text(flaggenText:) als Bild zeigt
+        case "GB-NIR": return nordirlandFlagge
         default:
             // "DE" → 🇩🇪 (zwei "Regional-Buchstaben" ergeben eine Flagge)
             return code.uppercased().unicodeScalars
