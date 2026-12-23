@@ -227,9 +227,12 @@ final class LigenAktualisierung {
         let text = seite.replacingOccurrences(of: #"<!--[\s\S]*?-->"#, with: "", options: .regularExpression)
         // Alle Tabellen der Seite durchprobieren: Die erste ist manchmal z. B. eine Platzierungs-Übersicht
         let bloecke = tabellenBloecke(text)
-        for block in bloecke {
-            let eintraege = eintraege(in: String(block))
-            if eintraege.count >= 8 { return eintraege }
+        // Die erste Tabelle mit den meisten Vereinen (mindestens 8): Ligen mit zwei Gruppen
+        // (Argentinien: Zone A und B mit je 15, danach die Gesamttabelle mit 30) sonst nur halb
+        let alleEintraege = bloecke.map { eintraege(in: String($0)) }
+        if let meiste = alleEintraege.map(\.count).max(), meiste >= 8,
+           let beste = alleEintraege.first(where: { $0.count == meiste }) {
+            return beste
         }
         return eintraege(in: bloecke.first.map(String.init) ?? text)
     }
@@ -252,11 +255,18 @@ final class LigenAktualisierung {
         }
     }
 
+    /// „|team_order=ABC, DEF, …“ – die Liste steht manchmal über mehrere Zeilen („|team_order=PRS\n,EST\n,SEP …“, Iran),
+    /// deshalb bis zum nächsten „|“ lesen (ohne Kommentare)
+    nonisolated private static func teamOrder(_ text: String) -> [String]? {
+        let ohneKommentare = text.replacingOccurrences(of: #"<!--[\s\S]*?-->"#, with: "", options: .regularExpression)
+        guard let liste = treffer(#"\|\s*team_order\s*=\s*([^|}]+)"#, in: ohneKommentare).first?.first else { return nil }
+        let teams = liste.split(separator: ",").map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }.filter { !$0.isEmpty }
+        return teams.isEmpty ? nil : teams
+    }
+
     /// Reihenfolge der Teams innerhalb eines Tabellen-Blocks
     private static func reihenfolge(in text: String) -> [String] {
-        if let liste = treffer(#"\|\s*team_order\s*=\s*([^\n|]+)"#, in: text).first?.first {
-            return liste.split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty }
-        }
+        if let liste = teamOrder(text) { return liste }
         var nachNummer: [Int: String] = [:]
         for gruppen in treffer(#"\|\s*team(\d+)\s*=\s*(\[\[[^\]]+\]\]|[^\s|<}]+)"#, in: text) {
             guard let nummer = Int(gruppen[0]) else { continue }
@@ -292,9 +302,7 @@ final class LigenAktualisierung {
         // Nur in der ersten Tabelle suchen – anderswo auf der Seite gibt es oft ähnliche Angaben
         let block = ersteSportsTabelle(seite)
         let text = block.isEmpty ? seite : String(block)
-        if let liste = treffer(#"\|\s*team_order\s*=\s*([^\n|]+)"#, in: text).first?.first {
-            return liste.split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty }
-        }
+        if let liste = teamOrder(text) { return liste }
         var nachNummer: [Int: String] = [:]
         for gruppen in treffer(#"\|\s*team(\d+)\s*=\s*([^\s|<]+)"#, in: text) {
             guard let nummer = Int(gruppen[0]) else { continue }
@@ -310,12 +318,32 @@ final class LigenAktualisierung {
     }
 
     /// Text der ersten "Sports table" auf der Seite
+    /// Gibt es mehrere Tabellen, gewinnt die erste mit den meisten Teams: Ligen mit Vorrunde in Gruppen
+    /// (Uruguay: „Serie A“/„Serie B“ mit je 7 Teams, danach die Gesamttabelle mit 14) zeigen sonst nur eine Gruppe.
     nonisolated static func ersteSportsTabelle(_ text: String) -> Substring {
-        guard let start = text.range(of: "{{#invoke:Sports table") else { return "" }
-        let rest = text[start.upperBound...]
-        let ende = [rest.range(of: "</onlyinclude>")?.lowerBound, rest.range(of: "{{#invoke:Sports table")?.lowerBound]
-            .compactMap { $0 }.min() ?? rest.endIndex
-        return text[start.lowerBound..<ende]
+        var bloecke: [Substring] = []
+        var suchStart = text.startIndex
+        while let start = text.range(of: "{{#invoke:Sports table", range: suchStart..<text.endIndex) {
+            let rest = text[start.upperBound...]
+            let ende = [rest.range(of: "</onlyinclude>")?.lowerBound, rest.range(of: "{{#invoke:Sports table")?.lowerBound]
+                .compactMap { $0 }.min() ?? rest.endIndex
+            bloecke.append(text[start.lowerBound..<ende])
+            suchStart = start.upperBound
+        }
+        guard bloecke.count > 1 else { return bloecke.first ?? "" }
+        // Teams je Tabelle – nur bis zum nächsten Modulaufruf (danach folgen z. B. Ergebnis-Matrizen mit eigenen Namen)
+        func anzahlTeams(_ block: Substring) -> Int {
+            let tabelle = block.dropFirst(2)
+            let nurTabelle = tabelle[..<(tabelle.range(of: "{{#invoke:", options: .caseInsensitive)?.lowerBound ?? tabelle.endIndex)]
+            // Noch nicht begonnene Tabellen (Moldau: „Phase II“ mit 0 Spielen) zählen nicht
+            let begonnen = nurTabelle.range(of: #"\|\s*(win|draw|loss)_[^\s=|]+\s*=\s*[1-9]"#, options: .regularExpression) != nil
+                || nurTabelle.range(of: #"\|\s*match_[^\s=|]+\s*=\s*(\[\[[^\]|]*\|)?\s*\d+\s*[–-]\s*\d+"#, options: .regularExpression) != nil
+            guard begonnen else { return 0 }
+            return Set(treffer(#"\|\s*name_([^\s=|]+)\s*="#, in: String(nurTabelle)).compactMap(\.first)).count
+        }
+        let anzahlen = bloecke.map(anzahlTeams)
+        guard let groesste = anzahlen.max(), groesste > anzahlen[0], let index = anzahlen.firstIndex(of: groesste) else { return bloecke[0] }
+        return bloecke[index]
     }
 
     /// Hilfsfunktion: alle Treffer eines regulären Ausdrucks mit ihren Gruppen

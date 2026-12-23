@@ -274,7 +274,9 @@ enum FuPa {
                          "wfv-pokal", "württemberg", "badischer", "bfv-", "sbfv", "südbad", "rheinlandpokal", "südwestpokal",
                          "saarlandpokal", "mittelrheinpokal", "niederrheinpokal", "bremer", "hamburger pokal", "oddset",
                          "schleswig-holstein", "sh-pokal", "landespokal", "berliner", "pilsner", "sachsenpokal",
-                         "sachsen-anhalt", "thüringer", "mecklenburg", "brandenburg"]
+                         "sachsen-anhalt", "thüringer", "mecklenburg", "brandenburg",
+                         // „SHFV-Pokal“ (Schleswig-Holstein), „Sparkassen-Pokal Saarland“
+                         "shfv", "pokal saarland"]
         return verbaende.contains(where: n.contains)
     }
 
@@ -288,8 +290,10 @@ enum FuPa {
             }
             guard let beschreibung = feld("DESCRIPTION"),
                   let teile = LigenAktualisierung.treffer(#"^[^:\\]+: ([^\;\\]*[Pp]okal[^\;\\]*)"#, in: beschreibung).first,
-                  // „Bayerischer Totopokal - Qualifikation“ gehört zum „Bayerischer Totopokal“
-                  let wettbewerb = teile.first?.components(separatedBy: " - ").first?.trimmingCharacters(in: .whitespaces), !wettbewerb.isEmpty,
+                  // „Bayerischer Totopokal - Qualifikation“ gehört zum „Bayerischer Totopokal“;
+                  // bei „dachbleche24 - Landespokal Sachsen-Anhalt“ steht der Sponsor davor – es zählt der Teil mit „Pokal“
+                  let wettbewerb = teile.first?.components(separatedBy: " - ").first(where: { $0.lowercased().contains("pokal") })?
+                      .trimmingCharacters(in: .whitespaces), !wettbewerb.isEmpty,
                   istLandespokal(wettbewerb),
                   let summary = feld("SUMMARY"), let beginn = feld("DTSTART"),
                   let anstoss = datum(beginn), anstoss > Date(timeIntervalSince1970: 86_400 * 365) else { return nil }

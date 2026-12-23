@@ -72,6 +72,7 @@ struct Pokal: Identifiable, Hashable {
     /// sie werden nie mit den Männermannschaften gleichen Namens zusammengelegt
     static let frauen: [Pokal] = [
         Pokal(id: "W|Frauen-Bundesliga", name: "Frauen-Bundesliga", landCode: "W", kuerzel: "ffb1", symbol: "soccerball"),
+        Pokal(id: "W|DFB-Pokal Frauen", name: "DFB-Pokal Frauen", landCode: "W", kuerzel: "dfbf", symbol: "trophy.fill"),
         Pokal(id: "W|Women's Champions League", name: "Women's Champions League", landCode: "W", kuerzel: "WCL", symbol: "star.circle.fill"),
         Pokal(id: "W|Women's Super League", name: "Women's Super League", landCode: "W", kuerzel: "", symbol: "soccerball",
               tabellenSeite: "{saison} Women's Super League"),
@@ -86,7 +87,8 @@ struct Pokal: Identifiable, Hashable {
     var istFrauen: Bool { landCode == "W" }
 
     /// Wettbewerb mit Tabelle aus den Spieltagen (Europapokale, Frauenligen mit Spielplan)
-    var hatSpieltagsTabelle: Bool { istEuropapokal || (istFrauen && !kuerzel.isEmpty) }
+    /// (der DFB-Pokal der Frauen ist ein reiner K.-o.-Wettbewerb und hat keine Tabelle)
+    var hatSpieltagsTabelle: Bool { istEuropapokal || (istFrauen && !kuerzel.isEmpty && id != "W|DFB-Pokal Frauen") }
 
     /// Turniere der Nationalmannschaften (Kennung „INT|…“). WM und EM zeigen automatisch die kommende Ausgabe
     /// (mit Qualifikation), sobald es dazu Spiele gibt – sonst die letzte (siehe `Turnier`).
@@ -183,7 +185,7 @@ struct Pokal: Identifiable, Hashable {
         "INT|WM": ("en", "FIFA World Cup"), "INT|EM": ("en", "UEFA European Championship"),
         "INT|Nations League A": ("en", "UEFA Nations League"), "INT|Nations League B": ("en", "UEFA Nations League"),
         "INT|Nations League C": ("en", "UEFA Nations League"), "INT|Nations League D": ("en", "UEFA Nations League"),
-        "W|Frauen-Bundesliga": ("de", "Frauen-Bundesliga"), "W|Women's Champions League": ("en", "UEFA Women's Champions League"),
+        "W|Frauen-Bundesliga": ("de", "Frauen-Bundesliga"), "W|DFB-Pokal Frauen": ("de", "DFB-Pokal der Frauen"), "W|Women's Champions League": ("en", "UEFA Women's Champions League"),
         "W|Women's Super League": ("en", "Women's Super League"), "W|Liga F": ("en", "Liga F"),
         "W|Serie A Femminile": ("en", "Serie A (women's football)"), "W|Première Ligue": ("en", "Première Ligue")
     ]

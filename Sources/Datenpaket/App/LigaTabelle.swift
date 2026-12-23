@@ -43,8 +43,9 @@ nonisolated struct TabellenZeile: Codable, Identifiable, Hashable {
         let schluessel = "\(wiki):\(artikel)|\(name)"
         let praefix = "\(wiki):\(artikel)|"
         let klein = name.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        // Gleicher Name: zuerst im selben Land (Al-Ahli gibt es in Saudi-Arabien, Katar und Ägypten)
         return alle.first { $0.schluessel == schluessel }
-            ?? (klein.isEmpty ? nil : alle.first { $0.name.lowercased() == klein })
+            ?? (klein.isEmpty ? nil : alle.first { $0.land == land && $0.name.lowercased() == klein } ?? alle.first { $0.name.lowercased() == klein })
             ?? alle.first { $0.land == land && $0.schluessel?.hasPrefix(praefix) == true }
     }
 }
@@ -230,6 +231,8 @@ final class TabellenDienst {
             return
         }
         ohneSaisonseite.remove(id)
+        // Die Saisonseite selbst – die Ergebnis-Matrix steht oft hier, die Tabelle dagegen in einer eingebundenen Vorlage
+        let saisonseite = text
         // Englische Seiten binden die Tabelle oft als Vorlage ein („{{2026–27 Russian Premier League table}}“) – dann diese lesen
         if quelle.wiki == "en", TabellenDienst.tabelleAusEnglischerSeite(text).allSatisfy({ $0.spiele == 0 }),
            let vorlage = LigenAktualisierung.treffer(#"\{\{\s*(\d{4}(?:–\d{2})? [^{}|]+ table)\s*(?:\|[^{}]*)?\}\}"#, in: text).first?.first,
@@ -242,13 +245,15 @@ final class TabellenDienst {
         // Unveränderliche Kopie für den Hintergrund – `text` ist oben eine `var` und darf nicht nebenläufig gelesen werden
         let seite = text
         let (gelesen, paarungen) = await Hintergrund.ausfuehren { () -> ([TabellenZeile], [Paarung]) in
+            let seiten = seite == saisonseite ? [seite] : [seite, saisonseite]
             let zeilen = wiki == "en"
                 ? TabellenDienst.tabelleAusEnglischerSeite(seite)
                 : TabellenDienst.tabelleAusDeutscherSeite(seite, abschnitt: abschnitt, staffel: staffel)
             guard !zeilen.isEmpty else { return ([], []) }
             let paarungen = wiki == "de"
                 ? Kreuztabelle.auslesen(seite, abschnitt: abschnitt, staffel: staffel, land: land, kandidaten: kandidaten, verzeichnis: verzeichnis)
-                : TabellenDienst.paarungenAusEnglischerSeite(seite, land: land, verzeichnis: verzeichnis)
+                : seiten.lazy.map { TabellenDienst.paarungenAusEnglischerSeite($0, land: land, verzeichnis: verzeichnis) }
+                    .first { !$0.isEmpty } ?? []
             return (zeilen, paarungen)
         }
         // Deutsche Seiten werden manchmal seltener gepflegt: ist die englische Tabelle weiter (mehr Spiele), deren Zahlen nehmen
@@ -267,6 +272,7 @@ final class TabellenDienst {
                 zeilen = neuer
             }
         }
+        zeilen = Self.zeilenZuordnen(zeilen, wiki: wiki, land: land, kandidaten: kandidaten, verzeichnis: verzeichnis)
         Quellenwaechter.ergebnis("wikipediaTabelle", erfolg: !zeilen.isEmpty)
         // Nichts gelesen: die zuletzt gespeicherte Tabelle bleibt stehen
         guard !zeilen.isEmpty else {
@@ -278,6 +284,54 @@ final class TabellenDienst {
         SpielplanDienst.shared.paarungenSetzen(paarungen, ligaID: id)
         fehler.remove(id)
         Self.inDatei(tabelle, id: id)
+    }
+
+    // MARK: - Zuordnen
+
+    /// Tabellenzeilen fest den Vereinen DIESER Liga zuordnen. Sonst greift der allgemeine Abgleich daneben:
+    /// „KAA Gent“ in der Challenger Pro League ist „KAA Gent U23“, nicht die erste Mannschaft;
+    /// „Song Lam Nghe An“ heißt im Verzeichnis „PVFC Sông Lam Nghệ An“; „Al-Faisaly“ gibt es in mehreren Ländern.
+    /// Die Zeile bekommt Artikel und Namen aus dem Schlüssel des Vereins (bzw. den Vereinsnamen, wenn sich
+    /// mehrere Vereine einen Schlüssel teilen) – angezeigt wird ohnehin der Verein.
+    nonisolated static func zeilenZuordnen(_ zeilen: [TabellenZeile], wiki: String, land: String,
+                                           kandidaten: [Verein], verzeichnis: [Verein]) -> [TabellenZeile] {
+        guard !kandidaten.isEmpty else { return zeilen }
+        var frei = kandidaten
+        var schluesselAnzahl: [String: Int] = [:]
+        for verein in verzeichnis { if let s = verein.schluessel { schluesselAnzahl[s, default: 0] += 1 } }
+        func teile(_ v: Verein) -> (artikel: String, name: String)? {
+            guard let s = v.schluessel, let doppel = s.firstIndex(of: ":"), let strich = s.lastIndex(of: "|") else { return nil }
+            return (String(s[s.index(after: doppel)..<strich]), String(s[s.index(after: strich)...]))
+        }
+        func passend(_ z: TabellenZeile) -> Verein? {
+            let schluessel = "\(wiki):\(z.artikel)|\(z.name)"
+            let praefix = "\(wiki):\(z.artikel)|"
+            let klein = z.name.lowercased()
+            let artikelWoerter = NamensAbgleich.woerter(z.artikel)
+            if let v = frei.first(where: { $0.schluessel == schluessel }) { return v }
+            if let v = frei.first(where: { $0.name.lowercased() == klein }) { return v }
+            if let v = frei.first(where: { $0.schluessel?.hasPrefix(praefix) == true }) { return v }
+            if let v = frei.first(where: { teile($0)?.name.lowercased() == klein }) { return v }
+            if let v = frei.first(where: { verein in
+                guard let t = teile(verein) else { return false }
+                return NamensAbgleich.woerter(t.artikel) == artikelWoerter
+            }) { return v }
+            if let v = NamensAbgleich.verein(fuer: z.name, aus: frei) { return v }
+            if let v = NamensAbgleich.verein(fuer: z.artikel, aus: frei) { return v }
+            return NamensAbgleich.markantesWort(z.name, aus: frei)
+        }
+        return zeilen.map { z in
+            guard let verein = passend(z) else { return z }
+            frei.removeAll { $0.land == verein.land && $0.name == verein.name }
+            let neu: (artikel: String, name: String)
+            if let t = teile(verein), let s = verein.schluessel, schluesselAnzahl[s, default: 0] <= 1, s.hasPrefix(wiki + ":") {
+                neu = t
+            } else {
+                neu = (z.artikel, verein.name)
+            }
+            return TabellenZeile(rang: z.rang, name: neu.name, artikel: neu.artikel, siege: z.siege, unentschieden: z.unentschieden,
+                                 niederlagen: z.niederlagen, tore: z.tore, gegentore: z.gegentore, abzug: z.abzug, zone: z.zone)
+        }
     }
 
     // MARK: - Auslesen
@@ -375,24 +429,32 @@ final class TabellenDienst {
     nonisolated static func tabelleAusEnglischerSeite(_ text: String) -> [TabellenZeile] {
         let kuerzel = LigenAktualisierung.teamReihenfolge(text)
         guard !kuerzel.isEmpty else { return [] }
+        // Werte nur aus der gewählten Tabelle lesen – bei mehreren Tabellen (Gruppen, dann Gesamttabelle)
+        // stehen dieselben Kürzel mehrfach auf der Seite
+        let tabelle = LigenAktualisierung.ersteSportsTabelle(text)
+        let bereich = tabelle.isEmpty ? text : String(tabelle)
 
         func wert(_ feld: String, _ team: String) -> Int {
-            Int(LigenAktualisierung.treffer(#"\|\s*"# + feld + "_" + NSRegularExpression.escapedPattern(for: team) + #"\s*=\s*(-?\d+)"#, in: text).first?.first ?? "") ?? 0
+            Int(LigenAktualisierung.treffer(#"\|\s*"# + feld + "_" + NSRegularExpression.escapedPattern(for: team) + #"\s*=\s*(-?\d+)"#, in: bereich).first?.first ?? "") ?? 0
         }
-        let zeilen = kuerzel.compactMap { team -> TabellenZeile? in
-            guard let link = LigenAktualisierung.treffer(#"\|\s*name_"# + NSRegularExpression.escapedPattern(for: team) + #"\s*=[^\[\n]*\[\[([^\]|]+)(?:\|([^\]]+))?\]\]"#, in: text).first else { return nil }
-            return TabellenZeile(
+        // Kürzel mitführen: Fehlt bei einem Team der Link, dürfen die übrigen nicht verrutschen
+        let mitKuerzel = kuerzel.compactMap { team -> (String, TabellenZeile)? in
+            guard let link = LigenAktualisierung.treffer(#"\|\s*name_"# + NSRegularExpression.escapedPattern(for: team) + #"\s*=[^\[\n]*\[\[([^\]|]+)(?:\|([^\]]+))?\]\]"#, in: bereich).first
+                    ?? LigenAktualisierung.treffer(#"\|\s*name_"# + NSRegularExpression.escapedPattern(for: team) + #"\s*=[^\[\n]*\[\[([^\]|]+)(?:\|([^\]]+))?\]\]"#, in: text).first
+            else { return nil }
+            return (team, TabellenZeile(
                 rang: 0, name: (link.count > 1 && !link[1].isEmpty ? link[1] : link[0]).trimmingCharacters(in: .whitespaces),
                 artikel: link[0].trimmingCharacters(in: .whitespaces),
                 siege: wert("win", team), unentschieden: wert("draw", team), niederlagen: wert("loss", team),
                 tore: wert("gf", team), gegentore: wert("ga", team), abzug: -wert("adjust_points", team)
-            )
+            ))
         }
+        let zeilen = mitKuerzel.map(\.1)
         // Automatisch berechnete Tabelle: aus den Einzelergebnissen ("match_ABC_DEF=2–1") selbst rechnen
         let ohneWerte = zeilen.allSatisfy { $0.spiele == 0 }
-        let gerechnet = ohneWerte ? ausErgebnissen(text, kuerzel: kuerzel, zeilen: zeilen) : zeilen
+        let gerechnet = ohneWerte ? ausErgebnissen(text, kuerzel: mitKuerzel.map(\.0), zeilen: zeilen) : zeilen
         // Zonen: „result1=CLLS“ (Position) und „text_CLLS=Qualification for the Champions League“ – ohne Kommentare
-        let ohneKommentare = text.replacingOccurrences(of: #"<!--[\s\S]*?-->"#, with: "", options: .regularExpression)
+        let ohneKommentare = bereich.replacingOccurrences(of: #"<!--[\s\S]*?-->"#, with: "", options: .regularExpression)
         var zonen: [Int: TabellenZone] = [:]
         for treffer in LigenAktualisierung.treffer(#"\|\s*result(\d+)\s*=\s*([A-Za-z0-9]+)"#, in: ohneKommentare) {
             guard treffer.count == 2, let position = Int(treffer[0]),
@@ -422,7 +484,26 @@ final class TabellenDienst {
             namen[team] = zeile.verein(land: land, wiki: "en", aus: verzeichnis)?.name ?? name
         }
         let block = String(LigenAktualisierung.ersteSportsTabelle(text))
-        return LigenAktualisierung.treffer(#"\|\s*match_([^\s_=|]+)_([^\s_=|]+)\s*=\s*(\d+)\s*[–-]\s*(\d+)"#, in: block).compactMap { g in
+        let ausTabelle = paarungen(in: block, namen: namen)
+        if !ausTabelle.isEmpty { return ausTabelle }
+        // Sonst die Ergebnis-Matrix („{{#invoke:Sports results“) – dort stehen die Ergebnisse vieler Ligen,
+        // deren Tabelle nur Summen enthält. Die Kürzel können sich von denen der Tabelle unterscheiden.
+        guard let start = text.range(of: "{{#invoke:sports results", options: .caseInsensitive) else { return [] }
+        let rest = text[start.upperBound...]
+        let matrix = String(text[start.lowerBound..<(rest.range(of: "{{#invoke:", options: .caseInsensitive)?.lowerBound ?? text.endIndex)])
+        var matrixNamen: [String: String] = [:]
+        for g in LigenAktualisierung.treffer(#"\|\s*name_([^\s=|]+)\s*=[^\[\n]*\[\[([^\]|]+)(?:\|([^\]]+))?\]\]"#, in: matrix) where g.count >= 2 {
+            let name = (g.count > 2 && !g[2].isEmpty ? g[2] : g[1]).trimmingCharacters(in: .whitespaces)
+            let zeile = TabellenZeile(rang: 0, name: name, artikel: g[1].trimmingCharacters(in: .whitespaces),
+                                      siege: 0, unentschieden: 0, niederlagen: 0, tore: 0, gegentore: 0, abzug: 0)
+            matrixNamen[g[0]] = zeile.verein(land: land, wiki: "en", aus: verzeichnis)?.name ?? name
+        }
+        return paarungen(in: matrix, namen: matrixNamen)
+    }
+
+    /// „|match_ABC_DEF = 2–1“, auch als Link („|match_EST_SEP=[[Derby|2-0]]“)
+    nonisolated private static func paarungen(in block: String, namen: [String: String]) -> [Paarung] {
+        LigenAktualisierung.treffer(#"\|\s*match_([^\s_=|]+)_([^\s_=|]+)\s*=\s*(?:\[\[[^\]|]*\|)?\s*(\d+)\s*[–-]\s*(\d+)"#, in: block).compactMap { g in
             guard g.count == 4, let heim = namen[g[0]], let gast = namen[g[1]] else { return nil }
             return Paarung(heim: heim, gast: gast, toreHeim: Int(g[2]), toreGast: Int(g[3]))
         }
