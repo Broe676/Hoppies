@@ -403,8 +403,16 @@ final class FaktenDienst {
     }
 
     private static func ausDatei(_ id: String) -> LigaFakten? {
-        guard let daten = try? Data(contentsOf: dateiURL(id)) else { return nil }
-        return try? JSONDecoder().decode(LigaFakten.self, from: daten)
+        guard let daten = try? Data(contentsOf: dateiURL(id)),
+              var fakten = try? JSONDecoder().decode(LigaFakten.self, from: daten) else { return nil }
+        // Nationalmannschaften in der Sprache des iPhones (das Datenpaket hat englische Ländernamen)
+        guard id.hasPrefix("INT|") else { return fakten }
+        fakten.aktuellerMeister = fakten.aktuellerMeister.map(titelAnzahlDeutsch)
+        fakten.rekordmeister = fakten.rekordmeister.map(titelAnzahlDeutsch)
+        let land = { (s: Scorer) in Scorer(rang: s.rang, name: s.name, verein: Nationalteams.vereinheitlicht(s.verein), wert: s.wert) }
+        fakten.torschuetzen = fakten.torschuetzen.map(land)
+        fakten.vorlagen = fakten.vorlagen.map(land)
+        return fakten
     }
 
     private static func inDatei(_ f: LigaFakten, _ id: String) {

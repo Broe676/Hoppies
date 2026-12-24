@@ -545,8 +545,16 @@ final class TabellenDienst {
     }
 
     private static func ausDatei(_ id: String) -> LigaTabelle? {
-        guard let daten = try? Data(contentsOf: dateiURL(id)) else { return nil }
-        return try? JSONDecoder().decode(LigaTabelle.self, from: daten)
+        guard let daten = try? Data(contentsOf: dateiURL(id)),
+              var tabelle = try? JSONDecoder().decode(LigaTabelle.self, from: daten) else { return nil }
+        // Nationalmannschaften in der Sprache des iPhones (das Datenpaket hat englische Ländernamen)
+        guard id.hasPrefix("INT|") else { return tabelle }
+        tabelle = LigaTabelle(zeilen: tabelle.zeilen.map { z in
+            TabellenZeile(rang: z.rang, name: Nationalteams.vereinheitlicht(z.name), artikel: z.artikel, siege: z.siege,
+                          unentschieden: z.unentschieden, niederlagen: z.niederlagen, tore: z.tore, gegentore: z.gegentore,
+                          abzug: z.abzug, zone: z.zone)
+        }, abgerufen: tabelle.abgerufen, paarungen: tabelle.paarungen)
+        return tabelle
     }
 
     private static func inDatei(_ tabelle: LigaTabelle, id: String) {

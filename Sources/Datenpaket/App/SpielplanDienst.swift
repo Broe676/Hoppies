@@ -615,8 +615,14 @@ final class SpielplanDienst {
     }
 
     private static func ausDatei(_ id: String) -> Gespeichert? {
-        guard let daten = try? Data(contentsOf: dateiURL(id)) else { return nil }
-        return try? JSONDecoder().decode(Gespeichert.self, from: daten)
+        guard let daten = try? Data(contentsOf: dateiURL(id)),
+              let gespeichert = try? JSONDecoder().decode(Gespeichert.self, from: daten) else { return nil }
+        // Nationalmannschaften in der Sprache des iPhones – das Datenpaket entsteht auf GitHub mit englischen Ländernamen
+        guard id.hasPrefix("INT|") else { return gespeichert }
+        let spiele = gespeichert.spiele.map {
+            Turnier.mitNamen($0, heim: Nationalteams.vereinheitlicht($0.heim), gast: Nationalteams.vereinheitlicht($0.gast))
+        }
+        return Gespeichert(spiele: spiele, stand: gespeichert.stand, quelle: gespeichert.quelle)
     }
 
     private static func inDatei(_ inhalt: Gespeichert, _ id: String) {

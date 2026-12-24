@@ -44,6 +44,10 @@ nonisolated enum Nationalteams {
         func eintragen(_ name: String?, _ code: String) {
             guard let name else { return }
             liste[name.folding(options: [.diacriticInsensitive, .caseInsensitive], locale: nil)] = code
+            // Apple schreibt „Bosnia & Herzegovina“, Wikipedia „Bosnia and Herzegovina“ – beides erkennen
+            if name.contains(" & ") {
+                liste[name.replacingOccurrences(of: " & ", with: " and ").folding(options: [.diacriticInsensitive, .caseInsensitive], locale: nil)] = code
+            }
         }
         for (fifa, iso) in fifaZuISO {
             eintragen(Locale(identifier: "de").localizedString(forRegionCode: iso), iso)
@@ -54,7 +58,7 @@ nonisolated enum Nationalteams {
             eintragen(deutsch, fifa)
         }
         for (name, code) in ["Scotland": "SCO", "Northern Ireland": "NIR", "USA": "US", "Elfenbeinküste": "CI", "Ivory Coast": "CI",
-                             "Bosnien-Herzegowina": "BA", "DR Kongo": "CD", "Kap Verde": "CV", "Irland": "IE", "Republik Irland": "IE",
+                             "Bosnien-Herzegowina": "BA", "DR Kongo": "CD", "DR Congo": "CD", "Congo DR": "CD", "Kap Verde": "CV", "Irland": "IE", "Republik Irland": "IE",
                              "Republic of Ireland": "IE", "Südkorea": "KR", "South Korea": "KR", "Nordkorea": "KP", "Türkiye": "TR",
                              "Czech Republic": "CZ", "Tschechische Republik": "CZ", "Curacao": "CW", "Iran": "IR", "Russland": "RU"] {
             eintragen(name, code)
