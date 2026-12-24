@@ -1242,15 +1242,15 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 94,
+      "beendet" : 96,
       "ergaenzt" : [
 
       ],
       "id" : "GB-SCT|Championship",
-      "letztesErgebnis" : "2026-12-19T15:00:00Z",
+      "letztesErgebnis" : "2026-12-23T19:45:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataCoUk",
-      "spiele" : 94,
+      "spiele" : 96,
       "status" : "ok"
     },
     {
@@ -1360,12 +1360,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 45,
+      "beendet" : 48,
       "ergaenzt" : [
 
       ],
       "id" : "GR|Griechischer Pokal",
-      "letztesErgebnis" : "2026-12-22T22:00:00Z",
+      "letztesErgebnis" : "2026-12-23T17:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "wikipediaPokal",
       "spiele" : 48,
@@ -1373,12 +1373,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 104,
+      "beendet" : 105,
       "ergaenzt" : [
 
       ],
       "id" : "GR|Super League",
-      "letztesErgebnis" : "2026-12-20T17:30:00Z",
+      "letztesErgebnis" : "2026-12-23T18:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataCoUk",
       "spiele" : 105,
@@ -1801,15 +1801,16 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 126,
+      "beendet" : 130,
       "ergaenzt" : [
 
       ],
       "id" : "JP|Emperor's Cup",
-      "letztesErgebnis" : "2026-12-09T10:05:00Z",
+      "letztesErgebnis" : "2026-12-23T10:00:00Z",
+      "naechstesSpiel" : "2026-12-27T04:10:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "wikipediaPokal",
-      "spiele" : 126,
+      "spiele" : 132,
       "status" : "ok"
     },
     {
@@ -2688,13 +2689,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 125,
+      "beendet" : 126,
       "ergaenzt" : [
 
       ],
       "id" : "TR|Türkischer Pokal",
-      "letztesErgebnis" : "2026-12-23T17:30:00Z",
-      "naechstesSpiel" : "2026-12-24T10:00:00Z",
+      "letztesErgebnis" : "2026-12-24T10:00:00Z",
+      "naechstesSpiel" : "2026-12-24T16:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "wikipediaPokal",
       "spiele" : 130,
@@ -2971,7 +2972,7 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2026-12-24T03:42:34Z",
+  "erstellt" : "2026-12-24T14:50:13Z",
   "quellen" : [
     {
       "erfolge" : 13,
