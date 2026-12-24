@@ -1205,12 +1205,11 @@
       "status" : "ok"
     },
     {
-      "abweichendeTermine" : 21,
+      "abweichendeTermine" : 0,
       "beendet" : 160,
       "ergaenzt" : [
 
       ],
-      "hinweis" : "Info: 21 kommende Termine weichen zwischen den Quellen ab (es gilt fixtureDownload).",
       "id" : "GB-ENG|Premier League",
       "letztesErgebnis" : "2026-12-21T20:00:00Z",
       "naechstesSpiel" : "2026-12-26T12:30:00Z",
@@ -1361,15 +1360,15 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 44,
+      "beendet" : 45,
       "ergaenzt" : [
 
       ],
       "id" : "GR|Griechischer Pokal",
-      "letztesErgebnis" : "2026-12-02T17:00:00Z",
+      "letztesErgebnis" : "2026-12-22T22:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "wikipediaPokal",
-      "spiele" : 44,
+      "spiele" : 48,
       "status" : "ok"
     },
     {
@@ -1380,7 +1379,6 @@
       ],
       "id" : "GR|Super League",
       "letztesErgebnis" : "2026-12-20T17:30:00Z",
-      "naechstesSpiel" : "2026-12-23T18:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataCoUk",
       "spiele" : 105,
@@ -1701,6 +1699,17 @@
 
       ],
       "id" : "IR|Persian Gulf Pro League",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
+      "id" : "IS|1. deild",
       "ohneErgebnis" : 0,
       "spiele" : 0,
       "status" : "ohneSpielplan"
@@ -2301,9 +2310,10 @@
       ],
       "id" : "PL|Polnischer Pokal",
       "letztesErgebnis" : "2026-12-09T14:00:00Z",
+      "naechstesSpiel" : "2027-03-02T14:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "wikipediaPokal",
-      "spiele" : 123,
+      "spiele" : 127,
       "status" : "ok"
     },
     {
@@ -2678,13 +2688,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 120,
+      "beendet" : 125,
       "ergaenzt" : [
 
       ],
       "id" : "TR|Türkischer Pokal",
-      "letztesErgebnis" : "2026-12-23T10:00:00Z",
-      "naechstesSpiel" : "2026-12-23T16:00:00Z",
+      "letztesErgebnis" : "2026-12-23T17:30:00Z",
+      "naechstesSpiel" : "2026-12-24T10:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "wikipediaPokal",
       "spiele" : 130,
@@ -2961,7 +2971,7 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2026-12-23T14:50:22Z",
+  "erstellt" : "2026-12-24T03:42:34Z",
   "quellen" : [
     {
       "erfolge" : 13,
