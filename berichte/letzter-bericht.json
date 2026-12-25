@@ -256,9 +256,10 @@
       ],
       "id" : "BE|Jupiler Pro League",
       "letztesErgebnis" : "2026-12-20T18:15:00Z",
+      "naechstesSpiel" : "2026-12-26T12:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataCoUk",
-      "spiele" : 135,
+      "spiele" : 144,
       "status" : "ok"
     },
     {
@@ -1761,9 +1762,10 @@
       ],
       "id" : "IT|Serie B",
       "letztesErgebnis" : "2026-12-20T16:15:00Z",
+      "naechstesSpiel" : "2026-12-26T16:15:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataCoUk",
-      "spiele" : 180,
+      "spiele" : 190,
       "status" : "ok"
     },
     {
@@ -2689,13 +2691,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 126,
+      "beendet" : 130,
       "ergaenzt" : [
 
       ],
       "id" : "TR|Türkischer Pokal",
-      "letztesErgebnis" : "2026-12-24T10:00:00Z",
-      "naechstesSpiel" : "2026-12-24T16:00:00Z",
+      "letztesErgebnis" : "2026-12-24T17:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "wikipediaPokal",
       "spiele" : 130,
@@ -2972,7 +2973,7 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2026-12-24T14:50:13Z",
+  "erstellt" : "2026-12-25T03:40:52Z",
   "quellen" : [
     {
       "erfolge" : 13,
