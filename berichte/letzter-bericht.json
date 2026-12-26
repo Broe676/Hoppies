@@ -149,7 +149,7 @@
       ],
       "id" : "AU|A-League Men",
       "letztesErgebnis" : "2026-12-21T08:00:00Z",
-      "naechstesSpiel" : "2026-12-26T08:40:00Z",
+      "naechstesSpiel" : "2026-12-27T07:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
       "spiele" : 156,
@@ -256,7 +256,7 @@
       ],
       "id" : "BE|Jupiler Pro League",
       "letztesErgebnis" : "2026-12-20T18:15:00Z",
-      "naechstesSpiel" : "2026-12-26T12:30:00Z",
+      "naechstesSpiel" : "2026-12-26T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataCoUk",
       "spiele" : 144,
@@ -1151,13 +1151,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 264,
+      "beendet" : 265,
       "ergaenzt" : [
 
       ],
       "id" : "GB-ENG|Championship",
-      "letztesErgebnis" : "2026-12-19T15:00:00Z",
-      "naechstesSpiel" : "2026-12-26T12:30:00Z",
+      "letztesErgebnis" : "2026-12-26T12:30:00Z",
+      "naechstesSpiel" : "2026-12-26T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataOrg",
       "spiele" : 552,
@@ -1207,15 +1207,15 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 160,
+      "beendet" : 161,
       "ergaenzt" : [
 
       ],
       "id" : "GB-ENG|Premier League",
-      "letztesErgebnis" : "2026-12-21T20:00:00Z",
-      "naechstesSpiel" : "2026-12-26T12:30:00Z",
+      "letztesErgebnis" : "2026-12-26T12:30:00Z",
+      "naechstesSpiel" : "2026-12-26T15:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "fixtureDownload",
+      "quelle" : "openLigaDB",
       "spiele" : 380,
       "status" : "ok"
     },
@@ -1367,9 +1367,10 @@
       ],
       "id" : "GR|Griechischer Pokal",
       "letztesErgebnis" : "2026-12-23T17:00:00Z",
+      "naechstesSpiel" : "2027-01-13T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "wikipediaPokal",
-      "spiele" : 48,
+      "spiele" : 52,
       "status" : "ok"
     },
     {
@@ -2973,10 +2974,10 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2026-12-26T03:39:12Z",
+  "erstellt" : "2026-12-26T14:27:31Z",
   "quellen" : [
     {
-      "erfolge" : 13,
+      "erfolge" : 12,
       "fehlschlaege" : 0,
       "name" : "fixtureDownload"
     },
@@ -2996,7 +2997,7 @@
       "name" : "fupa"
     },
     {
-      "erfolge" : 12,
+      "erfolge" : 13,
       "fehlschlaege" : 0,
       "name" : "openLigaDB"
     },
