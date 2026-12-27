@@ -143,13 +143,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 46,
+      "beendet" : 49,
       "ergaenzt" : [
 
       ],
       "id" : "AU|A-League Men",
-      "letztesErgebnis" : "2026-12-21T08:00:00Z",
-      "naechstesSpiel" : "2026-12-27T07:00:00Z",
+      "letztesErgebnis" : "2026-12-27T09:00:00Z",
+      "naechstesSpiel" : "2026-12-28T08:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
       "spiele" : 156,
@@ -256,7 +256,7 @@
       ],
       "id" : "BE|Jupiler Pro League",
       "letztesErgebnis" : "2026-12-20T18:15:00Z",
-      "naechstesSpiel" : "2026-12-27T12:30:00Z",
+      "naechstesSpiel" : "2026-12-27T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataCoUk",
       "spiele" : 144,
@@ -1179,12 +1179,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 232,
+      "beendet" : 244,
       "ergaenzt" : [
 
       ],
       "id" : "GB-ENG|League One",
-      "letztesErgebnis" : "2026-12-22T19:45:00Z",
+      "letztesErgebnis" : "2026-12-26T15:00:00Z",
       "naechstesSpiel" : "2026-12-29T19:45:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
@@ -1193,12 +1193,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 238,
+      "beendet" : 250,
       "ergaenzt" : [
 
       ],
       "id" : "GB-ENG|League Two",
-      "letztesErgebnis" : "2026-12-20T13:00:00Z",
+      "letztesErgebnis" : "2026-12-26T15:00:00Z",
       "naechstesSpiel" : "2026-12-29T19:45:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
@@ -1213,7 +1213,7 @@
       ],
       "id" : "GB-ENG|Premier League",
       "letztesErgebnis" : "2026-12-26T20:00:00Z",
-      "naechstesSpiel" : "2026-12-27T14:00:00Z",
+      "naechstesSpiel" : "2026-12-27T16:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "openLigaDB",
       "spiele" : 380,
@@ -1256,13 +1256,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 111,
+      "beendet" : 116,
       "ergaenzt" : [
 
       ],
       "id" : "GB-SCT|Premiership",
-      "letztesErgebnis" : "2026-12-20T14:30:00Z",
-      "naechstesSpiel" : "2026-12-27T12:00:00Z",
+      "letztesErgebnis" : "2026-12-26T17:45:00Z",
+      "naechstesSpiel" : "2026-12-30T19:45:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
       "spiele" : 198,
@@ -1763,7 +1763,7 @@
       ],
       "id" : "IT|Serie B",
       "letztesErgebnis" : "2026-12-20T16:15:00Z",
-      "naechstesSpiel" : "2026-12-27T11:30:00Z",
+      "naechstesSpiel" : "2026-12-27T16:15:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataCoUk",
       "spiele" : 190,
@@ -1810,7 +1810,6 @@
       ],
       "id" : "JP|Emperor's Cup",
       "letztesErgebnis" : "2026-12-23T10:00:00Z",
-      "naechstesSpiel" : "2026-12-27T04:10:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "wikipediaPokal",
       "spiele" : 132,
@@ -2526,6 +2525,17 @@
       "ergaenzt" : [
 
       ],
+      "id" : "SI|2. SNL",
+      "ohneErgebnis" : 0,
+      "spiele" : 0,
+      "status" : "ohneSpielplan"
+    },
+    {
+      "abweichendeTermine" : 0,
+      "beendet" : 0,
+      "ergaenzt" : [
+
+      ],
       "id" : "SI|PrvaLiga",
       "ohneErgebnis" : 0,
       "spiele" : 0,
@@ -2974,7 +2984,7 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2026-12-27T03:36:50Z",
+  "erstellt" : "2026-12-27T14:28:50Z",
   "quellen" : [
     {
       "erfolge" : 12,
