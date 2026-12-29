@@ -250,12 +250,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 135,
+      "beendet" : 144,
       "ergaenzt" : [
 
       ],
       "id" : "BE|Jupiler Pro League",
-      "letztesErgebnis" : "2026-12-20T18:15:00Z",
+      "letztesErgebnis" : "2026-12-27T18:15:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataCoUk",
       "spiele" : 144,
@@ -1242,15 +1242,15 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 96,
+      "beendet" : 99,
       "ergaenzt" : [
 
       ],
       "id" : "GB-SCT|Championship",
-      "letztesErgebnis" : "2026-12-23T19:45:00Z",
+      "letztesErgebnis" : "2026-12-26T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataCoUk",
-      "spiele" : 96,
+      "spiele" : 99,
       "status" : "ok"
     },
     {
@@ -1755,12 +1755,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 180,
+      "beendet" : 190,
       "ergaenzt" : [
 
       ],
       "id" : "IT|Serie B",
-      "letztesErgebnis" : "2026-12-20T16:15:00Z",
+      "letztesErgebnis" : "2026-12-27T18:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataCoUk",
       "spiele" : 190,
@@ -1806,7 +1806,7 @@
 
       ],
       "id" : "JP|Emperor's Cup",
-      "letztesErgebnis" : "2026-12-27T06:05:00Z",
+      "letztesErgebnis" : "2026-12-27T06:07:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "wikipediaPokal",
       "spiele" : 132,
@@ -2329,15 +2329,15 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 135,
+      "beendet" : 138,
       "ergaenzt" : [
 
       ],
       "id" : "PT|Primeira Liga",
-      "letztesErgebnis" : "2026-12-27T15:30:00Z",
-      "naechstesSpiel" : "2026-12-28T18:00:00Z",
+      "letztesErgebnis" : "2026-12-28T20:45:00Z",
+      "naechstesSpiel" : "2026-12-29T18:45:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "fixtureDownload",
+      "quelle" : "footballDataOrg",
       "spiele" : 306,
       "status" : "ok"
     },
@@ -2980,10 +2980,10 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2026-12-28T14:56:41Z",
+  "erstellt" : "2026-12-29T04:56:41Z",
   "quellen" : [
     {
-      "erfolge" : 12,
+      "erfolge" : 11,
       "fehlschlaege" : 0,
       "name" : "fixtureDownload"
     },
@@ -2993,7 +2993,7 @@
       "name" : "footballDataCoUk"
     },
     {
-      "erfolge" : 2,
+      "erfolge" : 3,
       "fehlschlaege" : 0,
       "name" : "footballDataOrg"
     },
