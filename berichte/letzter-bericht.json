@@ -1152,13 +1152,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 276,
+      "beendet" : 288,
       "ergaenzt" : [
 
       ],
       "id" : "GB-ENG|Championship",
-      "letztesErgebnis" : "2026-12-26T15:00:00Z",
-      "naechstesSpiel" : "2026-12-29T18:00:00Z",
+      "letztesErgebnis" : "2026-12-29T20:15:00Z",
+      "naechstesSpiel" : "2027-01-01T12:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataOrg",
       "spiele" : 552,
@@ -1186,7 +1186,7 @@
       ],
       "id" : "GB-ENG|League One",
       "letztesErgebnis" : "2026-12-26T15:00:00Z",
-      "naechstesSpiel" : "2026-12-29T19:45:00Z",
+      "naechstesSpiel" : "2027-01-01T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
       "spiele" : 552,
@@ -1200,7 +1200,7 @@
       ],
       "id" : "GB-ENG|League Two",
       "letztesErgebnis" : "2026-12-26T15:00:00Z",
-      "naechstesSpiel" : "2026-12-29T19:45:00Z",
+      "naechstesSpiel" : "2027-01-01T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
       "spiele" : 552,
@@ -1208,13 +1208,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 170,
+      "beendet" : 173,
       "ergaenzt" : [
 
       ],
       "id" : "GB-ENG|Premier League",
-      "letztesErgebnis" : "2026-12-27T19:00:00Z",
-      "naechstesSpiel" : "2026-12-29T19:30:00Z",
+      "letztesErgebnis" : "2026-12-29T20:15:00Z",
+      "naechstesSpiel" : "2026-12-30T19:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "openLigaDB",
       "spiele" : 380,
@@ -2331,13 +2331,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 138,
+      "beendet" : 140,
       "ergaenzt" : [
 
       ],
       "id" : "PT|Primeira Liga",
-      "letztesErgebnis" : "2026-12-28T20:45:00Z",
-      "naechstesSpiel" : "2026-12-29T18:45:00Z",
+      "letztesErgebnis" : "2026-12-29T20:45:00Z",
+      "naechstesSpiel" : "2026-12-30T20:15:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataOrg",
       "spiele" : 306,
@@ -2983,7 +2983,7 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2026-12-29T14:44:11Z",
+  "erstellt" : "2026-12-30T03:44:33Z",
   "quellen" : [
     {
       "erfolge" : 11,
