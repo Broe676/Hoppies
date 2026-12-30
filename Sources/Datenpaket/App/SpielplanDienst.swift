@@ -53,6 +53,8 @@ final class SpielplanDienst {
         case fixtureDownload(String)
         /// Nur Ergebnisse und Spiele der nächsten Tage (football-data.co.uk) – für Ligen ohne andere Quelle
         case footballDataCoUk
+        /// Öffentlicher Kalender der Liga bzw. ihrer Mannschaften (fixtur.es, fotball.no – siehe `kalenderLigen`)
+        case kalender
         /// Selbst per CSV importiert
         case eigeneDatei
         /// WM/EM: OpenLigaDB und Wikipedia, kommende oder letzte Ausgabe (siehe `Turnier`)
@@ -67,6 +69,7 @@ final class SpielplanDienst {
             case .wikipediaPokal: "wikipediaPokal"
             case .fixtureDownload: "fixtureDownload"
             case .footballDataCoUk: "footballDataCoUk"
+            case .kalender: "kalender"
             case .eigeneDatei: "eigeneDatei"
             case .turnier: "wikipediaPokal"
             }
@@ -108,6 +111,7 @@ final class SpielplanDienst {
         // fixturedownload vor openfootball: openfootball wird seit Herbst 2026 kaum noch gepflegt
         if let kennung = fixtureDownloadKennung(ligaID) { return .fixtureDownload(kennung) }
         if let pfad = openfootballVerfuegbar(ligaID) { return .openfootball(pfad) }
+        if Self.kalenderLigen[ligaID] != nil { return .kalender }
         // Nur Ergebnisse (und die nächsten Tage) von football-data.co.uk – besser als gar kein Spielplan
         if Self.footballDataCoUkLigen[ligaID] != nil { return .footballDataCoUk }
         if FuPa.unterstuetzt(ligaID), !fupaZuletztFehlgeschlagen(ligaID) {
@@ -171,7 +175,7 @@ final class SpielplanDienst {
     /// Gibt es für diese Liga Spielplandaten (ggf. mit Schlüssel)?
     func unterstuetzt(_ ligaID: String) -> Bool {
         switch quelle(fuer: ligaID) {
-        case .openLigaDB, .eigeneDatei, .openfootball, .fupa, .wikipediaPokal, .fixtureDownload, .footballDataCoUk, .turnier: true
+        case .openLigaDB, .eigeneDatei, .openfootball, .fupa, .wikipediaPokal, .fixtureDownload, .footballDataCoUk, .kalender, .turnier: true
         case nil: false
         }
     }
@@ -200,7 +204,7 @@ final class SpielplanDienst {
         let haltbarkeit: TimeInterval
         // openfootball ändert sich selten: 12 Stunden. FuPa (viele Abrufe je Liga): einmal am Tag. Sonst eine Stunde
         switch quelle {
-        case .openfootball, .fixtureDownload, .footballDataCoUk: haltbarkeit = 12 * 60 * 60
+        case .openfootball, .fixtureDownload, .footballDataCoUk, .kalender: haltbarkeit = 12 * 60 * 60
         case .fupa, .wikipediaPokal: haltbarkeit = 24 * 60 * 60
         case .turnier: haltbarkeit = 6 * 60 * 60
         default: haltbarkeit = Self.haltbarkeit
@@ -229,6 +233,8 @@ final class SpielplanDienst {
                 neu = Self.fixtureDownloadMitRunden(ligaID, await Self.ladeFixtureDownload(kennung, ligaID: ligaID, ligaName: ligaName, kandidaten: kandidaten))
             case .footballDataCoUk:
                 neu = await Self.ladeFootballDataCoUk(ligaID, ligaName: ligaName, kandidaten: kandidaten)
+            case .kalender:
+                neu = await Self.ladeKalender(ligaID, ligaName: ligaName, kandidaten: kandidaten)
             case .turnier:
                 guard let pokal = Pokal.mitID(ligaID), let turnier = Turnier.fuer(ligaID) else { return }
                 neu = await turnier.spiele(pokal: pokal)
@@ -335,7 +341,14 @@ final class SpielplanDienst {
             }
         }
         guard Datenpaket.erzeugerModus else { return listen }
-        // Nur auf GitHub: football-data.org (Schlüssel) …
+        // Nur auf GitHub: öffentliche Kalender (fixtur.es) als Gegenprobe …
+        if Self.kalenderLigen[ligaID] != nil {
+            if case .kalender = hauptquelle {} else {
+                let spiele = await Self.ladeKalender(ligaID, ligaName: ligaName, kandidaten: kandidaten)
+                listen.append(.init(quelle: "kalender", spiele: spiele))
+            }
+        }
+        // … football-data.org (Schlüssel) …
         if Self.footballDataOrgLigen[ligaID] != nil {
             let spiele = await Self.ladeFootballDataOrg(ligaID, ligaName: ligaName, kandidaten: kandidaten)
             listen.append(.init(quelle: "footballDataOrg", spiele: spiele))
@@ -380,10 +393,10 @@ final class SpielplanDienst {
     /// eigene CSV-Spielpläne und Ligen mit selbst gesetzten Terminen
     var verfuegbareLigen: [String] {
         let dienste = Set(Self.quellen.keys).union(entdeckt.keys).union(Pokal.alleMitLandespokalen.map(\.id))
-        // Ligen mit freier Quelle: openfootball, fixturedownload oder football-data.co.uk
+        // Ligen mit freier Quelle: openfootball, fixturedownload, football-data.co.uk oder öffentlicher Kalender
         let offen = Ligenverzeichnis.laender.flatMap(\.ligen).map(\.id).filter {
             openfootballVerfuegbar($0) != nil || fixtureDownloadKennung($0) != nil
-                || Self.footballDataCoUkLigen[$0] != nil
+                || Self.footballDataCoUkLigen[$0] != nil || Self.kalenderLigen[$0] != nil
         }
         let mitTermin = eigeneTermine.keys.compactMap { $0.components(separatedBy: "#").first }
         let fupa = Ligenverzeichnis.laender.flatMap(\.ligen).map(\.id).filter { FuPa.unterstuetzt($0) }
@@ -687,6 +700,7 @@ final class SpielplanDienst {
         case .fixtureDownload: return "fixturedownload.com"
         case .footballDataCoUk: return String(localized: "football-data.co.uk (nur Ergebnisse)")
         case .fupa: return "FuPa"
+        case .kalender: return Self.kalenderQuellenName(ligaID)
         case .wikipediaPokal: return "Wikipedia"
         case .turnier: return "OpenLigaDB & Wikipedia"
         case .eigeneDatei: return String(localized: "CSV-Datei")
@@ -703,6 +717,7 @@ final class SpielplanDienst {
         case "footballDataCoUk": String(localized: "football-data.co.uk (nur Ergebnisse)")
         case "footballDataOrg": "football-data.org"
         case "fupa": "FuPa"
+        case "kalender": "fixtur.es / fotball.no"
         case "wikipediaPokal": "Wikipedia"
         default: kennung
         }

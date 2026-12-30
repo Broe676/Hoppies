@@ -19,6 +19,8 @@ Ergebnisse, Tabellen und Fakten aus freien Quellen, zusammengefasst in einer ZIP
 | fixturedownload.com | Große europäische Ligen, MLS, A-League, Europapokale |
 | football-data.co.uk | Ergebnisse von 34 Ligen (Gegenprobe und Ersatz) |
 | football-data.org | Optional mit kostenlosem Schlüssel: 9 große Ligen mit festgelegten Anstoßzeiten |
+| fixtur.es (Kalender je Liga) | 38 Ligen ohne andere Quelle (u. a. Tschechien, Kroatien, Ungarn, Serbien, 2. Ligen in PT/NL/PL/TR/BR), Gegenprobe für rund 20 weitere |
+| fotball.no (Kalender je Mannschaft) | Norwegen, OBOS-ligaen |
 | openfootball | Ersatz (wird kaum noch gepflegt) |
 | Wikipedia / Wikidata | Tabellen, Kreuztabellen, Pokale, Vereine, Stadien |
 | OpenStreetMap (Nominatim) | Position fehlender Stadien und Spielorte (unter Linux statt Apple Karten) |

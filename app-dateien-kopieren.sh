@@ -14,7 +14,7 @@ DATEIEN=(
   LigaTabelle Ligaphase LigaphaseKorrektur LigenAktualisierung NamensAbgleich Nationalteams Pokal
   Quellenwaechter Spiel SpielplanCSV SpielplanDienst "SpielplanDienst+FixtureDownload"
   "SpielplanDienst+OpenLigaDB" "SpielplanDienst+Openfootball" "SpielplanDienst+FootballDataCoUk"
-  "SpielplanDienst+FootballDataOrg" Frischepruefung Systemmeldungen Turnier Verein VereinsDaten
+  "SpielplanDienst+FootballDataOrg" "SpielplanDienst+Kalender" Frischepruefung Systemmeldungen Turnier Verein VereinsDaten
   Vereinsverzeichnis WikipediaPokal WikipediaSpeicher ZipLeser ZipSchreiber Pruefbericht Vorschlag StadionErgaenzung Spielort
 )
 
