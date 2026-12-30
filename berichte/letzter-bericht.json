@@ -81,27 +81,31 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 509,
+      "beendet" : 510,
       "ergaenzt" : [
 
       ],
       "id" : "AR|Liga Profesional",
       "letztesErgebnis" : "2026-12-12T22:00:00Z",
+      "naechstesSpiel" : "2027-01-24T14:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 509,
+      "quelle" : "kalender",
+      "spiele" : 960,
       "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 658,
       "ergaenzt" : [
 
       ],
+      "hinweis" : "Die letzten 4 Spiele haben seit über 3 Tagen kein Ergebnis – die Quellen hängen hinterher.",
       "id" : "AR|Primera Nacional",
-      "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "letztesErgebnis" : "2026-11-28T23:00:00Z",
+      "ohneErgebnis" : 4,
+      "quelle" : "kalender",
+      "spiele" : 668,
+      "status" : "warnung"
     },
     {
       "abweichendeTermine" : 0,
@@ -122,9 +126,10 @@
       ],
       "id" : "AT|Bundesliga",
       "letztesErgebnis" : "2026-12-13T16:00:00Z",
+      "naechstesSpiel" : "2027-01-22T18:30:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 96,
+      "quelle" : "kalender",
+      "spiele" : 132,
       "status" : "ok"
     },
     {
@@ -256,9 +261,10 @@
       ],
       "id" : "BE|Jupiler Pro League",
       "letztesErgebnis" : "2026-12-27T18:15:00Z",
+      "naechstesSpiel" : "2027-01-15T19:45:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 144,
+      "quelle" : "kalender",
+      "spiele" : 306,
       "status" : "ok"
     },
     {
@@ -328,21 +334,24 @@
       ],
       "id" : "BR|Série A",
       "letztesErgebnis" : "2026-12-03T00:30:00Z",
+      "naechstesSpiel" : "2027-09-18T18:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataOrg",
-      "spiele" : 380,
+      "quelle" : "kalender",
+      "spiele" : 381,
       "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 384,
       "ergaenzt" : [
 
       ],
       "id" : "BR|Série B",
+      "letztesErgebnis" : "2026-11-28T23:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 384,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -368,14 +377,16 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 117,
       "ergaenzt" : [
 
       ],
       "id" : "CA|Canadian Premier League",
+      "letztesErgebnis" : "2026-11-21T20:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 117,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -403,15 +414,16 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 107,
+      "beendet" : 108,
       "ergaenzt" : [
 
       ],
       "id" : "CH|Super League",
       "letztesErgebnis" : "2026-12-20T15:30:00Z",
+      "naechstesSpiel" : "2027-01-16T17:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 107,
+      "quelle" : "kalender",
+      "spiele" : 198,
       "status" : "ok"
     },
     {
@@ -440,25 +452,29 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 239,
       "ergaenzt" : [
 
       ],
       "id" : "CL|Liga de Primera",
+      "letztesErgebnis" : "2026-12-06T21:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 239,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 240,
       "ergaenzt" : [
 
       ],
       "id" : "CN|League One",
+      "letztesErgebnis" : "2026-11-07T06:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 240,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -469,20 +485,22 @@
       "id" : "CN|Super League",
       "letztesErgebnis" : "2026-11-08T07:30:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
+      "quelle" : "kalender",
       "spiele" : 240,
       "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 394,
       "ergaenzt" : [
 
       ],
       "id" : "CO|Liga BetPlay",
+      "letztesErgebnis" : "2026-11-14T20:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 394,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -497,14 +515,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 105,
       "ergaenzt" : [
 
       ],
       "id" : "CY|First Division",
+      "letztesErgebnis" : "2026-12-21T17:00:00Z",
+      "naechstesSpiel" : "2027-01-02T15:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 182,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -519,14 +540,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 142,
       "ergaenzt" : [
 
       ],
       "id" : "CZ|Chance Liga",
+      "letztesErgebnis" : "2026-12-14T18:00:00Z",
+      "naechstesSpiel" : "2027-01-30T11:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 240,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -884,9 +908,10 @@
       ],
       "id" : "DK|Superliga",
       "letztesErgebnis" : "2026-12-07T18:00:00Z",
+      "naechstesSpiel" : "2027-02-19T18:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 102,
+      "quelle" : "kalender",
+      "spiele" : 132,
       "status" : "ok"
     },
     {
@@ -913,14 +938,16 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 312,
       "ergaenzt" : [
 
       ],
       "id" : "EC|LigaPro Serie A",
+      "letztesErgebnis" : "2026-12-13T21:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 312,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -935,25 +962,30 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 180,
       "ergaenzt" : [
 
       ],
       "id" : "EE|Meistriliiga",
+      "letztesErgebnis" : "2026-11-07T10:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 180,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 130,
       "ergaenzt" : [
 
       ],
       "id" : "EG|Premier League",
+      "letztesErgebnis" : "2026-12-29T18:00:00Z",
+      "naechstesSpiel" : "2027-01-04T15:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 190,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -992,9 +1024,10 @@
       ],
       "id" : "ES|LaLiga Hypermotion",
       "letztesErgebnis" : "2026-12-21T19:30:00Z",
+      "naechstesSpiel" : "2027-01-02T13:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 209,
+      "quelle" : "kalender",
+      "spiele" : 462,
       "status" : "ok"
     },
     {
@@ -1059,9 +1092,10 @@
       ],
       "id" : "FI|Veikkausliiga",
       "letztesErgebnis" : "2026-11-08T13:00:00Z",
+      "naechstesSpiel" : "2027-04-02T16:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 179,
+      "quelle" : "kalender",
+      "spiele" : 311,
       "status" : "ok"
     },
     {
@@ -1208,13 +1242,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 173,
+      "beendet" : 180,
       "ergaenzt" : [
 
       ],
       "id" : "GB-ENG|Premier League",
-      "letztesErgebnis" : "2026-12-29T20:15:00Z",
-      "naechstesSpiel" : "2026-12-30T19:30:00Z",
+      "letztesErgebnis" : "2026-12-30T20:15:00Z",
+      "naechstesSpiel" : "2027-01-01T20:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "openLigaDB",
       "spiele" : 380,
@@ -1233,14 +1267,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 135,
       "ergaenzt" : [
 
       ],
       "id" : "GB-NIR|Premiership",
+      "letztesErgebnis" : "2026-12-29T19:45:00Z",
+      "naechstesSpiel" : "2027-01-02T15:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 197,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1263,7 +1300,7 @@
       ],
       "id" : "GB-SCT|Premiership",
       "letztesErgebnis" : "2026-12-27T12:00:00Z",
-      "naechstesSpiel" : "2026-12-30T19:45:00Z",
+      "naechstesSpiel" : "2027-01-02T12:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
       "spiele" : 198,
@@ -1296,14 +1333,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 167,
       "ergaenzt" : [
 
       ],
       "id" : "GB-WLS|Cymru Premier",
+      "letztesErgebnis" : "2026-12-26T14:30:00Z",
+      "naechstesSpiel" : "2026-12-31T12:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 240,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1381,21 +1421,25 @@
       ],
       "id" : "GR|Super League",
       "letztesErgebnis" : "2026-12-23T18:00:00Z",
+      "naechstesSpiel" : "2027-01-09T15:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 105,
+      "quelle" : "kalender",
+      "spiele" : 182,
       "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 128,
       "ergaenzt" : [
 
       ],
       "id" : "GR|Super League 2",
+      "letztesErgebnis" : "2026-12-21T13:00:00Z",
+      "naechstesSpiel" : "2027-01-10T13:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 240,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1432,14 +1476,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 88,
       "ergaenzt" : [
 
       ],
       "id" : "HR|SuperSport HNL",
+      "letztesErgebnis" : "2026-12-20T14:00:00Z",
+      "naechstesSpiel" : "2027-01-23T14:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 178,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1457,14 +1504,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 108,
       "ergaenzt" : [
 
       ],
       "id" : "HU|NB I",
+      "letztesErgebnis" : "2026-12-20T16:30:00Z",
+      "naechstesSpiel" : "2027-01-30T13:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 198,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1490,14 +1540,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 152,
       "ergaenzt" : [
 
       ],
       "id" : "ID|Super League",
+      "letztesErgebnis" : "2026-12-28T12:00:00Z",
+      "naechstesSpiel" : "2027-01-14T08:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 297,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1531,9 +1584,10 @@
       ],
       "id" : "IE|Premier Division",
       "letztesErgebnis" : "2026-11-07T17:30:00Z",
+      "naechstesSpiel" : "2027-02-04T20:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 181,
+      "quelle" : "kalender",
+      "spiele" : 361,
       "status" : "ok"
     },
     {
@@ -1549,14 +1603,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 105,
       "ergaenzt" : [
 
       ],
       "id" : "IL|Ligat ha’Al",
+      "letztesErgebnis" : "2026-12-21T18:30:00Z",
+      "naechstesSpiel" : "2027-01-02T13:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 182,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1652,14 +1709,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 62,
       "ergaenzt" : [
 
       ],
       "id" : "IN|Indian Super League",
+      "letztesErgebnis" : "2026-12-22T14:00:00Z",
+      "naechstesSpiel" : "2027-01-03T11:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 156,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1718,14 +1778,16 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 162,
       "ergaenzt" : [
 
       ],
       "id" : "IS|Besta deild",
+      "letztesErgebnis" : "2026-10-24T16:15:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 162,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1822,9 +1884,10 @@
       ],
       "id" : "JP|J1 League",
       "letztesErgebnis" : "2026-12-19T07:00:00Z",
+      "naechstesSpiel" : "2027-02-13T04:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 199,
+      "quelle" : "kalender",
+      "spiele" : 363,
       "status" : "ok"
     },
     {
@@ -1862,14 +1925,16 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 228,
       "ergaenzt" : [
 
       ],
       "id" : "KR|K League 1",
+      "letztesErgebnis" : "2026-12-06T05:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 228,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1972,14 +2037,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 104,
       "ergaenzt" : [
 
       ],
       "id" : "MA|Botola Pro",
+      "letztesErgebnis" : "2026-12-27T20:00:00Z",
+      "naechstesSpiel" : "2027-01-02T14:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 116,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2088,21 +2156,24 @@
       ],
       "id" : "MX|Liga MX",
       "letztesErgebnis" : "2026-12-14T02:07:00Z",
+      "naechstesSpiel" : "2027-01-09T01:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 167,
+      "quelle" : "kalender",
+      "spiele" : 320,
       "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 134,
       "ergaenzt" : [
 
       ],
       "id" : "MX|Liga de Expansión MX",
+      "letztesErgebnis" : "2026-11-29T03:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 134,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2179,14 +2250,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 200,
       "ergaenzt" : [
 
       ],
       "id" : "NL|Keuken Kampioen Divisie",
+      "letztesErgebnis" : "2026-12-19T19:00:00Z",
+      "naechstesSpiel" : "2027-01-08T19:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 380,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2195,21 +2269,23 @@
 
       ],
       "id" : "NO|1. divisjon",
+      "naechstesSpiel" : "2027-04-03T12:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 240,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 240,
+      "beendet" : 245,
       "ergaenzt" : [
 
       ],
       "id" : "NO|Eliteserien",
-      "letztesErgebnis" : "2026-12-13T16:00:00Z",
+      "letztesErgebnis" : "2026-12-21T17:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 240,
+      "quelle" : "kalender",
+      "spiele" : 245,
       "status" : "ok"
     },
     {
@@ -2288,21 +2364,25 @@
       ],
       "id" : "PL|Ekstraklasa",
       "letztesErgebnis" : "2026-12-17T19:00:00Z",
+      "naechstesSpiel" : "2027-01-29T17:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 162,
+      "quelle" : "kalender",
+      "spiele" : 306,
       "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 162,
       "ergaenzt" : [
 
       ],
       "id" : "PL|I liga",
+      "letztesErgebnis" : "2026-12-14T17:00:00Z",
+      "naechstesSpiel" : "2027-02-05T17:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 306,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2320,24 +2400,28 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 138,
       "ergaenzt" : [
 
       ],
       "id" : "PT|Liga Portugal 2",
+      "letztesErgebnis" : "2026-12-29T18:00:00Z",
+      "naechstesSpiel" : "2027-01-03T15:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 306,
+      "status" : "ok"
     },
     {
-      "abweichendeTermine" : 0,
-      "beendet" : 140,
+      "abweichendeTermine" : 144,
+      "beendet" : 141,
       "ergaenzt" : [
-
+        "footballDataOrg"
       ],
+      "hinweis" : "Info: 144 kommende Termine weichen zwischen den Quellen ab (es gilt fixtureDownload).",
       "id" : "PT|Primeira Liga",
-      "letztesErgebnis" : "2026-12-29T20:45:00Z",
-      "naechstesSpiel" : "2026-12-30T20:15:00Z",
+      "letztesErgebnis" : "2026-12-30T20:15:00Z",
+      "naechstesSpiel" : "2027-01-02T20:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
       "spiele" : 306,
@@ -2345,14 +2429,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 264,
       "ergaenzt" : [
 
       ],
       "id" : "PY|Copa de Primera",
+      "letztesErgebnis" : "2026-12-05T21:00:00Z",
+      "naechstesSpiel" : "2027-01-29T14:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 276,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2367,14 +2454,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 72,
       "ergaenzt" : [
 
       ],
       "id" : "QA|Stars League",
+      "letztesErgebnis" : "2026-12-05T15:30:00Z",
+      "naechstesSpiel" : "2027-01-07T14:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 132,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2397,9 +2487,10 @@
       ],
       "id" : "RO|Liga I",
       "letztesErgebnis" : "2026-12-21T18:00:00Z",
+      "naechstesSpiel" : "2027-01-16T13:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 159,
+      "quelle" : "kalender",
+      "spiele" : 240,
       "status" : "ok"
     },
     {
@@ -2426,14 +2517,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 126,
       "ergaenzt" : [
 
       ],
       "id" : "RS|Superliga",
+      "letztesErgebnis" : "2026-12-10T12:00:00Z",
+      "naechstesSpiel" : "2027-02-06T14:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 182,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2448,14 +2542,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 136,
       "ergaenzt" : [
 
       ],
       "id" : "RU|Premjer-Liga",
+      "letztesErgebnis" : "2026-12-06T16:30:00Z",
+      "naechstesSpiel" : "2027-02-27T10:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 240,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2473,26 +2570,29 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 144,
       "ergaenzt" : [
 
       ],
       "id" : "SA|Saudi Pro League",
+      "letztesErgebnis" : "2026-12-21T17:00:00Z",
+      "naechstesSpiel" : "2026-12-31T13:10:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 299,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 240,
+      "beendet" : 244,
       "ergaenzt" : [
 
       ],
       "id" : "SE|Allsvenskan",
-      "letztesErgebnis" : "2026-11-29T14:00:00Z",
+      "letztesErgebnis" : "2026-12-06T13:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "footballDataCoUk",
-      "spiele" : 240,
+      "quelle" : "kalender",
+      "spiele" : 244,
       "status" : "ok"
     },
     {
@@ -2530,14 +2630,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 90,
       "ergaenzt" : [
 
       ],
       "id" : "SI|PrvaLiga",
+      "letztesErgebnis" : "2026-12-06T16:30:00Z",
+      "naechstesSpiel" : "2027-01-30T14:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 180,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2565,14 +2668,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 108,
       "ergaenzt" : [
 
       ],
       "id" : "SK|Niké liga",
+      "letztesErgebnis" : "2026-12-13T17:00:00Z",
+      "naechstesSpiel" : "2027-02-06T14:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 132,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2609,14 +2715,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 113,
       "ergaenzt" : [
 
       ],
       "id" : "TH|Thai League 1",
+      "letztesErgebnis" : "2026-12-27T12:00:00Z",
+      "naechstesSpiel" : "2027-01-03T12:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 238,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2675,21 +2784,25 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 190,
       "ergaenzt" : [
 
       ],
       "id" : "TR|1. Lig",
+      "letztesErgebnis" : "2026-12-21T17:00:00Z",
+      "naechstesSpiel" : "2027-01-08T17:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 380,
+      "status" : "ok"
     },
     {
-      "abweichendeTermine" : 0,
+      "abweichendeTermine" : 139,
       "beendet" : 144,
       "ergaenzt" : [
 
       ],
+      "hinweis" : "Info: 139 kommende Termine weichen zwischen den Quellen ab (es gilt fixtureDownload).",
       "id" : "TR|Süper Lig",
       "letztesErgebnis" : "2026-12-21T17:00:00Z",
       "naechstesSpiel" : "2027-01-15T17:00:00Z",
@@ -2736,14 +2849,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 124,
       "ergaenzt" : [
 
       ],
       "id" : "UA|Premjer-Liha",
+      "letztesErgebnis" : "2026-12-14T16:00:00Z",
+      "naechstesSpiel" : "2027-02-27T13:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 237,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2771,15 +2887,16 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 511,
+      "beendet" : 538,
       "ergaenzt" : [
-        "footballDataCoUk"
+
       ],
       "id" : "US|Major League Soccer",
       "letztesErgebnis" : "2026-12-19T02:00:00Z",
+      "naechstesSpiel" : "2027-02-20T01:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "fixtureDownload",
-      "spiele" : 511,
+      "quelle" : "kalender",
+      "spiele" : 753,
       "status" : "ok"
     },
     {
@@ -2797,14 +2914,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 300,
       "ergaenzt" : [
 
       ],
       "id" : "UY|Liga AUF Uruguaya",
+      "letztesErgebnis" : "2026-12-06T22:00:00Z",
+      "naechstesSpiel" : "2027-01-30T14:00:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 308,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2940,14 +3060,17 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 0,
+      "beendet" : 100,
       "ergaenzt" : [
 
       ],
       "id" : "ZA|Betway Premiership",
+      "letztesErgebnis" : "2026-12-20T13:30:00Z",
+      "naechstesSpiel" : "2027-01-05T17:30:00Z",
       "ohneErgebnis" : 0,
-      "spiele" : 0,
-      "status" : "ohneSpielplan"
+      "quelle" : "kalender",
+      "spiele" : 228,
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2983,15 +3106,15 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2026-12-30T14:49:00Z",
+  "erstellt" : "2026-12-30T23:59:24Z",
   "quellen" : [
     {
-      "erfolge" : 12,
+      "erfolge" : 11,
       "fehlschlaege" : 0,
       "name" : "fixtureDownload"
     },
     {
-      "erfolge" : 19,
+      "erfolge" : 2,
       "fehlschlaege" : 0,
       "name" : "footballDataCoUk"
     },
@@ -3004,6 +3127,11 @@
       "erfolge" : 19,
       "fehlschlaege" : 0,
       "name" : "fupa"
+    },
+    {
+      "erfolge" : 57,
+      "fehlschlaege" : 0,
+      "name" : "kalender"
     },
     {
       "erfolge" : 13,
