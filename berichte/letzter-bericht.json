@@ -1339,7 +1339,7 @@
       ],
       "id" : "GB-WLS|Cymru Premier",
       "letztesErgebnis" : "2026-12-26T14:30:00Z",
-      "naechstesSpiel" : "2026-12-31T14:30:00Z",
+      "naechstesSpiel" : "2027-01-01T14:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
       "spiele" : 240,
@@ -3108,7 +3108,7 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2026-12-31T13:24:21Z",
+  "erstellt" : "2026-12-31T14:49:28Z",
   "quellen" : [
     {
       "erfolge" : 11,
