@@ -65,6 +65,9 @@ nonisolated struct Pruefbericht: Codable {
         return d
     }
 
+    /// Fehlende Ergebnisse, die älter als so viele Tage sind, gelten nur noch als Info (keine Warnung)
+    static let altlastTage: Double = 14
+
     /// Bewertet eine Liga nach dem Abgleich
     static func eintrag(id: String, ergebnis: Frischepruefung.Ergebnis?, vorherigeSpiele: Int, jetzt: Date = .now) -> Eintrag {
         guard let ergebnis, !ergebnis.spiele.isEmpty else {
@@ -75,16 +78,26 @@ nonisolated struct Pruefbericht: Codable {
         }
         let spiele = ergebnis.spiele
         var hinweise: [String] = []
-        // Hängt hinterher: mehrere Spiele seit über 3 Tagen ohne Ergebnis
+        var info: [String] = []
+        // Hängt hinterher: mehrere Spiele seit über 3 Tagen ohne Ergebnis.
+        // Liegt selbst das neueste dieser Spiele schon über zwei Wochen zurück (z. B. Play-offs am Saisonende,
+        // die die Quelle nie nachgetragen hat), ist das kein Ausfall mehr – dann nur eine Info statt einer Warnung.
         if ergebnis.ohneErgebnis >= 3 {
-            hinweise.append("Die letzten \(ergebnis.ohneErgebnis) Spiele haben seit über 3 Tagen kein Ergebnis – die Quellen hängen hinterher.")
+            let letztes = Frischepruefung.letztesErgebnis(spiele) ?? .distantPast
+            let neuestesOffenes = spiele
+                .filter { !$0.beendet && $0.anstoss > letztes && $0.anstoss < jetzt.addingTimeInterval(-3 * 24 * 3600) }
+                .map(\.anstoss).max()
+            if let neuestesOffenes, jetzt.timeIntervalSince(neuestesOffenes) > altlastTage * 24 * 3600 {
+                info.append("Info: \(ergebnis.ohneErgebnis) ältere Spiele (über \(Int(altlastTage)) Tage her) haben kein Ergebnis – die Quelle hat sie nicht nachgetragen.")
+            } else {
+                hinweise.append("Die letzten \(ergebnis.ohneErgebnis) Spiele haben seit über 3 Tagen kein Ergebnis – die Quellen hängen hinterher.")
+            }
         }
         // Deutlich weniger Spiele als beim letzten Mal
         if vorherigeSpiele >= 20, spiele.count < vorherigeSpiele / 2 {
             hinweise.append("Nur noch \(spiele.count) statt \(vorherigeSpiele) Spiele – die Quelle liefert unvollständig.")
         }
         // Abweichende Termine sind nur eine Information (die aktuellste Quelle gilt ohnehin) – keine Warnung
-        var info: [String] = []
         if ergebnis.abweichendeTermine >= 3 {
             info.append("Info: \(ergebnis.abweichendeTermine) kommende Termine weichen zwischen den Quellen ab (es gilt \(ergebnis.quelle)).")
         }

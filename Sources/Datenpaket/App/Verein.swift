@@ -102,7 +102,7 @@ enum Laendernamen {
     }
 
     /// Nordirland hat kein Flaggen-Emoji: Unicode-Folge „gbnir“ als Kennung – in der App zeigt Text(flaggenText:) dafür ein Bild
-    static let nordirlandFlagge = "\u{1F3F4}\u{E0067}\u{E0062}\u{E006E}\u{E0069}\u{E0072}\u{E007F}"
+    nonisolated static let nordirlandFlagge = "\u{1F3F4}\u{E0067}\u{E0062}\u{E006E}\u{E0069}\u{E0072}\u{E007F}"
 
     static func flagge(fuer code: String) -> String {
         switch code {
