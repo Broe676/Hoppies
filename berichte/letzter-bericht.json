@@ -99,13 +99,13 @@
       "ergaenzt" : [
 
       ],
-      "hinweis" : "Die letzten 4 Spiele haben seit über 3 Tagen kein Ergebnis – die Quellen hängen hinterher.",
+      "hinweis" : "Info: 4 ältere Spiele (über 14 Tage her) haben kein Ergebnis – die Quelle hat sie nicht nachgetragen.",
       "id" : "AR|Primera Nacional",
       "letztesErgebnis" : "2026-11-28T23:00:00Z",
       "ohneErgebnis" : 4,
       "quelle" : "kalender",
       "spiele" : 668,
-      "status" : "warnung"
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -154,7 +154,7 @@
       ],
       "id" : "AU|A-League Men",
       "letztesErgebnis" : "2026-12-30T08:40:00Z",
-      "naechstesSpiel" : "2026-12-31T08:00:00Z",
+      "naechstesSpiel" : "2027-01-01T04:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
       "spiele" : 156,
@@ -1267,12 +1267,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 135,
+      "beendet" : 136,
       "ergaenzt" : [
 
       ],
       "id" : "GB-NIR|Premiership",
-      "letztesErgebnis" : "2026-12-29T19:45:00Z",
+      "letztesErgebnis" : "2026-12-30T19:45:00Z",
       "naechstesSpiel" : "2027-01-02T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
@@ -1339,7 +1339,7 @@
       ],
       "id" : "GB-WLS|Cymru Premier",
       "letztesErgebnis" : "2026-12-26T14:30:00Z",
-      "naechstesSpiel" : "2026-12-31T12:30:00Z",
+      "naechstesSpiel" : "2026-12-31T14:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
       "spiele" : 240,
@@ -1603,12 +1603,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 105,
+      "beendet" : 112,
       "ergaenzt" : [
 
       ],
       "id" : "IL|Ligat ha’Al",
-      "letztesErgebnis" : "2026-12-21T18:30:00Z",
+      "letztesErgebnis" : "2026-12-30T18:30:00Z",
       "naechstesSpiel" : "2027-01-02T13:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
@@ -2037,12 +2037,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 104,
+      "beendet" : 108,
       "ergaenzt" : [
 
       ],
       "id" : "MA|Botola Pro",
-      "letztesErgebnis" : "2026-12-27T20:00:00Z",
+      "letztesErgebnis" : "2026-12-30T20:00:00Z",
       "naechstesSpiel" : "2027-01-02T14:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
@@ -2283,9 +2283,10 @@
       ],
       "id" : "NO|Eliteserien",
       "letztesErgebnis" : "2026-12-21T17:00:00Z",
+      "naechstesSpiel" : "2027-03-13T13:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
-      "spiele" : 245,
+      "spiele" : 485,
       "status" : "ok"
     },
     {
@@ -2400,12 +2401,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 138,
+      "beendet" : 141,
       "ergaenzt" : [
 
       ],
       "id" : "PT|Liga Portugal 2",
-      "letztesErgebnis" : "2026-12-29T18:00:00Z",
+      "letztesErgebnis" : "2026-12-30T20:15:00Z",
       "naechstesSpiel" : "2027-01-03T15:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
@@ -2576,10 +2577,10 @@
       ],
       "id" : "SA|Saudi Pro League",
       "letztesErgebnis" : "2026-12-21T17:00:00Z",
-      "naechstesSpiel" : "2026-12-31T13:10:00Z",
+      "naechstesSpiel" : "2026-12-31T15:10:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
-      "spiele" : 299,
+      "spiele" : 302,
       "status" : "ok"
     },
     {
@@ -2590,9 +2591,10 @@
       ],
       "id" : "SE|Allsvenskan",
       "letztesErgebnis" : "2026-12-06T13:00:00Z",
+      "naechstesSpiel" : "2027-04-04T13:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
-      "spiele" : 244,
+      "spiele" : 484,
       "status" : "ok"
     },
     {
@@ -2715,12 +2717,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 113,
+      "beendet" : 115,
       "ergaenzt" : [
 
       ],
       "id" : "TH|Thai League 1",
-      "letztesErgebnis" : "2026-12-27T12:00:00Z",
+      "letztesErgebnis" : "2026-12-30T11:00:00Z",
       "naechstesSpiel" : "2027-01-03T12:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
@@ -3106,7 +3108,7 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2026-12-31T03:47:13Z",
+  "erstellt" : "2026-12-31T13:24:21Z",
   "quellen" : [
     {
       "erfolge" : 11,
