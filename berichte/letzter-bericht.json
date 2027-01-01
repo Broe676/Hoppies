@@ -147,13 +147,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 52,
+      "beendet" : 53,
       "ergaenzt" : [
-
+        "kalender"
       ],
       "id" : "AU|A-League Men",
-      "letztesErgebnis" : "2026-12-30T08:40:00Z",
-      "naechstesSpiel" : "2027-01-01T04:00:00Z",
+      "letztesErgebnis" : "2026-12-31T08:00:00Z",
+      "naechstesSpiel" : "2027-01-02T04:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
       "spiele" : 156,
@@ -317,13 +317,12 @@
       "ergaenzt" : [
 
       ],
-      "hinweis" : "Nur noch 20 statt 155 Spiele – die Quelle liefert unvollständig.",
       "id" : "BR|Copa do Brasil",
       "naechstesSpiel" : "2027-01-04T22:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "wikipediaPokal",
       "spiele" : 20,
-      "status" : "warnung"
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1189,7 +1188,7 @@
       ],
       "id" : "GB-ENG|Championship",
       "letztesErgebnis" : "2026-12-29T20:15:00Z",
-      "naechstesSpiel" : "2027-01-01T12:30:00Z",
+      "naechstesSpiel" : "2027-01-01T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "footballDataOrg",
       "spiele" : 552,
@@ -1330,13 +1329,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 167,
+      "beendet" : 171,
       "ergaenzt" : [
 
       ],
       "id" : "GB-WLS|Cymru Premier",
-      "letztesErgebnis" : "2026-12-26T14:30:00Z",
-      "naechstesSpiel" : "2027-01-01T14:30:00Z",
+      "letztesErgebnis" : "2026-12-31T14:30:00Z",
+      "naechstesSpiel" : "2027-01-01T17:15:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
       "spiele" : 240,
@@ -2565,16 +2564,16 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 144,
+      "beendet" : 147,
       "ergaenzt" : [
 
       ],
       "id" : "SA|Saudi Pro League",
-      "letztesErgebnis" : "2026-12-21T17:00:00Z",
-      "naechstesSpiel" : "2027-01-01T12:50:00Z",
+      "letztesErgebnis" : "2026-12-31T17:00:00Z",
+      "naechstesSpiel" : "2027-01-01T16:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
-      "spiele" : 302,
+      "spiele" : 305,
       "status" : "ok"
     },
     {
@@ -2720,7 +2719,7 @@
       "naechstesSpiel" : "2027-01-03T12:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
-      "spiele" : 238,
+      "spiele" : 239,
       "status" : "ok"
     },
     {
@@ -3101,7 +3100,7 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2027-01-01T03:43:02Z",
+  "erstellt" : "2027-01-01T14:44:47Z",
   "quellen" : [
     {
       "erfolge" : 11,
@@ -3124,7 +3123,7 @@
       "name" : "fupa"
     },
     {
-      "erfolge" : 57,
+      "erfolge" : 58,
       "fehlschlaege" : 0,
       "name" : "kalender"
     },
