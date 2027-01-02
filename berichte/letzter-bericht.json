@@ -72,11 +72,11 @@
       "ergaenzt" : [
 
       ],
-      "hinweis" : "Keine Quelle hat diesmal Spiele geliefert – es gilt der letzte Stand.",
+      "hinweis" : "Info: Die neue Ausgabe ist noch nicht angelegt – es gilt der Stand der letzten Ausgabe.",
       "id" : "AR|Copa Argentina",
       "ohneErgebnis" : 0,
       "spiele" : 63,
-      "status" : "fehler"
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -147,13 +147,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 53,
+      "beendet" : 57,
       "ergaenzt" : [
-        "kalender"
+
       ],
       "id" : "AU|A-League Men",
-      "letztesErgebnis" : "2026-12-31T08:00:00Z",
-      "naechstesSpiel" : "2027-01-02T04:00:00Z",
+      "letztesErgebnis" : "2027-01-02T08:40:00Z",
+      "naechstesSpiel" : "2027-01-03T06:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
       "spiele" : 156,
@@ -165,11 +165,11 @@
       "ergaenzt" : [
 
       ],
-      "hinweis" : "Keine Quelle hat diesmal Spiele geliefert – es gilt der letzte Stand.",
+      "hinweis" : "Info: Die neue Ausgabe ist noch nicht angelegt – es gilt der Stand der letzten Ausgabe.",
       "id" : "AU|Australia Cup",
       "ohneErgebnis" : 0,
       "spiele" : 31,
-      "status" : "fehler"
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -429,11 +429,11 @@
       "ergaenzt" : [
 
       ],
-      "hinweis" : "Keine Quelle hat diesmal Spiele geliefert – es gilt der letzte Stand.",
+      "hinweis" : "Info: Die neue Ausgabe ist noch nicht angelegt – es gilt der Stand der letzten Ausgabe.",
       "id" : "CL|Copa Chile",
       "ohneErgebnis" : 0,
       "spiele" : 29,
-      "status" : "fehler"
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1006,7 +1006,7 @@
       "hinweis" : "Info: 11 kommende Termine weichen zwischen den Quellen ab (es gilt fixtureDownload).",
       "id" : "ES|LaLiga",
       "letztesErgebnis" : "2026-12-21T20:00:00Z",
-      "naechstesSpiel" : "2027-01-02T13:00:00Z",
+      "naechstesSpiel" : "2027-01-02T15:15:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
       "spiele" : 380,
@@ -1020,7 +1020,7 @@
       ],
       "id" : "ES|LaLiga Hypermotion",
       "letztesErgebnis" : "2026-12-21T19:30:00Z",
-      "naechstesSpiel" : "2027-01-02T13:00:00Z",
+      "naechstesSpiel" : "2027-01-02T15:15:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
       "spiele" : 462,
@@ -1073,11 +1073,11 @@
       "ergaenzt" : [
 
       ],
-      "hinweis" : "Keine Quelle hat diesmal Spiele geliefert – es gilt der letzte Stand.",
+      "hinweis" : "Info: Die neue Ausgabe ist noch nicht angelegt – es gilt der Stand der letzten Ausgabe.",
       "id" : "FI|Finnischer Pokal",
       "ohneErgebnis" : 0,
       "spiele" : 294,
-      "status" : "fehler"
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1209,12 +1209,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 256,
+      "beendet" : 265,
       "ergaenzt" : [
 
       ],
       "id" : "GB-ENG|League One",
-      "letztesErgebnis" : "2026-12-29T20:00:00Z",
+      "letztesErgebnis" : "2027-01-01T15:00:00Z",
       "naechstesSpiel" : "2027-01-02T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
@@ -1223,12 +1223,12 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 262,
+      "beendet" : 270,
       "ergaenzt" : [
 
       ],
       "id" : "GB-ENG|League Two",
-      "letztesErgebnis" : "2026-12-29T19:45:00Z",
+      "letztesErgebnis" : "2027-01-01T15:00:00Z",
       "naechstesSpiel" : "2027-01-02T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
@@ -1243,7 +1243,7 @@
       ],
       "id" : "GB-ENG|Premier League",
       "letztesErgebnis" : "2027-01-01T20:00:00Z",
-      "naechstesSpiel" : "2027-01-02T12:30:00Z",
+      "naechstesSpiel" : "2027-01-02T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "openLigaDB",
       "spiele" : 380,
@@ -1295,7 +1295,7 @@
       ],
       "id" : "GB-SCT|Premiership",
       "letztesErgebnis" : "2026-12-30T19:45:00Z",
-      "naechstesSpiel" : "2027-01-02T12:30:00Z",
+      "naechstesSpiel" : "2027-01-02T15:00:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "fixtureDownload",
       "spiele" : 198,
@@ -1553,11 +1553,11 @@
       "ergaenzt" : [
 
       ],
-      "hinweis" : "Keine Quelle hat diesmal Spiele geliefert – es gilt der letzte Stand.",
+      "hinweis" : "Info: Die neue Ausgabe ist noch nicht angelegt – es gilt der Stand der letzten Ausgabe.",
       "id" : "IE|FAI Cup",
       "ohneErgebnis" : 0,
       "spiele" : 42,
-      "status" : "fehler"
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -1603,7 +1603,7 @@
       ],
       "id" : "IL|Ligat ha’Al",
       "letztesErgebnis" : "2026-12-30T18:30:00Z",
-      "naechstesSpiel" : "2027-01-02T13:00:00Z",
+      "naechstesSpiel" : "2027-01-02T15:30:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
       "spiele" : 182,
@@ -1799,15 +1799,15 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 160,
+      "beendet" : 161,
       "ergaenzt" : [
 
       ],
       "id" : "IT|Serie A",
-      "letztesErgebnis" : "2026-12-20T19:45:00Z",
-      "naechstesSpiel" : "2027-01-02T11:30:00Z",
+      "letztesErgebnis" : "2027-01-02T11:30:00Z",
+      "naechstesSpiel" : "2027-01-02T14:00:00Z",
       "ohneErgebnis" : 0,
-      "quelle" : "fixtureDownload",
+      "quelle" : "footballDataOrg",
       "spiele" : 380,
       "status" : "ok"
     },
@@ -1863,11 +1863,11 @@
       "ergaenzt" : [
 
       ],
-      "hinweis" : "Keine Quelle hat diesmal Spiele geliefert – es gilt der letzte Stand.",
+      "hinweis" : "Info: Die neue Ausgabe ist noch nicht angelegt – es gilt der Stand der letzten Ausgabe.",
       "id" : "JP|Emperor's Cup",
       "ohneErgebnis" : 0,
       "spiele" : 132,
-      "status" : "fehler"
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2288,11 +2288,11 @@
       "ergaenzt" : [
 
       ],
-      "hinweis" : "Keine Quelle hat diesmal Spiele geliefert – es gilt der letzte Stand.",
+      "hinweis" : "Info: Die neue Ausgabe ist noch nicht angelegt – es gilt der Stand der letzten Ausgabe.",
       "id" : "NO|Norwegischer Pokal",
       "ohneErgebnis" : 0,
       "spiele" : 79,
-      "status" : "fehler"
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -2563,13 +2563,13 @@
     },
     {
       "abweichendeTermine" : 0,
-      "beendet" : 147,
+      "beendet" : 150,
       "ergaenzt" : [
 
       ],
       "id" : "SA|Saudi Pro League",
-      "letztesErgebnis" : "2026-12-31T17:00:00Z",
-      "naechstesSpiel" : "2027-01-02T13:30:00Z",
+      "letztesErgebnis" : "2027-01-01T16:30:00Z",
+      "naechstesSpiel" : "2027-01-02T14:55:00Z",
       "ohneErgebnis" : 0,
       "quelle" : "kalender",
       "spiele" : 305,
@@ -2899,11 +2899,11 @@
       "ergaenzt" : [
 
       ],
-      "hinweis" : "Keine Quelle hat diesmal Spiele geliefert – es gilt der letzte Stand.",
+      "hinweis" : "Info: Die neue Ausgabe ist noch nicht angelegt – es gilt der Stand der letzten Ausgabe.",
       "id" : "US|U.S. Open Cup",
       "ohneErgebnis" : 0,
       "spiele" : 78,
-      "status" : "fehler"
+      "status" : "ok"
     },
     {
       "abweichendeTermine" : 0,
@@ -3099,10 +3099,10 @@
       "status" : "ohneSpielplan"
     }
   ],
-  "erstellt" : "2027-01-02T03:39:57Z",
+  "erstellt" : "2027-01-02T13:40:55Z",
   "quellen" : [
     {
-      "erfolge" : 11,
+      "erfolge" : 10,
       "fehlschlaege" : 0,
       "name" : "fixtureDownload"
     },
@@ -3112,7 +3112,7 @@
       "name" : "footballDataCoUk"
     },
     {
-      "erfolge" : 1,
+      "erfolge" : 2,
       "fehlschlaege" : 0,
       "name" : "footballDataOrg"
     },
@@ -3122,7 +3122,7 @@
       "name" : "fupa"
     },
     {
-      "erfolge" : 57,
+      "erfolge" : 56,
       "fehlschlaege" : 0,
       "name" : "kalender"
     },
