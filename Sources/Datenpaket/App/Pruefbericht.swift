@@ -71,6 +71,14 @@ nonisolated struct Pruefbericht: Codable {
     /// Bewertet eine Liga nach dem Abgleich
     static func eintrag(id: String, ergebnis: Frischepruefung.Ergebnis?, vorherigeSpiele: Int, jetzt: Date = .now) -> Eintrag {
         guard let ergebnis, !ergebnis.spiele.isEmpty else {
+            // Pokale im Kalenderjahr (Norwegen, USA, Japan …): Nach dem Jahreswechsel gibt es die Seite der neuen
+            // Ausgabe oft erst im Frühjahr. Das ist kein Ausfall – der Stand der letzten Ausgabe bleibt, nur eine Info.
+            let imKalenderjahr = Pokal.mitID(id)?.wikiMuster?.contains("{jahr}") ?? false
+            if vorherigeSpiele > 0, imKalenderjahr, Calendar.current.component(.month, from: jetzt) <= 4 {
+                return Eintrag(id: id, quelle: nil, ergaenzt: [], spiele: vorherigeSpiele, beendet: 0, letztesErgebnis: nil,
+                               naechstesSpiel: nil, ohneErgebnis: 0, abweichendeTermine: 0, status: .ok,
+                               hinweis: "Info: Die neue Ausgabe ist noch nicht angelegt – es gilt der Stand der letzten Ausgabe.")
+            }
             let status: Status = vorherigeSpiele > 0 ? .fehler : .ohneSpielplan
             return Eintrag(id: id, quelle: nil, ergaenzt: [], spiele: vorherigeSpiele, beendet: 0, letztesErgebnis: nil,
                            naechstesSpiel: nil, ohneErgebnis: 0, abweichendeTermine: 0, status: status,
