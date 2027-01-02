@@ -65,9 +65,6 @@ nonisolated struct Pruefbericht: Codable {
         return d
     }
 
-    /// Fehlende Ergebnisse, die älter als so viele Tage sind, gelten nur noch als Info (keine Warnung)
-    static let altlastTage: Double = 14
-
     /// Bewertet eine Liga nach dem Abgleich
     static func eintrag(id: String, ergebnis: Frischepruefung.Ergebnis?, vorherigeSpiele: Int, jetzt: Date = .now) -> Eintrag {
         guard let ergebnis, !ergebnis.spiele.isEmpty else {
@@ -85,21 +82,14 @@ nonisolated struct Pruefbericht: Codable {
                            hinweis: status == .fehler ? "Keine Quelle hat diesmal Spiele geliefert – es gilt der letzte Stand." : nil)
         }
         let spiele = ergebnis.spiele
+        // Warnungen (erscheinen als Meldung in der App) und reine Infos (nur im Prüfbericht)
         var hinweise: [String] = []
         var info: [String] = []
-        // Hängt hinterher: mehrere Spiele seit über 3 Tagen ohne Ergebnis.
-        // Liegt selbst das neueste dieser Spiele schon über zwei Wochen zurück (z. B. Play-offs am Saisonende,
-        // die die Quelle nie nachgetragen hat), ist das kein Ausfall mehr – dann nur eine Info statt einer Warnung.
+        // Vergangene Spiele ohne Ergebnis sind nur eine Information, keine Meldung: Die Frischeprüfung nimmt ohnehin
+        // die aktuellste Quelle – fehlt ein Ergebnis überall, kann man nichts tun. Gemeldet wird nur, wenn eine Quelle
+        // nicht erreichbar ist bzw. nichts oder deutlich zu wenig ausgelesen werden konnte.
         if ergebnis.ohneErgebnis >= 3 {
-            let letztes = Frischepruefung.letztesErgebnis(spiele) ?? .distantPast
-            let neuestesOffenes = spiele
-                .filter { !$0.beendet && $0.anstoss > letztes && $0.anstoss < jetzt.addingTimeInterval(-3 * 24 * 3600) }
-                .map(\.anstoss).max()
-            if let neuestesOffenes, jetzt.timeIntervalSince(neuestesOffenes) > altlastTage * 24 * 3600 {
-                info.append("Info: \(ergebnis.ohneErgebnis) ältere Spiele (über \(Int(altlastTage)) Tage her) haben kein Ergebnis – die Quelle hat sie nicht nachgetragen.")
-            } else {
-                hinweise.append("Die letzten \(ergebnis.ohneErgebnis) Spiele haben seit über 3 Tagen kein Ergebnis – die Quellen hängen hinterher.")
-            }
+            info.append("Info: \(ergebnis.ohneErgebnis) vergangene Spiele haben seit über 3 Tagen kein Ergebnis (auch in keiner anderen Quelle).")
         }
         // Deutlich weniger Spiele als beim letzten Mal
         if vorherigeSpiele >= 20, spiele.count < vorherigeSpiele / 2 {
