@@ -65,7 +65,8 @@ nonisolated struct Pruefbericht: Codable {
         return d
     }
 
-    /// Bewertet eine Liga nach dem Abgleich
+    /// Bewertet eine Liga nach dem Abgleich (auf dem Hauptthread – braucht das Pokal-Verzeichnis)
+    @MainActor
     static func eintrag(id: String, ergebnis: Frischepruefung.Ergebnis?, vorherigeSpiele: Int, jetzt: Date = .now) -> Eintrag {
         guard let ergebnis, !ergebnis.spiele.isEmpty else {
             // Pokale im Kalenderjahr (Norwegen, USA, Japan …): Nach dem Jahreswechsel gibt es die Seite der neuen
